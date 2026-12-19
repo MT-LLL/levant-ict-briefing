@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Activity, BarChart3, BookOpen, ChevronDown, CircleDollarSign, Container, Database, ExternalLink, Fuel, Globe2, Landmark, LineChart as LineIcon, Search, Ship, TrendingUp, X, type LucideIcon } from "lucide-react";
 import data from "@/data/macro.json";
 import { MacroBarChart, MacroLineChart } from "@/components/macro-charts";
@@ -192,7 +192,7 @@ function DetailContent({ id }: { id: string }) {
   }
   if (id === "methodology") {
     return <>
-      <DataTable headers={["口径", "本页处理规则"]} rows={[["历史／估计／预测", "WEO 2024 标为历史，2025 标为估计，2026—2028 标为预测；图表预测段使用虚线。"], ["缺失值", "统一显示“—”；不以前值填充、不插值，也不把零值当作缺失值。"], ["频率", "年度、月度、季度、半年与周度数据分别标识；Q2 与 H1 不相加，AIS 周度活动与年度 TEU 不混算。"], ["运营商 2026 预测", "有可比基期时按“2025 全年实际值 × 2026 H1 实际值 ÷ 2025 H1 实际值”逐指标外推；客户数与资本开支不机械年化，缺基数时不预测。"], ["港口周度同比", "日度数据聚合为周一至周日；同比比较 52 周前（364 天前）的同星期窗口，当前不完整周不计算正式环比或同比。"], ["币种与单位", "运营商披露保留原币种；宏观金额按十亿美元、万亿 IQD 等单位分别展示。"], ["实体边界", "集团合并数据不与本国运营实体混用；政府机构、运营公司和交易所分别核验。"], ["信源命名", "模块标题直接使用实际数据集或发布机构名称；区域联合报告只作交叉参考，不与国别预测序列混用。"], ["来源回溯", "每个模块底部列出发布机构、数据截点和原始链接；授权数据只列入口，不复制序列。"]]}/>
+      <DataTable headers={["口径", "本页处理规则"]} rows={[["历史／估计／预测", "2024 年为实绩；2025 年伊拉克、约旦为实绩，黎巴嫩为估计。2026—2029 年 WEO 预测和估计段均用虚线；未发布值留空。"], ["缺失值", "统一显示“—”；不以前值填充、不插值，也不把零值当作缺失值。"], ["频率", "年度、月度、季度、半年与周度数据分别标识；Q2 与 H1 不相加，AIS 周度活动与年度 TEU 不混算。"], ["运营商 2026 预测", "有可比基期时按“2025 全年实际值 × 2026 H1 实际值 ÷ 2025 H1 实际值”逐指标外推；客户数与资本开支不机械年化，缺基数时不预测。"], ["港口周度同比", "日度数据聚合为周一至周日；同比比较 52 周前（364 天前）的同星期窗口，当前不完整周不计算正式环比或同比。"], ["币种与单位", "运营商披露保留原币种；宏观金额按十亿美元、万亿 IQD 等单位分别展示。"], ["实体边界", "集团合并数据不与本国运营实体混用；政府机构、运营公司和交易所分别核验。"], ["信源命名", "模块标题直接使用实际数据集或发布机构名称；区域联合报告只作交叉参考，不与国别预测序列混用。"], ["来源回溯", "每个模块底部列出发布机构、数据截点和原始链接；授权数据只列入口，不复制序列。"]]}/>
       <SourceLinks keys={["imf", "wb", "fredBrent"]}/>
     </>;
   }
@@ -209,6 +209,14 @@ function DetailContent({ id }: { id: string }) {
 export function MacroDashboard() {
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<string | null>("overview");
+  useEffect(() => {
+    const linked = new URLSearchParams(window.location.search).get("module");
+    if (linked && modules.some(module => module.id === linked)) {
+      setSelected(linked);
+      const scroll = window.setTimeout(() => document.getElementById("macro-detail")?.scrollIntoView({ block: "start" }), 100);
+      return () => window.clearTimeout(scroll);
+    }
+  }, []);
   const filtered = useMemo(() => modules.filter(module => `${module.title}${module.description}${module.category}`.toLowerCase().includes(query.trim().toLowerCase())), [query]);
   const active = modules.find(module => module.id === selected);
   const choose = (id: string) => {
