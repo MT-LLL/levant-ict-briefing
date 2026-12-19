@@ -19,7 +19,7 @@ export function SocialSignals({ signals }: { signals: Signal[] }) {
     <div className="section-head" style={{ marginBottom: 10 }}>
       <div>
         <div className="section-title"><Radio size={14} style={{ display: "inline", marginRight: 6 }}/>重要社媒快讯</div>
-        <div className="section-sub">官方社媒消息 · 中文摘要</div>
+        <div className="section-sub">官方社媒与公告 · 中文摘要</div>
       </div>
       <Badge tone="green">{signals.length} 条中文快讯</Badge>
     </div>

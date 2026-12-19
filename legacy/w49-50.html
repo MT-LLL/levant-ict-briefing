@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>黎凡特 ICT 双周简报 · W49–50</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,'Segoe UI',Arial,sans-serif;background:#EDEAE4;color:#1a1a1a;padding:20px 12px 40px;}
+.db{max-width:720px;margin:0 auto;background:#fff;border-radius:12px;overflow:hidden;border:1px solid #ddd;}
+.top-bar{background:#042C53;color:#fff;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;}
+.top-title{font-size:16px;font-weight:600;}
+.top-meta{font-size:11px;color:rgba(255,255,255,.5);margin-top:3px;}
+.top-week{font-size:11px;background:rgba(255,255,255,.12);padding:3px 12px;border-radius:20px;color:#B5D4F4;white-space:nowrap;}
+.top-right{display:flex;flex-direction:column;align-items:flex-end;gap:8px;}
+.retro-btn{background:#E8C76F;color:#3D2F05;border:none;padding:7px 14px;border-radius:18px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;transition:all 0.2s;}
+.personnel-link{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;}
+.contact-info{margin:16px 14px 0;padding:14px 16px;background:linear-gradient(135deg,#FEF8E7 0%,#FCEFC7 100%);border:1px solid #E8C76F;border-radius:10px;display:flex;align-items:center;gap:12px;}
+.contact-icon{font-size:20px;flex-shrink:0;}
+.contact-text{font-size:13px;color:#3D2F05;line-height:1.5;}
+.contact-text b{color:#B8860B;font-weight:700;}
+.retro-btn:hover{background:#F4D284;transform:translateY(-1px);box-shadow:0 3px 10px rgba(232,199,111,0.4);}
+.retro-modal{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.6);z-index:999;padding:20px;overflow-y:auto;}
+.retro-modal.show{display:flex;align-items:flex-start;justify-content:center;}
+.retro-panel{background:#fff;max-width:640px;width:100%;border-radius:14px;overflow:hidden;margin:20px auto;}
+.retro-head{background:linear-gradient(135deg,#042C53,#0A4A87);color:#fff;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;}
+.retro-head h3{font-size:16px;font-weight:600;margin:0;}
+.retro-close{background:rgba(255,255,255,0.15);color:#fff;border:none;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;}
+.retro-close:hover{background:rgba(255,255,255,0.3);}
+.retro-body{padding:16px 18px;max-height:calc(100vh - 160px);overflow-y:auto;}
+.retro-item{border:1px solid #e0ddd8;border-radius:10px;padding:14px;margin-bottom:10px;transition:all 0.2s;background:#fff;}
+.retro-item:hover{border-color:#042C53;box-shadow:0 2px 8px rgba(4,44,83,0.1);}
+.retro-clickable{cursor:pointer;border-color:#042C53;background:linear-gradient(135deg,#fff 0%,#F0F6FC 100%);}
+.retro-clickable:hover{border-color:#0656A0;background:linear-gradient(135deg,#F0F6FC 0%,#E1EEFA 100%);transform:translateY(-2px);box-shadow:0 4px 12px rgba(4,44,83,0.15);}
+.retro-jump-hint{font-size:10.5px;color:#042C53;background:#B5D4F4;padding:3px 8px;border-radius:8px;font-weight:600;}
+.retro-item-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
+.retro-week{font-size:11px;background:#EDEAE4;color:#042C53;padding:3px 9px;border-radius:10px;font-weight:600;}
+.retro-date{font-size:11px;color:#9a9a9a;}
+.retro-title{font-size:13px;font-weight:600;color:#1a1a1a;margin-bottom:4px;}
+.retro-summary{font-size:11.5px;color:#555;line-height:1.55;}
+.retro-tags{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap;}
+.retro-tag{font-size:10px;background:#F5F3EF;color:#4a4a4a;padding:2px 8px;border-radius:8px;}
+.retro-current{background:#FFF9E6;border-color:#E8C76F;}
+.retro-current-badge{font-size:10px;background:#E8C76F;color:#3D2F05;padding:2px 8px;border-radius:8px;font-weight:700;}
+.retro-empty{text-align:center;padding:30px 20px;color:#999;font-size:12px;}
+.kpi-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px 16px;background:#F5F3EF;}
+.kpi{background:#fff;border:0.5px solid #e0ddd8;border-radius:8px;padding:10px 12px;}
+.kpi-lbl{font-size:11px;color:#888780;margin-bottom:4px;}
+.kpi-val{font-size:20px;font-weight:600;color:#1a1a1a;}
+.kpi-sub{font-size:11px;color:#b4b2a9;margin-top:2px;}
+.nav{display:flex;padding:0 16px;border-bottom:0.5px solid #e0ddd8;margin-top:4px;overflow-x:auto;}
+.nav-btn{font-size:12px;font-weight:600;padding:9px 14px;cursor:pointer;border:none;background:none;color:#888780;border-bottom:2px solid transparent;white-space:nowrap;transition:color .15s,border-color .15s;}
+.nav-btn.active{color:#185FA5;border-bottom-color:#185FA5;}
+.nav-btn:hover{color:#1a1a1a;}
+.country-panel{display:none;padding:14px 16px 0;}
+.country-panel.active{display:block;}
+.flag-row{display:flex;align-items:center;gap:8px;margin-bottom:14px;}
+.flag-ico{font-size:20px;} .flag-name{font-size:16px;font-weight:600;}
+.flag-badge{font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;margin-left:4px;}
+.biq{background:#FAEEDA;color:#633806;} .bjo{background:#EAF3DE;color:#27500A;} .blb{background:#FCEBEB;color:#791F1F;}
+.ch-list{display:flex;flex-direction:column;gap:8px;padding-bottom:16px;}
+.ch-card{border:0.5px solid #e0ddd8;border-radius:8px;overflow:hidden;}
+.ch-card.secret{border-color:#534AB7;border-width:1px;}
+.ch-head{display:flex;align-items:center;gap:8px;padding:9px 13px;background:#fafaf8;cursor:pointer;user-select:none;}
+.ch-head.secret-head{background:#EEEDFE;}
+.ch-ico{font-size:14px;width:18px;text-align:center;}
+.ch-lbl{font-size:13px;font-weight:600;flex:1;}
+.ch-lbl.secret-lbl{color:#3C3489;}
+.ch-tag{font-size:10px;font-weight:600;padding:1px 8px;border-radius:20px;}
+.tag-blue{background:#E6F1FB;color:#0C447C;} .tag-gray{background:#F1EFE8;color:#5F5E5A;}
+.tag-lock{background:#3C3489;color:#CECBF6;}
+.ch-arr{font-size:11px;color:#b4b2a9;transition:transform .2s;}
+.ch-arr.open{transform:rotate(90deg);}
+.ch-body{display:none;border-top:0.5px solid #e0ddd8;}
+.ch-body.open{display:block;}
+.ni{padding:11px 13px;}
+.ni+.ni{border-top:0.5px solid #ece9e4;}
+.ni-meta{display:flex;align-items:center;gap:6px;margin-bottom:6px;flex-wrap:wrap;}
+.tier-dot{width:8px;height:8px;border-radius:50%;display:inline-block;}
+.t1{background:#A32D2D;} .t2{background:#BA7517;} .t3{background:#3B6D11;} .ts{background:#534AB7;}
+.ni-date{font-size:11px;color:#b4b2a9;}
+.vbadge{font-size:10px;font-weight:600;padding:1px 6px;border-radius:10px;background:#EAF3DE;color:#27500A;}
+.sbadge{font-size:10px;font-weight:600;padding:1px 6px;border-radius:10px;background:#EEEDFE;color:#3C3489;}
+.unverified{font-size:10px;font-weight:600;padding:1px 6px;border-radius:10px;background:#FCEBEB;color:#791F1F;}
+.ni-title{font-size:13px;font-weight:600;color:#111;margin-bottom:5px;line-height:1.4;}
+.ni-text{font-size:13px;color:#444;line-height:1.65;}
+.ni-src{font-size:11px;color:#185FA5;margin-top:5px;} .ni-src a{color:#185FA5;text-decoration:none;}
+.opp-box{background:#FAEEDA;border-left:3px solid #BA7517;padding:7px 10px;margin-top:8px;font-size:12px;color:#633806;line-height:1.55;border-radius:0 4px 4px 0;}
+.opp-lbl{font-weight:700;margin-bottom:2px;font-size:10px;letter-spacing:.5px;}
+.empty-txt{font-size:12px;color:#b4b2a9;font-style:italic;padding:10px 13px;}
+.overview-box{background:#F5F3EF;border-radius:8px;padding:13px 15px;margin-bottom:14px;}
+.ov-lbl{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#888780;margin-bottom:9px;}
+.ov-list{list-style:none;display:flex;flex-direction:column;gap:6px;}
+.ov-list li{font-size:13px;color:#444;padding-left:13px;position:relative;line-height:1.6;}
+.ov-list li::before{content:'';position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:50%;background:#185FA5;}
+.opp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px;}
+.opp-card{border:0.5px solid #e0ddd8;border-radius:8px;padding:13px;background:#fff;}
+.opp-card-ctry{font-size:10px;color:#b4b2a9;margin-bottom:6px;font-weight:600;}
+.opp-card-title{font-size:13px;font-weight:600;margin-bottom:5px;}
+.opp-card-desc{font-size:12px;color:#666;line-height:1.5;}
+.opp-card-tag{display:inline-block;margin-top:9px;font-size:11px;font-weight:600;padding:4px 9px;border-radius:6px;}
+.tier-legend{display:flex;align-items:center;gap:14px;padding:11px 16px;border-top:0.5px solid #e0ddd8;flex-wrap:wrap;}
+.tl-item{display:flex;align-items:center;gap:5px;font-size:11px;color:#666;}
+.lock-gate{padding:20px 16px;display:flex;flex-direction:column;align-items:center;gap:12px;background:#EEEDFE;}
+.lock-icon{font-size:32px;}
+.lock-desc{font-size:12px;color:#534AB7;text-align:center;line-height:1.6;}
+.lock-row{display:flex;gap:8px;width:100%;max-width:280px;}
+.lock-row input{flex:1;font-size:13px;padding:8px 12px;border:1.5px solid #AFA9EC;border-radius:8px;background:#fff;color:#3C3489;outline:none;font-family:inherit;letter-spacing:4px;}
+.lock-row input:focus{border-color:#534AB7;}
+.lock-row input.err-shake{border-color:#A32D2D;animation:shake .3s;}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.lock-btn{padding:8px 16px;background:#534AB7;color:#fff;border:none;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;font-family:inherit;}
+.lock-btn:hover{background:#3C3489;}
+.lock-err{font-size:11px;color:#A32D2D;text-align:center;min-height:16px;}
+.secret-content{display:none;}
+.secret-content.unlocked{display:block;}
+.secret-ni{padding:11px 13px;border-top:0.5px solid #AFA9EC;}
+.rumor-box{background:#EEEDFE;border-left:3px solid #534AB7;padding:7px 10px;margin-top:8px;font-size:12px;color:#3C3489;line-height:1.55;border-radius:0 4px 4px 0;}
+.rumor-lbl{font-weight:700;margin-bottom:2px;font-size:10px;color:#534AB7;letter-spacing:.5px;}
+.unlock-hint{font-size:11px;color:#534AB7;text-align:center;padding:8px 13px 4px;background:#EEEDFE;border-bottom:0.5px solid #AFA9EC;}
+@media(max-width:520px){
+  .kpi-row{grid-template-columns:repeat(2,1fr);}
+  .opp-cards{grid-template-columns:1fr;}
+  .top-bar{flex-direction:column;align-items:flex-start;gap:8px;}
+  .top-right{flex-direction:row;align-items:center;gap:8px;align-self:stretch;justify-content:space-between;}
+  .retro-panel{margin:10px auto;}
+}
+
+/* === Compat: aliases for older class names used in W13-14 === */
+.channels{padding:0;}
+.news-item{padding:11px 13px;}
+.news-item+.news-item{border-top:0.5px solid #ece9e4;}
+.ni-head{display:flex;align-items:center;gap:6px;margin-bottom:6px;flex-wrap:wrap;}
+.ni-tag{font-size:10px;font-weight:600;padding:2px 7px;border-radius:10px;display:inline-block;letter-spacing:0.2px;}
+.tag-red{background:#FDEBE9;color:#9A2420;}
+.src-list{font-size:11px;color:#185FA5;margin-top:6px;display:flex;gap:10px;flex-wrap:wrap;}
+.src-link{color:#185FA5;text-decoration:none;}
+.src-link:hover{text-decoration:underline;}
+
+.slogan-banner{background:#E8C76F;padding:14px 24px;text-align:center;margin-top:16px;border-radius:0 0 12px 12px;}
+.slogan-zh{color:#3D2F05;font-size:14px;font-weight:700;line-height:22px;letter-spacing:1px;}
+.slogan-en{color:#5A4208;font-size:11px;font-style:italic;margin-top:4px;line-height:16px;}
+
+/* === 2026 Intelligence Dashboard UI refresh === */
+:root{--bg:#f4f6f8;--surface:#fff;--surface-soft:#f8fafc;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--navy:#0b2748;--blue:#2563eb;--gold:#d5a72f;--radius:14px;--shadow:0 10px 30px rgba(15,23,42,.07)}
+html{scroll-behavior:smooth}body{background:radial-gradient(circle at 8% 0%,#e8f0fa 0,transparent 30%),radial-gradient(circle at 96% 10%,#f8edcf 0,transparent 24%),var(--bg);color:var(--ink);padding:28px 18px 52px}
+.db{max-width:1180px;border:1px solid rgba(148,163,184,.35);border-radius:18px;box-shadow:0 18px 55px rgba(15,23,42,.10);background:var(--surface)}
+.top-bar{position:relative;overflow:hidden;background:linear-gradient(125deg,#071d36 0%,#0b3765 64%,#17558f 100%);padding:25px 30px;min-height:108px}
+.top-bar::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;right:-100px;top:-190px;background:rgba(255,255,255,.08)}
+.top-title{font-size:22px;letter-spacing:-.3px}.top-meta{font-size:12px;margin-top:7px;color:rgba(255,255,255,.62)}
+.top-right{position:relative;z-index:1;flex-direction:row;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;max-width:520px}
+.top-week{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.09);backdrop-filter:blur(8px);padding:6px 12px}
+.retro-btn{min-height:34px;border:1px solid rgba(255,255,255,.14);box-shadow:0 4px 12px rgba(0,0,0,.10)}
+.live-pill{display:inline-flex;align-items:center;gap:6px;color:#d8fbe5;background:rgba(16,185,129,.14);border:1px solid rgba(110,231,183,.3);padding:6px 10px;border-radius:18px;font-size:11px;font-weight:700}.live-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 0 4px rgba(52,211,153,.14)}
+.kpi-row{gap:12px;padding:16px 20px;background:var(--surface-soft);border-bottom:1px solid var(--line)}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:13px 15px;box-shadow:0 1px 2px rgba(15,23,42,.03);transition:transform .18s ease,box-shadow .18s ease}.kpi:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(15,23,42,.07)}
+.kpi-lbl{text-transform:uppercase;letter-spacing:.7px;font-size:10px;color:var(--muted)}.kpi-val{font-size:26px;letter-spacing:-1px}.kpi-sub{color:#94a3b8}
+.nav{position:sticky;top:0;z-index:60;gap:6px;padding:9px 20px;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 5px 16px rgba(15,23,42,.04)}
+.nav-btn{border:0;border-radius:9px;padding:9px 15px;color:var(--muted);font-weight:650}.nav-btn.active{color:#fff;background:var(--navy);border-bottom-color:transparent;box-shadow:0 4px 12px rgba(11,39,72,.18)}.nav-btn:hover{color:var(--ink);background:#edf2f7}.nav-btn.active:hover{color:#fff;background:var(--navy)}
+.country-panel{padding:20px 22px 0}.flag-row{margin-bottom:16px}.flag-name{font-size:19px;letter-spacing:-.2px}.flag-badge{padding:4px 10px}
+.overview-box{border:1px solid var(--line);background:linear-gradient(135deg,#f8fafc,#f3f7fb);padding:17px 18px;border-radius:12px}.ov-lbl{color:#2563eb}.ov-list{gap:9px}.ov-list li{line-height:1.7}
+.opp-cards{gap:13px}.opp-card{border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(15,23,42,.035);transition:transform .18s ease,border-color .18s ease}.opp-card:hover{transform:translateY(-2px);border-color:#b8c7da}.opp-card-title{font-size:14px}
+.ch-list,.channels{display:flex;flex-direction:column;gap:10px}.ch-card{border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 7px rgba(15,23,42,.035);transition:border-color .18s ease,box-shadow .18s ease}.ch-card:hover{border-color:#c6d2e1;box-shadow:0 7px 20px rgba(15,23,42,.06)}
+.ch-head{min-height:47px;padding:11px 14px;background:linear-gradient(180deg,#fff,#fafbfd)}.ch-head:hover{background:#f4f7fb}.ch-lbl{font-size:13px}.ch-arr{background:#eef2f7;width:23px;height:23px;display:grid;place-items:center;border-radius:7px}
+.ch-body{background:#fff}.ni{padding:16px 17px}.ni-title{font-size:14px;line-height:1.55}.ni-text{font-size:13px;line-height:1.75;color:#3e4a5c}.ni-src a{display:inline-block;padding:3px 7px;border-radius:6px;background:#eff6ff;margin-top:3px}.opp-box{border-radius:6px;background:#fff8e6;padding:10px 12px}
+.contact-info{border-radius:12px;box-shadow:0 4px 15px rgba(213,167,47,.10)}.tier-legend{background:#fafbfd}.slogan-banner{margin:18px 22px 0;border-radius:12px;background:linear-gradient(120deg,#f5d878,#e8bf48)}
+.footer{padding:20px}.retro-panel{box-shadow:0 25px 70px rgba(15,23,42,.28)}
+/* Light treatment for the legacy political-business analysis module */
+#tab-pbe>div:first-child .flag-badge{background:#f3f0ff!important;color:#51458f!important;border-color:#c8c1eb!important}
+#tab-pbe>[style*="background:#16213e"]{background:#fff!important;border-color:var(--line)!important;box-shadow:var(--shadow);overflow-x:auto}
+#tab-pbe [style*="grid-template-columns:140px 1fr 1fr 1fr"]{min-width:780px}
+#tab-pbe [style*="background:#1f0e0e"],#tab-pbe [style*="background:#1a0e0e"]{background:#fff6f4!important;border-color:#f2c9c1!important}
+#tab-pbe [style*="background:#0c2818"],#tab-pbe [style*="background:#0a1a0a"],#tab-pbe [style*="background:#1a2d1a"]{background:#f1fbf4!important;border-color:#bfe4ca!important}
+#tab-pbe [style*="background:#1c1a0e"],#tab-pbe [style*="background:#2d2110"]{background:#fff9e9!important;border-color:#ead79f!important}
+#tab-pbe [style*="background:#0d1822"],#tab-pbe [style*="background:#0a1020"],#tab-pbe [style*="background:#1d2d4e"]{background:#f1f7fd!important;border-color:#bfd5e9!important}
+#tab-pbe [style*="background:#16122a"],#tab-pbe [style*="background:#1a1020"]{background:#f7f3ff!important;border-color:#d8cbed!important}
+#tab-pbe [style*="background:#161b22"],#tab-pbe [style*="background:#3d1f1f"]{background:#f8fafc!important;border-color:var(--line)!important}
+#tab-pbe [style*="background:#21262d"]{background:#e7edf3!important}
+#tab-pbe [style*="border-bottom:1px solid #21262d"]{border-bottom-color:#e5eaf0!important}
+#tab-pbe [style*="border-bottom:2px solid #30363d"]{border-bottom-color:#d8e0e8!important}
+#tab-pbe .ch-head[style]{background:#f8fafc!important}
+#tab-pbe .ch-head[style] .ch-lbl{color:var(--ink)!important}
+#tab-pbe [style*="color:#8b949e"],#tab-pbe [style*="color:#6e7681"]{color:#64748b!important}
+#tab-pbe [style*="color:#c9d1d9"]{color:#334155!important}
+#tab-pbe [style*="color:#ffa198"]{color:#9f3428!important}
+#tab-pbe [style*="color:#79e993"]{color:#18733a!important}
+#tab-pbe [style*="color:#f5d98d"]{color:#765817!important}
+#tab-pbe [style*="color:#a5d6ff"]{color:#245b88!important}
+#tab-pbe [style*="color:#e8c7ff"],#tab-pbe [style*="color:#d2a8ff"]{color:#6d43a4!important}
+#tab-pbe .ch-card{margin-bottom:10px}
+@media(max-width:760px){body{padding:0;background:#fff}.db{border:0;border-radius:0;box-shadow:none}.top-bar{align-items:flex-start;padding:20px;gap:16px}.top-title{font-size:19px}.top-right{justify-content:flex-start}.kpi-row{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px}.nav{padding:8px 12px}.nav-btn{padding:8px 11px}.country-panel{padding:16px 12px 0}.opp-cards{grid-template-columns:1fr}.slogan-banner{margin:14px 12px 0}.ni{padding:14px 13px}}
+@media(max-width:760px){#tab-pbe [style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr!important}}
+
+/* === W41-42 新增：信源内容内嵌展开块 === */
+.ni-detail{margin-top:6px;font-size:12px;}
+.ni-detail summary{cursor:pointer;color:#185FA5;font-size:12px;user-select:none;}
+.ni-detail-body{margin-top:6px;padding:8px 10px;background:#f8fafc;border-left:3px solid #185FA5;border-radius:0 6px 6px 0;color:#3e4a5c;line-height:1.7;font-size:12px;}
+</style>
+</head>
+<body>
+<div class="db">
+<!-- HEADER -->
+<div class="top-bar">
+<div>
+<div class="top-title">代表处 ICT 双周简报</div>
+<div class="top-meta">伊拉克代表处 李辉 00621351 · MSSD AI团队 · 公开信源回补 · 2026年12月19日</div>
+</div>
+<div class="top-right">
+<span class="live-pill">公开信源回补</span>
+<span class="top-week">第49—50周 · 11月30日—12月13日</span>
+<a class="retro-btn personnel-link" href="personnel-monitoring.html">👥 政府人员监控</a>
+<button class="retro-btn" onclick="openRetro()">📚 历史双周回顾</button>
+</div>
+</div>
+<!-- KPI -->
+<div class="kpi-row">
+<div class="kpi"><div class="kpi-lbl">本期新闻</div><div class="kpi-val">8</div><div class="kpi-sub">条有效新闻</div></div>
+<div class="kpi"><div class="kpi-lbl">商机信号</div><div class="kpi-val">4</div><div class="kpi-sub">条跟踪提示（非已立项商机）</div></div>
+
+
+</div>
+<!-- NAV -->
+<div class="nav">
+<button class="nav-btn active" onclick="switchTab('ov',this)">综述</button>
+<button class="nav-btn" onclick="switchTab('iq',this)">🇮🇶 伊拉克</button>
+<button class="nav-btn" onclick="switchTab('jo',this)">🇯🇴 约旦</button>
+<button class="nav-btn" onclick="switchTab('lb',this)">🇱🇧 黎巴嫩</button>
+</div>
+<!-- ── 综述 ── -->
+<div class="country-panel active" id="tab-ov">
+<div style="padding-top:14px;padding-bottom:16px;">
+<div class="overview-box">
+<div class="ov-lbl">本期核心摘要</div>
+<ul class="ov-list"><li>🇮🇶 <b>伊拉克</b>：CMC 就 5G 路线图、移动牌照和覆盖要求展开磋商；ITPC 与 Sloka 合作推进数据中心准备。</li><li>🇯🇴 <b>约旦</b>：全国 AI 应用情况调查开始招募样本；选举委员会公布数字化转型计划，Orange Money 推出钱包内小额贷款。</li><li>🇱🇧 <b>黎巴嫩</b>：TRA 公布运营招标顾问暂定结果；Alfa 骨干扩容分为硬件和部署服务，分别跟踪。</li></ul><p>本期统计：2026 年 11 月 30 日至 12 月 13 日。根据可查公开信源回补，非原始采集快照；新闻日期为通报或公告日期。12 月 14 日起的动态单列，不计入本期。</p>
+
+</div>
+
+</div>
+<section class="overview-box" style="margin-top:18px"><div class="ov-lbl">期后动态（不计入 W49–50）</div><ul><li><b>2026-12-14 · 伊拉克 · etisalat 签署收购伊拉克 iQ Group 25% 股权的协议</b>：交易尚待批准与交割；8,500 万美元首期对价包含 4,000 万美元新增股本和 4,500 万美元老股交易，不是网络采购预算。 <a href="https://www.eand.com/content/dam/eand/assets/docs/latest-announcements/2026/adx-announcement-binding-agreement-iq-group-en.pdf" rel="noopener noreferrer" target="_blank">来源</a></li><li><b>2026-12-16 · 约旦 · 约旦工业园区物流公司签署实体 AI 数据合作备忘录</b>：与 AI46、CNTXT 合作，拟先试点采集工业现场数据。首年约 6 万人是计划目标，不是已注册人数或设备采购规模。 <a href="https://petra.gov.jo/ocsreports/index.php/en/news/jordan-targets-60000-participants-in-national-physical-ai-initiative" rel="noopener noreferrer" target="_blank">来源</a></li><li><b>2026-12-17 · 黎巴嫩 · Alfa 骨干网硬件和部署服务两标包过截标期</b>：公共采购平台的更新列表显示两个独立标包均安排在 12 月 17 日开标；未核实授标或签约。 <a href="https://www.ppa.gov.lb/en/tenders?page=3" rel="noopener noreferrer" target="_blank">来源</a></li></ul></section></div>
+<!-- ── 政商环境分析 ── -->
+
+<!-- ── /政商环境分析 ── -->
+<!-- ── 🇮🇶 伊拉克 ── -->
+<div class="country-panel" id="tab-iq"><div style="padding:14px 0"><span class="flag-badge">🇮🇶 伊拉克 · 3 条新闻</span></div><div class="channels"><section class="ch-card"><div class="ch-head" onclick="toggleCh(this)"><span class="ch-lbl">政策与监管</span><span class="ch-arr open">▶</span></div><div class="ch-body open"><article class="ni"><div class="ni-date">2026-12-07</div><div class="ni-title">CMC 与 EY 研究移动牌照及重点场所覆盖要求</div><p class="ni-text">双方讨论未来市场结构、第三家全国性运营商选项，以及道路、机场、港口和重点设施的 5G 覆盖与绩效要求。</p><details class="ni-detail"><summary>查看信源内容</summary><p class="ni-detail-body">来源：伊拉克 CMC · 2026-12-07。双方讨论未来市场结构、第三家全国性运营商选项，以及道路、机场、港口和重点设施的 5G 覆盖与绩效要求。</p></details><div class="ni-src"><a href="https://cmc.iq/?p=21751" rel="noopener noreferrer" target="_blank">伊拉克 CMC</a></div><div class="opp-box">待正式牌照条款公开后再评估覆盖建设范围；本次讨论不是发牌决定。</div></article><article class="ni"><div class="ni-date">2026-12-01</div><div class="ni-title">CMC 与持牌运营商讨论 5G 路线图</div><p class="ni-text">伊拉克通信与媒体委员会与持牌移动运营商讨论推出 5G 所需的技术和监管条件。官方通报署于 12 月 1 日，网页显示日期为 12 月 7 日。</p><details class="ni-detail"><summary>查看信源内容</summary><p class="ni-detail-body">来源：伊拉克 CMC · 2026-12-01。伊拉克通信与媒体委员会与持牌移动运营商讨论推出 5G 所需的技术和监管条件。官方通报署于 12 月 1 日，网页显示日期为 12 月 7 日。</p></details><div class="ni-src"><a href="https://cmc.iq/?p=21691" rel="noopener noreferrer" target="_blank">伊拉克 CMC</a></div><div class="editor-note">关注正式路线图、频谱安排及试点要求，现阶段未见授牌或设备招标。</div></article></div></section><section class="ch-card"><div class="ch-head" onclick="toggleCh(this)"><span class="ch-lbl">数字基础设施</span><span class="ch-arr">▶</span></div><div class="ch-body"><article class="ni"><div class="ni-date">2026-12-03</div><div class="ni-title">ITPC 与 Sloka Partners 签署数据中心合作协议</div><p class="ni-text">双方签署合作协议，目标是支持伊拉克数据中心基础设施发展，为政府机构和企业提供数据与数字服务托管。</p><details class="ni-detail"><summary>查看信源内容</summary><p class="ni-detail-body">来源：ITIG Iraq 转载合作方公告、Iraq Business News · 2026-12-03。双方签署合作协议，目标是支持伊拉克数据中心基础设施发展，为政府机构和企业提供数据与数字服务托管。</p></details><div class="ni-src"><a href="https://itig-iraq.iq/sloka-partners-is-pleased-to-announce-the-signing-of-a-joint-cooperation-agreement-with-the-informatics-and-telecommunication-public-company-itpc/" rel="noopener noreferrer" target="_blank">ITIG Iraq 转载合作方公告</a> · <a href="https://www.iraq-businessnews.com/2026/12/03/itpc-and-sloka-partners-in-data-centre-agreement/" rel="noopener noreferrer" target="_blank">Iraq Business News</a></div><div class="opp-box">先跟踪项目主体、选址和采购文件。合作协议不等于开工，也不等于设备已授标。</div></article></div></section></div></div>
+<!-- ── 🇯🇴 约旦 ── -->
+<div class="country-panel" id="tab-jo" style="display:none;"><div style="padding:14px 0"><span class="flag-badge">🇯🇴 约旦 · 3 条新闻</span></div><div class="channels"><section class="ch-card"><div class="ch-head" onclick="toggleCh(this)"><span class="ch-lbl">数字政务与 AI</span><span class="ch-arr open">▶</span></div><div class="ch-body open"><article class="ni"><div class="ni-date">2026-12-07</div><div class="ni-title">约旦选举委员会公布用于日常工作的 AI 计划</div><p class="ni-text">独立选举委员会称，拟在联合国开发计划署支持的四年数字化转型项目中使用 AI。项目建立在数字就绪度评估基础上，覆盖数字基础设施、工作流程及选举服务。</p><details class="ni-detail"><summary>查看信源内容</summary><p class="ni-detail-body">来源：约旦佩特拉通讯社 · 2026-12-07。独立选举委员会称，拟在联合国开发计划署支持的四年数字化转型项目中使用 AI。项目建立在数字就绪度评估基础上，覆盖数字基础设施、工作流程及选举服务。</p></details><div class="ni-src"><a href="https://petra.gov.jo/Kaltura/start/index.php/en/news/iec-to-become-regions-first-electoral-body-to-systematically-integrate-ai" rel="noopener noreferrer" target="_blank">约旦佩特拉通讯社</a></div><div class="editor-note">关注后续实施范围、资金渠道及单独发布的采购文件。</div></article><article class="ni"><div class="ni-date">2026-12-05</div><div class="ni-title">约旦启动全国 AI 应用情况调查报名</div><p class="ni-text">数字经济与创业部邀请公私机构参加调查，目标覆盖 11 个行业、超过 600 家机构，调查计划于 2026 年 12 月至 2027 年 2 月展开。</p><details class="ni-detail"><summary>查看信源内容</summary><p class="ni-detail-body">来源：约旦佩特拉通讯社 · 2026-12-05。数字经济与创业部邀请公私机构参加调查，目标覆盖 11 个行业、超过 600 家机构，调查计划于 2026 年 12 月至 2027 年 2 月展开。</p></details><div class="ni-src"><a href="https://petra.gov.jo/index.php/ar/news/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D8%AA%D8%AF%D8%B9%D9%88-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%84%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A8%D9%85%D8%B3%D8%AD-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%82%D9%8A%D8%A7%D8%B3-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A" rel="noopener noreferrer" target="_blank">约旦佩特拉通讯社</a></div><div class="editor-note">结果可用于了解行业数字化需求；目标样本不代表实际参与量，也不是采购计划。</div></article></div></section><section class="ch-card"><div class="ch-head" onclick="toggleCh(this)"><span class="ch-lbl">数字商业</span><span class="ch-arr">▶</span></div><div class="ch-body"><article class="ni"><div class="ni-date">2026-12-09</div><div class="ni-title">Orange Money 与 Arab Bank 推出钱包内小额贷款</div><p class="ni-text">用户可通过 Orange Money 钱包向银行申请 90 至 2,000 约旦第纳尔的小额贷款并偿还分期。</p><details class="ni-detail"><summary>查看信源内容</summary><p class="ni-detail-body">来源：约旦佩特拉通讯社 · 2026-12-09。用户可通过 Orange Money 钱包向银行申请 90 至 2,000 约旦第纳尔的小额贷款并偿还分期。</p></details><div class="ni-src"><a href="https://petra.gov.jo/ftp/index.php/en/news/orange-money-arab-bank-launch-jd90-jd2000%C2%A0microloans" rel="noopener noreferrer" target="_blank">约旦佩特拉通讯社</a></div><div class="editor-note">这是已公布的金融服务，不代表新发设备或平台招标。</div></article></div></section></div></div>
+<!-- ── 🇱🇧 黎巴嫩 ── -->
+<div class="country-panel" id="tab-lb" style="display:none;"><div style="padding:14px 0"><span class="flag-badge">🇱🇧 黎巴嫩 · 2 条新闻</span></div><div class="channels"><section class="ch-card"><div class="ch-head" onclick="toggleCh(this)"><span class="ch-lbl">政策与监管</span><span class="ch-arr open">▶</span></div><div class="ch-body open"><article class="ni"><div class="ni-date">2026-12-05</div><div class="ni-title">TRA 公布 Alfa、Touch 未来运营招标顾问暂定结果</div><p class="ni-text">黎巴嫩公共采购平台公布 Jones Day、Roland Berger 和 Araygi &amp; Maalouly 联合体为暂定中选方。咨询范围是招标文件、运营协议、财务模型和资格预审条件。</p><details class="ni-detail"><summary>查看信源内容</summary><p class="ni-detail-body">来源：黎巴嫩 PPA 12859、黎巴嫩 TRA · 2026-12-05。黎巴嫩公共采购平台公布 Jones Day、Roland Berger 和 Araygi &amp; Maalouly 联合体为暂定中选方。咨询范围是招标文件、运营协议、财务模型和资格预审条件。</p></details><div class="ni-src"><a href="https://www.ppa.gov.lb/en/tenders/details/12859/awards" rel="noopener noreferrer" target="_blank">黎巴嫩 PPA 12859</a> · <a href="https://www.tra.gov.lb/NewsDetails.aspx?pageid=3906" rel="noopener noreferrer" target="_blank">黎巴嫩 TRA</a></div><div class="opp-box">顾问选聘与运营权招标不同；不要据此判断运营方或网络投资已确定。</div></article></div></section><section class="ch-card"><div class="ch-head" onclick="toggleCh(this)"><span class="ch-lbl">网络采购</span><span class="ch-arr">▶</span></div><div class="ch-body"><article class="ni"><div class="ni-date">2026-12-03</div><div class="ni-title">Alfa 骨干网扩容的硬件与部署服务分别延长截标</div><p class="ni-text">采购编号 2104-26 含两个地位独立的标包。硬件标包的网络扩容目标为总容量 75 Gbps；部署服务涵盖安装、配置、集成、测试和开通。补遗将两包截标移至 12 月 17 日。</p><details class="ni-detail"><summary>查看信源内容</summary><p class="ni-detail-body">来源：PPA 13615 硬件、PPA 13616 部署服务 · 2026-12-03。采购编号 2104-26 含两个地位独立的标包。硬件标包的网络扩容目标为总容量 75 Gbps；部署服务涵盖安装、配置、集成、测试和开通。补遗将两包截标移至 12 月 17 日。</p></details><div class="ni-src"><a href="https://www.ppa.gov.lb/ar/tenders/details/13615/contracts" rel="noopener noreferrer" target="_blank">PPA 13615 硬件</a> · <a href="https://www.ppa.gov.lb/ar/tenders/details/13616/contracts" rel="noopener noreferrer" target="_blank">PPA 13616 部署服务</a></div><div class="opp-box">截至 12 月 19 日，所查截标时间已过，未核实授标。分别跟踪供应和集成结果，勿把 75 Gbps 写成已投产容量。</div></article></div></section></div></div>
+<div class="retro-modal" id="retroModal" onclick="if(event.target===this)closeRetro()">
+<div class="retro-panel">
+<div class="retro-head">
+<h3>📚 历史双周回顾</h3>
+<button class="retro-close" onclick="closeRetro()">✕</button>
+</div>
+<div class="retro-body">
+<!-- 最新期：第47—48周（当前）-->
+<div class="retro-item retro-current"><div class="retro-item-head"><span class="retro-week">第49—50周</span><span class="retro-current-badge">当前</span></div><div class="retro-date">2026年11月30日 — 2026年12月13日</div><div class="retro-title">伊拉克 5G 监管磋商 · 约旦 AI 调查 · 黎巴嫩骨干网采购</div></div><div class="retro-item retro-clickable" onclick="location.href='w47-48.html'">
+<div class="retro-item-head">
+<span class="retro-week">第47—48周</span>
+<span class="retro-current-badge">查看上期</span>
+</div>
+<div class="retro-date">2026年11月16日 — 2026年11月29日</div>
+<div class="retro-title">🇮🇶 全国封禁 Telegram（CMC 官方+3 媒体交叉）+ KRG 称未收到公函 + Vodafone Qatar×ITPC 四源签约 + 反诈破案 + 2027 预算拟增税；🇯🇴 同日封禁 Telegram（Petra+多源）+ Orange×Ericsson 计费转型 + 网安优先表态 + 海关电子服务 + 乌兹别克斯坦数字伙伴；🇱🇧 Salam 会见世行代表团 + 微软全球宕机波及 70 国（3 源）</div>
+<div class="retro-tags">
+<span class="retro-tag">18条新闻</span>
+<span class="retro-tag">14商机</span>
+<span class="retro-tag">4条多源交叉</span>
+<span class="retro-tag">AI 自动起草</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w45-46.html'">
+<div class="retro-item-head">
+<span class="retro-week">第45—46周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年11月2日 — 2026年11月15日</div>
+<div class="retro-title">🇮🇶 CMC 关停 Korek 4 主交换局、14 省停网；三项国际互联网过境协议拟签；🇱🇧 Liban Telecom 推进</div>
+<div class="retro-summary">🇮🇶 <b>CMC 关停 Korek 4 个主交换局、14 省停网</b>（官方+5 媒体交叉），Korek 法律反击威胁索赔；<b>三项国际互联网过境协议拟签</b>（多哈/三源交叉）；Apple Pay 商谈（单一信源）；CMC M1 综合服务招标延长。🇯🇴 TEDCO 中东搭桥（单一信源）。🇱🇧 Hage 专访三连发：Liban Telecom 资产评估、1,800+ 非法网络 90 天清退、Ogero 罢工解除；ReliefWeb 电信 SitRep #11。</div>
+<div class="retro-tags">
+<span class="retro-tag">15条新闻</span>
+<span class="retro-tag">9商机</span>
+<span class="retro-tag">3条多源交叉</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w43-44.html'">
+<div class="retro-item-head">
+<span class="retro-week">第43—44周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年10月19日 — 2026年11月1日</div>
+<div class="retro-title">🇮🇶 CMC SIM 条例正式批准（116号决定）+ 每人 7+7 配额；通信部长会见韩国大使；OIC 巴格达闭幕（55国/22外长）；内政部长宣布情报局"新季节"；🇯🇴 零条目；🇱🇧 伊黎外长会谈银行业挑战</div>
+<div class="retro-summary">🇮🇶 <b>CMC SIM 实名条例完成"批准—细则—配额"三步走</b>（720 天窗口+7 普通卡/7 上网卡上限），eKYC 采购窗口确认打开；<b>通信部长会见韩国大使</b>探讨通信与数字技术合作；<b>OIC 第52届外长会巴格达闭幕</b>；高教部电子政务双落地（异议表单+Qaddem 奖学金）。🇯🇴 有效条目为零。🇱🇧 伊黎外长会讨论黎银行业挑战。</div>
+<div class="retro-tags">
+<span class="retro-tag">9条新闻</span>
+<span class="retro-tag">6商机</span>
+<span class="retro-tag">🇮🇶8</span>
+<span class="retro-tag">🇱🇧1</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w41-42.html'">
+<div class="retro-item-head">
+<span class="retro-week">第41—42周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年10月5日 — 2026年10月18日</div>
+<div class="retro-title">🇮🇶 CMC 启动 SIM 实名重登记（720 天+人脸活体核验）+ IGWS/TELEPORT 卫星通信开通 + iQ Networks×Ooredoo 光纤协议；新防长/内政部长履职 + OIC 落地巴格达；🇯🇴🇱🇧 信源噪声高、条目收紧</div>
+<div class="retro-summary">🇮🇶 <b>CMC 实名重登记（Telecompaper+官方双源交叉）</b>：720 天过渡+证件读取/人脸活体比对；<b>通信部 IGWS 国际网关+TELEPORT 地面站投运</b>；<b>iQ Networks×Ooredoo 光纤协议</b>；国防部计算机局牵头跨安全机构数字系统会议。🇯🇴 有效条目为零。🇱🇧 真主党认领走私爆炸物（单一信源）。</div>
+<div class="retro-tags">
+<span class="retro-tag">16条新闻</span>
+<span class="retro-tag">1条多源交叉</span>
+<span class="retro-tag">🇮🇶15</span>
+<span class="retro-tag">🇱🇧1</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w39-40.html'">
+<div class="retro-item-head">
+<span class="retro-week">第39—40周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年9月21日 — 2026年10月4日</div>
+<div class="retro-title">🇮🇶 Starlink 正式获伊拉克官方运营许可 + 三城数据中心 + 部委电子政务扩容</div>
+<div class="retro-summary">🇮🇶 <b>Starlink 获 CMC 官方运营许可（三源交叉）</b>，数据不存卡塔尔、暂无本地网关；<b>巴格达、巴士拉、摩苏尔三城数据中心计划</b>出炉；国防部/内政部/高等教育电子政务高频落地；议会审议通信与信息部法案草案。🇯🇴 约旦在阿拉伯邮政论坛输出主动式监管模型并赢得 APPC 电商主席。🇱🇧 UAE-黎巴嫩百万人 AI 培训倡议 + RIPE NCC/ITU 数字会议。</div>
+<div class="retro-tags">
+<span class="retro-tag">18条新闻</span>
+<span class="retro-tag">12商机</span>
+<span class="retro-tag">🇮🇶12</span>
+<span class="retro-tag">🇯🇴1</span>
+<span class="retro-tag">🇱🇧5</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w37-38.html'">
+<div class="retro-item-head">
+<span class="retro-week">第37—38周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年8月25日 — 9月8日</div>
+<div class="retro-title">🇯🇴 约旦 AI 组合拳（HUMAIN MoU+政务 AI+GSMA 培训+DDJ2026+Sanad 260万）；🇮🇶 CMC 监管收紧（Korek 扩围+幽灵SIM/无人机法规）；🇱🇧 黎以升级；🌍 霍尔木兹"开放"</div>
+<div class="retro-summary">🇯🇴 <b>约旦与沙特 HUMAIN 签 AI 战略 MoU（双源交叉）+ "政府 AI"计划 + TRC×GSMA 区域 AI 培训 + Discover Digital Jordan 2026 + Sanad 数字身份破 260 万 + APPC 电商主席</b>，系统性卡位区域 AI 枢纽。🇮🇶 <b>CMC 关闭 Korek 另外三省（单一信源）+ 幽灵SIM/无人机法规；Sanad 会见阿巴斯圣地代表团；外交部法兰克福 eID；媒体执法收紧</b>。🇱🇧 <b>以军空袭黎南，Aoun 称"危险升级"</b>。🌍 <b>美方称霍尔木兹"开放、美海军控制"</b>；英国扩大对伊制裁。</div>
+<div class="retro-tags">
+<span class="retro-tag">18条已证实</span>
+<span class="retro-tag">3条单一信源</span>
+<span class="retro-tag">4条多源交叉</span>
+<span class="retro-tag">🇮🇶10</span>
+<span class="retro-tag">🇯🇴9</span>
+<span class="retro-tag">🇱🇧2</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w35-36.html'">
+<div class="retro-item-head">
+<span class="retro-week">第35—36周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年8月24日 — 9月4日</div>
+<div class="retro-title">🔥 8/29 Sanad 同步 5G（含库区）+ 频谱统一 + 过境；🇯🇴 TRC MNP+5G 双；🇱🇧 Hajj 数字枢纽蓝图</div>
+<div class="retro-summary">🇮🇶 <b>8/29 Sanad 宣布同步 5G 含库区 + 频谱统一 + Basra→欧洲过境</b>，联邦部为唯一主权代表，NMTC 司法冻结仍是前置障碍。🇯🇴 <b>TRC 2026 双：号码携转 MNP（2027/4）+ 5G 扩容</b>，主席 Lara Khateeb。🇱🇧 <b>Hajj 改革蓝图：Law 431+Liban Telecom，一期 35 万户、三年宽带 5万→50万，定位东西方数字枢纽 + 伊叙区域互联 + 新海缆</b>。</div>
+<div class="retro-tags">
+<span class="retro-tag">18条已证实</span>
+<span class="retro-tag">🇮🇶8</span>
+<span class="retro-tag">🇯🇴4</span>
+<span class="retro-tag">🇱🇧6</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w26-27.html'">
+<div class="retro-item-head">
+<span class="retro-week">第26—27周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年6月24日 — 7月7日</div>
+<div class="retro-title">霍尔木再度（第134天）+ 7/13 al-Zaidi 访美 + 7/1 Sanad 过境走廊峰会 + 7/2 约旦四部长访巴格达 + 7/6 Aoun-Hajj 电信改革 + Arab Bank eKYC</div>
+<div class="retro-summary">🌍 <b>6/17 Trump-Pezeshkian 凡尔赛结束战争 MOU</b>（60 天窗口至 8/17）+ 海峡 6/21 再度、美伊第三轮交火；🇮🇶 <b>🔥 7/13 al-Zaidi 访美见 Trump</b>（首次外访，油气 MOU + 替代出口路线）+ <b>⭐ 7/1 Sanad 通信峰会</b>"区域数字枢纽 + 过境走廊" + <b>🔴 霍尔木再度（第134天，出口窗口逆转）</b> + <b>6/24 追回 98B 第纳尔</b> + 7/6 CMC 警告 Al-Arabiya；🇯🇴 <b>⭐ 7/1 Arab Bank 行 Sanad eKYC</b>（首家银行）+ <b>7/2 四部长访巴格达</b>（Basra-Aqaba + 400kV）；🇱🇧 <b>⭐ 7/6 Aoun-Hajj 电信改革审查</b>（Law 431 + TRA + Liban Telecom + 南部重建）+ <b>7/6 Ogero 员工斡旋</b> + 7/15-16 罗马黎以谈判。加密章节含 2 条未证实参考。</div>
+<div class="retro-tags">
+<span class="retro-tag">24条已证实</span>
+<span class="retro-tag">2条未证实</span>
+<span class="retro-tag">🇮🇶10+2</span>
+<span class="retro-tag">🇯🇴6</span>
+<span class="retro-tag">🇱🇧8</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w18-19.html'">
+<div class="retro-item-head">
+<span class="retro-week">第18—19周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年4月29日 — 5月12日</div>
+<div class="retro-title">EBRD $14.1M Aqaba + 黎以三轮谈判 + ITPC 海缆 + CMC Telegram + 5/10 黎议会大选 + 5/11-12 伊议会信任投票</div>
+<div class="retro-summary">🇮🇶 <b>5/11 Asiacell-1001 OTT</b> + <b>5/9 CMC 解禁 Telegram</b>（VPN 1200% 飙升）+ <b>5/7 al-Zaidi 14 大支柱纲领</b> + <b>5/11-12 议会信任投票</b> + 5/7 OFAC 制裁副石油部长；🇯🇴 <b>⭐ 5/11 Sanad 数字 ID 法定地位</b>（260 万用户，MoDEE 重大）+ <b>5/4 MoDEE-TEDCO MoU</b> + <b>5/5 OSTP AI/半导体</b> + <b>5/6 三方峰会</b> + <b>5/7-9 NEPCO 跨境电网</b> + <b>5/7-8 $10亿绿氨</b> + <b>5/8 €308M 巨型签约日</b>；🇱🇧 <b> 5/10 议会大选</b>（128 席）+ <b>5/14-15 第三轮华盛顿谈判</b> + <b>5/9 Salam 访大马士革</b> + 5/8 Aoun-Lahbib。加密章节含未证实参考。</div>
+<div class="retro-tags">
+<span class="retro-tag">43条已证实</span>
+<span class="retro-tag">10条未证实</span>
+<span class="retro-tag">🇮🇶12+4</span>
+<span class="retro-tag">🇯🇴19+3</span>
+<span class="retro-tag">🇱🇧12+3</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w17-18.html'">
+<div class="retro-item-head">
+<span class="retro-week">第17—18周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年4月22日 — 5月5日</div>
+<div class="retro-title">CMC 双重决议 + Trump 以黎二轮谈判 + UAE-约旦 $2.3B 铁路</div>
+<div class="retro-summary">🇮🇶 总统任命 al-Zaidi（Sudani 结束）+ CMC 双重决议（4/27+4/30）+ 霍尔木封锁致石油出口降 70%；🇯🇴 4/28 EBRD-能源部 MoU + 4/15 UAE-约旦 $2.3B 铁路 + 4/21 EU 投资峰会；🇱🇧 4/23 Trump 主持以黎二轮谈判停火延长 3 周。</div>
+<div class="retro-tags">
+<span class="retro-tag">16条已证实</span>
+<span class="retro-tag">9条未证实</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w15-16.html'">
+<div class="retro-item-head">
+<span class="retro-week">第15—16周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年4月7日 — 4月21日</div>
+<div class="retro-title">伊以战争升级 + 黎以谈判启动 + EU-约旦 SCP 战略</div>
+<div class="retro-tags">
+<span class="retro-tag">15条新闻</span>
+<span class="retro-tag">9商机</span>
+</div>
+</div>
+<div class="retro-item retro-clickable" onclick="location.href='w13-14.html'">
+<div class="retro-item-head">
+<span class="retro-week">第13—14周</span>
+<span class="retro-jump-hint">→ 点击查看</span>
+</div>
+<div class="retro-date">2026年3月24日 — 4月6日</div>
+<div class="retro-title">伊以战争开战 + 霍尔木海峡封锁 + 区域 ICT 紧急应对</div>
+<div class="retro-tags">
+<span class="retro-tag">12条新闻</span>
+<span class="retro-tag">7商机</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+function openRetro(){document.getElementById('retroModal').classList.add('show');document.body.style.overflow='hidden';}
+function closeRetro(){document.getElementById('retroModal').classList.remove('show');document.body.style.overflow='';}
+
+function switchTab(id,btn){
+  document.querySelectorAll('.country-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+
+function toggleCh(head){
+  const body=head.nextElementSibling;
+  const arr=head.querySelector('.ch-arr');
+  if(!body||!arr)return;
+  const open=body.classList.toggle('open');
+  arr.classList.toggle('open',open);
+}
+
+</script>
+<div style="max-width:900px;margin:30px auto 20px;padding:20px 16px;border-top:1px solid #E8E4DC;text-align:center;font-size:11px;color:#9A948A;line-height:1.9;">
+<div>📋 黎凡特地区 ICT 双周简报 · 第49—50周（2026年11月30日—12月13日）</div>
+<div>🔒 站点版未含一手口头或未预算信息</div>
+<div style="margin-top:8px;color:#B8860B;font-weight:600;">代表处 李辉 00621351</div>
+<div style="margin-top:4px;color:#C4BDB0;font-size:10px;">铸梦黎凡特，赢领数智化 · Forge the Dream in Levant, Win with Customer through Leading Digitalization</div>
+</div>
+</div></body>
+</html>
