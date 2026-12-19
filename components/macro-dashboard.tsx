@@ -20,7 +20,6 @@ const countryCodes = ["IRQ", "JOR", "LBN"];
 const colors = { IRQ: data.countries.IRQ.color, JOR: data.countries.JOR.color, LBN: data.countries.LBN.color };
 const modules: Module[] = [
   { id: "overview", title: "国家宏观总览（7）", description: "经济规模、增长、物价、债务、外部账户、就业与人口的最新可比快照。", category: "宏观经济", status: "已接入", icon: Globe2 },
-  { id: "historical-snapshot", title: "IMF WEO 与世界银行：2024 历史基准", description: "三国七项指标采用 2024 年同年的历史值；阿盟联合报告作区域背景交叉参考。", category: "宏观经济", status: "已接入", icon: Database },
   { id: "gdp-path", title: "IMF WEO：实际 GDP 增速（2024—2028）", description: "展示五年实际 GDP 增速，明确区分历史值、估计值和预测值。", category: "宏观经济", status: "已接入", icon: TrendingUp },
   { id: "structural", title: "国家固定及结构性指标", description: "国土、人口、城镇化、移动与固定宽带、航空客运等结构性指标。", category: "国家结构", status: "已接入", icon: Landmark },
   { id: "hormuz", title: "霍尔木兹海峡通行监测", description: "IMF PortWatch 船舶通行统计与官方航运公告分开展示，并标明数据日期。", category: "能源与航运", status: "已接入", icon: Ship },
@@ -61,7 +60,7 @@ function Note({ children, tone = "blue" }: { children: React.ReactNode; tone?: "
 }
 
 function DetailContent({ id }: { id: string }) {
-  if (id === "overview" || id === "historical-snapshot") {
+  if (id === "overview") {
     const year = id === "overview" ? 2026 : 2024;
     const populationYear = id === "overview" ? 2025 : year;
     const definitions = [
@@ -71,7 +70,6 @@ function DetailContent({ id }: { id: string }) {
     const rows = definitions.map(([key, label, unit, digits]) => [label + `（${unit}）`, ...countryCodes.map(code => fmt(macroValue(key, code, year), digits))]);
     rows.push(["人口（百万人）", ...countryCodes.map(code => { const row = wbValue("population", code, populationYear); return row ? fmt(row.value / 1e6, 2) : "—"; })]);
     return <>
-      {id === "historical-snapshot" && <Note>表内七项指标均为 2024 年历史值。阿盟总秘书处、阿拉伯货币基金组织等联合报告仅作 2024 年区域背景交叉参考，不与 IMF 国别序列混合计算。</Note>}
       {id === "overview" && <Note>宏观指标为 2026 年 IMF WEO 预测值；人口采用世界银行最新可比的 2025 年数据。黎巴嫩部分指标及伊拉克失业率没有 2026 年序列，统一保留为空值。</Note>}
       <DataTable headers={["指标", "伊拉克", "约旦", "黎巴嫩"]} rows={rows} caption={id === "overview" ? "2026 年宏观预测快照（人口为 2025 年）" : "2024 年七项宏观历史基准"}/>
       <SourceLinks keys={id === "overview" ? ["imf", "wb"] : ["imf", "wb", "jointArab"]}/>
