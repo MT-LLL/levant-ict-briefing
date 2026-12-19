@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, BriefcaseBusiness, Building2, CalendarDays, ChevronDown, CircleAlert, Database, ExternalLink, Globe2, Handshake, History, Search, ShieldCheck, X } from "lucide-react";
+import { InsightsRefresh } from "@/components/insights-refresh";
 import data from "@/data/competitors.json";
 
 type CountryCode = "IRQ" | "JOR" | "LBN";
@@ -91,6 +92,7 @@ export function CompetitorInsights() {
 
   return <div className="competitor-page">
     <div className="competitor-heading"><div><div className="eyebrow">Vendor Intelligence · Evidence Ledger</div><h1><BriefcaseBusiness size={26}/>友商洞察</h1><p>重点厂商在伊拉克、约旦、黎巴嫩的公开动态、客户生态、主营业务与战略方向</p></div><div className="competitor-updated"><Database size={15}/><span>公开资料核验至<strong>{data.meta.updated}</strong></span></div></div>
+    <InsightsRefresh group="competitors" country={country}/>
     <div className="competitor-method"><ShieldCheck size={19}/><div><strong>项目、历史与渠道证据分层</strong><p>{data.meta.note}“本轮无公开记录”仅描述本次检索结果。</p></div></div>
     <div className="competitor-kpis"><div><span>重点厂商</span><strong>{vendors.length}</strong><small>覆盖网络、IT、云与 AI</small></div><div><span>公开记录</span><strong>{records.length}</strong><small>逐条回溯原始来源</small></div><div><span>2023 年以来官方记录</span><strong>{officialRecent}</strong><small>不含渠道自述及未标日期案例</small></div><div><span>覆盖国家</span><strong>3</strong><small>伊拉克 · 约旦 · 黎巴嫩</small></div></div>
 

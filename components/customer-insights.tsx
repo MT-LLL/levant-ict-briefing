@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { Building2, CalendarDays, ChevronDown, CircleDollarSign, Database, ExternalLink, Landmark, Lightbulb, Search, ShieldCheck, Target, TrendingUp, UsersRound, X } from "lucide-react";
+import { InsightsRefresh } from "@/components/insights-refresh";
 import data from "@/data/customers.json";
 import { OperatorFinancials } from "@/components/operator-financials";
 
@@ -54,6 +55,7 @@ export function CustomerInsights() {
 
   return <div className="customer-page">
     <div className="customer-heading"><div><div className="eyebrow">Customer Intelligence · Sector Ledger</div><h1><UsersRound size={26}/>客户洞察</h1><p>按客户行业梳理伊拉克、约旦、黎巴嫩的主营组织、预算战略、近期动态、经营观察与价值建议</p></div><div className="customer-updated"><Database size={15}/><span>公开资料核验至<strong>{data.meta.updated}</strong></span></div></div>
+    <InsightsRefresh group="customers" country={country}/>
     <div className="customer-method"><ShieldCheck size={19}/><p>{data.meta.note}</p></div>
     <div className="customer-kpis"><div><span>客户分类</span><strong>{categories.length}</strong><small>覆盖图片中的行业体系</small></div><div><span>覆盖国家</span><strong>3</strong><small>伊拉克 · 约旦 · 黎巴嫩</small></div><div><span>公开动态</span><strong>{dynamicCount}</strong><small>逐条标注国家与披露日期</small></div><div><span>核验来源</span><strong>{Object.keys(sources).length}</strong><small>官方及可信机构资料</small></div></div>
 

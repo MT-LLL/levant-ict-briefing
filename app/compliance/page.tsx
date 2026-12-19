@@ -1,5 +1,6 @@
 import { Building2, ExternalLink, Scale, ShieldAlert, TrendingUp } from "lucide-react";
 import { Badge, Card } from "@/components/ui";
+import { InsightsRefresh } from "@/components/insights-refresh";
 import analysis from "@/data/compliance-analysis.json";
 
 const dimensionLabels = Object.fromEntries(analysis.method.map(item => [item.id, item.label]));
@@ -12,6 +13,7 @@ export default function CompliancePage() {
       <Badge tone="amber"><Scale size={12}/> 更新于 {analysis.generated}</Badge>
     </div>
 
+    <InsightsRefresh group="compliance"/>
     <Card className="card-pad methodology-card">
       <div className="section-head"><div><div className="section-title">评分规则</div><div className="section-sub">总分 = 各维度得分 × 权重；10 分代表风险更低、营商条件更成熟</div></div><Badge>0—10 分</Badge></div>
       <div className="method-grid">{analysis.method.map(item => <div className="method-item" key={item.id}><div><strong>{item.label}</strong><Badge tone="amber">{item.weight}%</Badge></div><p>{item.description}</p></div>)}</div>
