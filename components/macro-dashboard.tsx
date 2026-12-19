@@ -22,7 +22,7 @@ const colors = { IRQ: data.countries.IRQ.color, JOR: data.countries.JOR.color, L
 const modules: Module[] = [
   { id: "overview", title: "国家宏观总览（7）", description: "经济规模、增长、物价、债务、外部账户、就业与人口的最新可比快照。", category: "宏观经济", status: "已接入", icon: Globe2 },
   { id: "fx", title: "官方汇率｜IQD、USD、RMB、JOD、LBP", description: "以 1 美元为基准，展示官方参考报价、来源和近一年日度折线；个别币种历史覆盖不足。", category: "宏观经济", status: "已接入", icon: CircleDollarSign },
-  { id: "gdp-path", title: "IMF WEO：GDP 总量与实际增速（2024—2028）", description: "三国名义 GDP（十亿美元）与实际 GDP 年增长率分图、分表，保留未披露值。", category: "宏观经济", status: "已接入", icon: TrendingUp },
+  { id: "gdp-path", title: "IMF WEO：GDP 总量与实际增速（2024—2029）", description: "三国 GDP 总量与实际增速分图，附 2027—2029 年预测逻辑与官方假设。", category: "宏观经济", status: "已接入", icon: TrendingUp },
   { id: "structural", title: "国家固定及结构性指标", description: "国土、人口、城镇化、移动与固定宽带、航空客运等结构性指标。", category: "国家结构", status: "已接入", icon: Landmark },
   { id: "hormuz", title: "霍尔木兹海峡通行监测", description: "IMF PortWatch 船舶通行统计与官方航运公告分开展示，并标明数据日期。", category: "能源与航运", status: "已接入", icon: Ship },
   { id: "gulf", title: "波斯湾态势与运价指数", description: "实时查询最新发布的霍尔木兹通行数据，全年折线图可缩放至单周，并查看官方运价入口。", category: "能源与航运", status: "部分数据", icon: Activity },
@@ -78,13 +78,13 @@ function DetailContent({ id }: { id: string }) {
     </>;
   }
   if (id === "gdp-path") {
-    const labels = ["2024", "2025", "2026", "2027", "2028"];
+    const labels = ["2024", "2025", "2026", "2027", "2028", "2029"];
     const metrics = [
       { key: "nominal", title: "名义 GDP 总量", unit: "十亿美元", precision: 1, description: "现价美元口径（IMF 指标 NGDPD）。总量受物价及汇率影响，不等于实际经济增长。" },
       { key: "growth", title: "实际 GDP 增速", unit: "%", precision: 2, description: "按不变价计算的年度同比（IMF 指标 NGDP_RPCH），与名义 GDP 使用不同纵轴。" },
     ] as const;
     return <>
-      <Note>同一数据版本：IMF《世界经济展望》2026 年 10 月版。伊拉克、约旦 2024—2025 年为实绩，2026—2028 年为 IMF 预测；黎巴嫩 2024 年为实绩、2025 年为估计，之后未发布两项数据。预测和估计均以虚线标示，不补零或外推。</Note>
+      <Note>同一数据版本：IMF《世界经济展望》2026 年 10 月版。伊拉克、约旦 2024—2025 年为实绩，2026—2029 年为 IMF 预测；黎巴嫩 2024 年为实绩、2025 年为估计，之后未发布两项数据。预测和估计均以虚线标示，不补零或外推。</Note>
       {metrics.map(metric => <section className="hormuz-panel" style={{marginBlock:"14px"}} key={metric.key}>
         <h3 className="macro-subtitle">{metric.title}（{metric.unit}）</h3>
         <p className="section-sub">{metric.description}</p>
@@ -94,7 +94,18 @@ function DetailContent({ id }: { id: string }) {
           return v === null ? "未发布" : fmt(v, metric.precision) + (metric.key === "growth" ? "%" : "") + (code === "LBN" && year === "2025" ? "（估计）" : "");
         })])}/>
       </section>)}
-      <SourceLinks keys={["imf", "imfWEOFile"]}/>
+      <section className="hormuz-panel" style={{marginBlock:"14px"}} aria-label="2027—2029 年 GDP 预测逻辑">
+        <h3 className="macro-subtitle">2027—2029 年预测逻辑</h3>
+        <p className="section-sub"><strong>IMF 怎么预测：</strong>由各国团队分别预测，再与全球汇总及共同假设反复校准。本站直接引用同一版 IMF WEO 的基线，没有用历史均值或机械外推重算。IMF 公开材料没有逐年列出下表各因素对三国增长的贡献。</p>
+        <DataTable caption="各年实际 GDP 增速及解读（%）" headers={["年份", "伊拉克", "约旦", "黎巴嫩"]} rows={[
+          ["2027", "18.99%｜IMF 明示：石油产量、出口和运输逐步恢复；叠加 2026 年低基数。", "3.15%｜本页解读：较 2026 年的 2.70% 小幅加快，未出现伊拉克式的大幅反弹。", "WEO 未发布，不推算"],
+          ["2028", "6.62%｜本页解读：恢复仍在继续，但一次性的低基数反弹减弱。", "3.03%｜本页解读：回到 3% 左右的中期路径。", "WEO 未发布，不推算"],
+          ["2029", "3.40%｜本页解读：恢复性增速进一步回落；不能把 2027 年高增长当作长期趋势。", "3.01%｜本页解读：增长维持在约 3%；不是把 2028 年数字复制过去。", "WEO 未发布，不推算"],
+        ]}/>
+        <Note tone="amber">用 2025 年伊拉克实际 GDP 作指数 100，按 WEO 的 2026 年下降约 16.02%、2027 年增长约 18.99% 连乘，2027 年约为 99.92，基本回到 2025 年水平。这是基数演示，不是另一套预测。</Note>
+        <p className="section-sub"><strong>什么会改变预测：</strong>伊拉克重点看石油实际产量、出口和运输恢复；约旦重点看旅游收入、出口、能源进口成本和改革进度。这些是跟踪因素，不是 IMF 已公开的逐年分项。名义美元 GDP 还受本国价格水平和汇率影响，不能只用实际增速倒推。</p>
+      </section>
+      <SourceLinks keys={["imf", "imfWEOFile", "imfWEOMethod", "imfWEOChapter", "imfJordanReview"]}/>
     </>;
   }
   if (id === "structural") {

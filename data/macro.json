@@ -143,7 +143,8 @@
         "2025": 61.697074,
         "2026": 64.880394,
         "2027": 68.501255,
-        "2028": 72.253809
+        "2028": 72.253809,
+        "2029": 76.206
       },
       "IRQ": {
         "2023": 270.798776,
@@ -151,7 +152,8 @@
         "2025": 264.167401,
         "2026": 245.234059,
         "2027": 285.760759,
-        "2028": 307.204947
+        "2028": 307.204947,
+        "2029": 317.531
       }
     }
   },
@@ -1746,6 +1748,24 @@
     }
   ],
   "sources": {
+    "imfWEOMethod": {
+      "publisher": "IMF WEO 预测方法",
+      "name": "FAQ：国别团队自下而上预测，并与全球汇总反复校准",
+      "url": "https://data.imf.org/en/Datasets/WEO/Frequently-Asked-Questions",
+      "asOf": "方法说明"
+    },
+    "imfWEOChapter": {
+      "publisher": "IMF WEO 正文",
+      "name": "2026 年 10 月版第一章：基线展望与能源供给恢复",
+      "url": "https://www.elibrary.imf.org/display/book/9798229055079/CH001.xml",
+      "asOf": "2026 年 10 月"
+    },
+    "imfJordanReview": {
+      "publisher": "IMF 约旦项目审查",
+      "name": "约旦中期增长、改革与外部风险背景（非 WEO 预测分项）",
+      "url": "https://www.elibrary.imf.org/view/journals/002/2026/146/article-A001-en.xml",
+      "asOf": "2026 年 6 月"
+    },
     "imfWEOFile": {
       "publisher": "IMF WEO 原始工作簿",
       "name": "2026 年 10 月 Countries 工作表（NGDPD、NGDP_RPCH 及最后实绩年份）",
