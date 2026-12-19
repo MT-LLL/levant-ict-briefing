@@ -91,3 +91,6 @@ LLM_API_KEY=sk-xxx python scripts/draft_briefing.py  # 实际生成 legacy/wN-N.
 - GitHub Actions 定时任务可能有数十分钟延迟，对双周频率无影响
 
 © 2026 伊拉克代表处 · 李辉 00621351 · MSSD AI 团队
+
+### 宏观走势图与官方行情
+新建时间序列折线图时，复用 `MacroLineChart` 的缩放、时间窗平移与定位；船舶通行使用同样交互的专用周图。保留来源、单位和观测时间，预测用虚线，缺测不填零。价格和汇率显示官方最新发布，不标为盘中可成交价。

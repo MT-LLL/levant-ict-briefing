@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { Activity, BarChart3, BookOpen, ChevronDown, CircleDollarSign, Container, Database, ExternalLink, Fuel, Globe2, Landmark, LineChart as LineIcon, Search, Ship, TrendingUp, X, type LucideIcon } from "lucide-react";
 import data from "@/data/macro.json";
 import { MacroBarChart, MacroLineChart } from "@/components/macro-charts";
+import { EnergyPriceMonitor, OfficialExchangeMonitor } from "@/components/macro-markets";
 import { GulfFreight } from "@/components/gulf-freight";
 import { HormuzMonitor } from "@/components/hormuz-monitor";
 import { OperatorFinancials } from "@/components/operator-financials";
@@ -20,11 +21,12 @@ const countryCodes = ["IRQ", "JOR", "LBN"];
 const colors = { IRQ: data.countries.IRQ.color, JOR: data.countries.JOR.color, LBN: data.countries.LBN.color };
 const modules: Module[] = [
   { id: "overview", title: "国家宏观总览（7）", description: "经济规模、增长、物价、债务、外部账户、就业与人口的最新可比快照。", category: "宏观经济", status: "已接入", icon: Globe2 },
+  { id: "fx", title: "官方汇率｜IQD、USD、RMB、JOD、LBP", description: "以 1 美元为基准，展示四种货币的官方参考报价、观测日期与来源。", category: "宏观经济", status: "已接入", icon: CircleDollarSign },
   { id: "gdp-path", title: "IMF WEO：实际 GDP 增速（2024—2028）", description: "展示五年实际 GDP 增速，明确区分历史值、估计值和预测值。", category: "宏观经济", status: "已接入", icon: TrendingUp },
   { id: "structural", title: "国家固定及结构性指标", description: "国土、人口、城镇化、移动与固定宽带、航空客运等结构性指标。", category: "国家结构", status: "已接入", icon: Landmark },
   { id: "hormuz", title: "霍尔木兹海峡通行监测", description: "IMF PortWatch 船舶通行统计与官方航运公告分开展示，并标明数据日期。", category: "能源与航运", status: "已接入", icon: Ship },
   { id: "gulf", title: "波斯湾态势与运价指数", description: "实时查询最新发布的霍尔木兹通行数据，全年折线图可缩放至单周，并查看官方运价入口。", category: "能源与航运", status: "部分数据", icon: Activity },
-  { id: "prices", title: "国际油价与天然气价格", description: "布伦特原油与 Henry Hub 天然气月度均价，截至 2026 年 10 月。", category: "能源与航运", status: "已接入", icon: Fuel },
+  { id: "prices", title: "国际油价与天然气价格", description: "EIA 日度原油与天然气现货价，按各自单位绘图，可缩放并定位日期。", category: "能源与航运", status: "已接入", icon: Fuel },
   { id: "production", title: "各国油气产销量", description: "伊拉克生产、出口和炼油能力；其他国家不填造非同口径产量。", category: "能源与财政", status: "部分数据", icon: Fuel },
   { id: "fiscal", title: "油气与非油财政收入", description: "伊拉克中央政府油气与非油收入，列示本币规模及 GDP 占比。", category: "能源与财政", status: "部分数据", icon: CircleDollarSign },
   { id: "swf", title: "各国主权财富基金", description: "仅列可比的公开 AUM；三国首版均不以石油收入或央行储备冒充基金规模。", category: "资本市场", status: "口径说明", icon: Landmark },
@@ -97,7 +99,7 @@ function DetailContent({ id }: { id: string }) {
     </>;
   }
   if (id === "hormuz") {
-    return <HormuzMonitor/>;
+    return <HormuzMonitor expandedYear/>;
   }
   if (id === "gulf") {
     return <div className="gulf-module">
@@ -109,15 +111,8 @@ function DetailContent({ id }: { id: string }) {
       </details>
     </div>;
   }
-  if (id === "prices") {
-    const chartRows = data.energyPrices.slice(-25);
-    return <>
-      <Note>两种品种单位不同，图中仅比较各自价格轨迹，不计算价差。月度值由每日现货价格算术平均。</Note>
-      <MacroLineChart labels={chartRows.map(row => row.date)} series={[{ name: "布伦特原油（美元/桶）", color: "#b7791f", values: chartRows.map(row => row.brent) }, { name: "Henry Hub 天然气（美元/百万英热单位）", color: "#2563eb", values: chartRows.map(row => row.henryHub) }]}/>
-      <DataTable headers={["月份", "布伦特（美元/桶）", "Henry Hub（美元/百万英热单位）"]} rows={data.energyPrices.slice(-6).reverse().map(row => [row.date, fmt(row.brent, 2), fmt(row.henryHub, 2)])}/>
-      <SourceLinks keys={["fredBrent", "fredGas"]}/>
-    </>;
-  }
+  if (id === "fx") return <OfficialExchangeMonitor/>;
+  if (id === "prices") return <EnergyPriceMonitor/>;
   if (id === "production") {
     return <>
       <h3 className="macro-subtitle">伊拉克油气生产与出口（2024）</h3><MacroBarChart items={data.iraqEnergy.map(row => ({ label: row.metric, value: row.value }))} unit="百万桶/日" color="#b7791f"/>
@@ -213,6 +208,7 @@ export function MacroDashboard() {
     {active && <section id="macro-detail" className="macro-detail" aria-live="polite"><div className="macro-detail-head"><div><span className="macro-detail-category">{active.category}</span><h2>{active.title}</h2><p>{active.description}</p></div><button onClick={() => setSelected(null)} aria-label="收起详情"><X size={18}/></button></div><div className="macro-detail-body"><DetailContent id={active.id}/></div></section>}
   </div>;
 }
+
 
 
 
