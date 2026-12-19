@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { Building2, CalendarDays, ChevronDown, CircleDollarSign, Database, ExternalLink, Landmark, Lightbulb, Search, ShieldCheck, Target, TrendingUp, UsersRound, X } from "lucide-react";
-import { InsightsRefresh } from "@/components/insights-refresh";
+import { InsightModuleUpdates, InsightsRefresh, translatedInsights, useInsightsSnapshot } from "@/components/insights-refresh";
 import data from "@/data/customers.json";
 import { OperatorFinancials } from "@/components/operator-financials";
 
@@ -37,32 +37,35 @@ export function CustomerInsights() {
   const [country, setCountry] = useState<CountryFilter>("ALL");
   const [category, setCategory] = useState("ALL");
   const [expanded, setExpanded] = useState<string | null>(null);
+  const updates = useInsightsSnapshot("customers");
+  const live = useMemo(() => translatedInsights(updates, "customers", country), [updates.data, country]);
+  const liveFor = (id: string) => live.filter(row => row.targets?.customers?.includes(id));
 
   const visible = useMemo(() => {
     const needle = query.trim().toLowerCase();
     return categories.filter(item => {
       if (category !== "ALL" && item.id !== category) return false;
       if (!needle) return true;
-      const haystack = [item.name, item.summary, ...item.customers, item.foundation, item.budget, item.strategy, item.operation, ...item.value, ...item.dynamics.flatMap(event => [event.title, event.detail])].join(" ").toLowerCase();
+      const haystack = [item.name, item.summary, ...item.customers, item.foundation, item.budget, item.strategy, item.operation, ...item.value, ...item.dynamics.flatMap(event => [event.title, event.detail]), ...live.filter(row => row.targets?.customers?.includes(item.id)).map(row => row.titleZh)].join(" ").toLowerCase();
       return haystack.includes(needle);
     });
-  }, [query, category]);
+  }, [query, category, live]);
 
-  const dynamicCount = categories.reduce((sum, item) => sum + item.dynamics.length, 0);
+  const dynamicCount = categories.reduce((sum, item) => sum + item.dynamics.length, 0) + new Set(live.filter(row => row.targets?.customers?.some(id => categories.some(category => category.id === id))).map(row => row.url)).size;
   const dynamicsFor = (item: Category) => item.dynamics.filter(event => country === "ALL" || event.country === country);
   const reset = () => { setQuery(""); setCountry("ALL"); setCategory("ALL"); setExpanded(null); };
   const chooseCategory = (id: string) => { setCategory(id); setExpanded(null); };
 
   return <div className="customer-page">
     <div className="customer-heading"><div><div className="eyebrow">Customer Intelligence · Sector Ledger</div><h1><UsersRound size={26}/>客户洞察</h1><p>按客户行业梳理伊拉克、约旦、黎巴嫩的主营组织、预算战略、近期动态、经营观察与价值建议</p></div><div className="customer-updated"><Database size={15}/><span>公开资料核验至<strong>{data.meta.updated}</strong></span></div></div>
-    <InsightsRefresh group="customers" country={country}/>
+    <InsightsRefresh group="customers" country={country} state={updates}/>
     <div className="customer-method"><ShieldCheck size={19}/><p>{data.meta.note}</p></div>
     <div className="customer-kpis"><div><span>客户分类</span><strong>{categories.length}</strong><small>覆盖图片中的行业体系</small></div><div><span>覆盖国家</span><strong>3</strong><small>伊拉克 · 约旦 · 黎巴嫩</small></div><div><span>公开动态</span><strong>{dynamicCount}</strong><small>逐条标注国家与披露日期</small></div><div><span>核验来源</span><strong>{Object.keys(sources).length}</strong><small>官方及可信机构资料</small></div></div>
 
     <div className="customer-controls">
       <label className="customer-search"><Search size={16}/><input value={query} onChange={event => setQuery(event.target.value)} placeholder="搜索客户、战略、动态或产品场景" aria-label="搜索客户洞察"/>{query && <button onClick={() => setQuery("")} aria-label="清空搜索"><X size={14}/></button>}</label>
       <div className="customer-country-filter" aria-label="国家筛选">{(["ALL", ...countryCodes] as CountryFilter[]).map(code => <button key={code} className={country === code ? "active" : ""} onClick={() => setCountry(code)}>{code === "ALL" ? "三国" : `${data.countries[code].flag} ${data.countries[code].name}`}</button>)}</div>
-      <div className="customer-category-filter" aria-label="客户分类筛选"><button className={category === "ALL" ? "active" : ""} onClick={() => chooseCategory("ALL")}>全部 <span>{categories.length}</span></button>{categories.map(item => <button key={item.id} className={category === item.id ? "active" : ""} onClick={() => chooseCategory(item.id)}>{item.name}<span>{dynamicsFor(item).length}</span></button>)}</div>
+      <div className="customer-category-filter" aria-label="客户分类筛选"><button className={category === "ALL" ? "active" : ""} onClick={() => chooseCategory("ALL")}>全部 <span>{categories.length}</span></button>{categories.map(item => <button key={item.id} className={category === item.id ? "active" : ""} onClick={() => chooseCategory(item.id)}>{item.name}<span>{dynamicsFor(item).length + liveFor(item.id).length}</span></button>)}</div>
     </div>
 
     <div className="customer-ledger">
@@ -70,7 +73,10 @@ export function CustomerInsights() {
       <div className="customer-table-head"><span>分类</span><span>基础</span><span>预算／战略</span><span>最新动态</span><span>经营</span><span>价值</span><span/></div>
       <div className="customer-table-body">{visible.map(item => {
         const events = dynamicsFor(item);
-        const latest = events[0];
+        const refreshRows = liveFor(item.id);
+        const latestStored = [...events].sort((a,b) => b.date.localeCompare(a.date))[0];
+        const top = refreshRows[0];
+        const latest = top && (!latestStored || top.date >= latestStored.date) ? { date: top.date, title: top.titleZh } : latestStored;
         const open = expanded === item.id;
         return <article key={item.id} className={`customer-record ${open ? "expanded" : ""}`}>
           <button className="customer-row" onClick={() => setExpanded(open ? null : item.id)} aria-expanded={open} aria-controls={`customer-${item.id}`}>
@@ -92,6 +98,7 @@ export function CustomerInsights() {
               <DetailSection icon={TrendingUp} title="经营｜运营与市场观察"><p>{item.operation}</p></DetailSection>
             </div>
             <DetailSection icon={CalendarDays} title={`动态｜${country === "ALL" ? "三国" : data.countries[country].name}公开记录`}>
+              <InsightModuleUpdates rows={refreshRows} title="每日更新｜中文动态"/>
               {events.length ? <div className="customer-dynamic-list">{events.map(event => <div key={`${event.date}-${event.title}`}><div className="customer-dynamic-meta"><span>{data.countries[event.country].flag} {data.countries[event.country].name}</span><time>{event.date}</time></div><h4>{event.title}</h4><p>{event.detail}</p><SourceLinks ids={event.sources}/></div>)}</div> : <div className="customer-inline-empty">本轮未检索到该国的分类近期动态，不代表当地没有相关业务或项目。</div>}
             </DetailSection>
             <DetailSection icon={Lightbulb} title="价值｜我方研判与建议"><ul className="customer-value-list">{item.value.map(value => <li key={value}>{value}</li>)}</ul></DetailSection>

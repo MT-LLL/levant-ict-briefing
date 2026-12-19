@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { ArrowRight, BadgeCheck, BriefcaseBusiness, Building2, CalendarDays, ChevronDown, CircleAlert, Database, ExternalLink, Globe2, Handshake, History, Search, ShieldCheck, X } from "lucide-react";
-import { InsightsRefresh } from "@/components/insights-refresh";
+import { InsightModuleUpdates, InsightsRefresh, translatedInsights, useInsightsSnapshot } from "@/components/insights-refresh";
 import data from "@/data/competitors.json";
 
 type CountryCode = "IRQ" | "JOR" | "LBN";
@@ -74,6 +74,11 @@ export function CompetitorInsights() {
   const [recordType, setRecordType] = useState<"ALL" | RecordType>("ALL");
   const [query, setQuery] = useState("");
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
+  const updates = useInsightsSnapshot("competitors");
+  const live = useMemo(() => translatedInsights(updates, "competitors", country), [updates.data, country]);
+  const byVendor = (id: string) => live.filter(row => row.targets?.competitors?.includes(id));
+  const siteCategory = recordType === "ALL" || recordType === "official";
+  const selectedUpdates = siteCategory ? byVendor(vendor).filter(row => !query.trim() || row.titleZh.toLowerCase().includes(query.trim().toLowerCase())) : [];
 
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -92,7 +97,7 @@ export function CompetitorInsights() {
 
   return <div className="competitor-page">
     <div className="competitor-heading"><div><div className="eyebrow">Vendor Intelligence · Evidence Ledger</div><h1><BriefcaseBusiness size={26}/>友商洞察</h1><p>重点厂商在伊拉克、约旦、黎巴嫩的公开动态、客户生态、主营业务与战略方向</p></div><div className="competitor-updated"><Database size={15}/><span>公开资料核验至<strong>{data.meta.updated}</strong></span></div></div>
-    <InsightsRefresh group="competitors" country={country}/>
+    <InsightsRefresh group="competitors" country={country} state={updates} target={vendor === "ALL" ? undefined : vendor}/>
     <div className="competitor-method"><ShieldCheck size={19}/><div><strong>项目、历史与渠道证据分层</strong><p>{data.meta.note}“本轮无公开记录”仅描述本次检索结果。</p></div></div>
     <div className="competitor-kpis"><div><span>重点厂商</span><strong>{vendors.length}</strong><small>覆盖网络、IT、云与 AI</small></div><div><span>公开记录</span><strong>{records.length}</strong><small>逐条回溯原始来源</small></div><div><span>2023 年以来官方记录</span><strong>{officialRecent}</strong><small>不含渠道自述及未标日期案例</small></div><div><span>覆盖国家</span><strong>3</strong><small>伊拉克 · 约旦 · 黎巴嫩</small></div></div>
 
@@ -109,8 +114,10 @@ export function CompetitorInsights() {
       <div className="competitor-content">
         {!selected && <section className="competitor-landscape"><div className="competitor-section-title"><div><h2>厂商竞争版图</h2><p>选择厂商查看主营业务、三国覆盖和完整证据链</p></div><span>6 家重点厂商</span></div><div className="competitor-vendor-grid">{vendors.map(item => {
           const rows = records.filter(record => record.vendor === item.id);
-          const latest = [...rows].sort((a, b) => b.sortDate.localeCompare(a.sortDate))[0];
-          return <button key={item.id} className="competitor-vendor-card" onClick={() => chooseVendor(item.id)} style={{ "--vendor-color": item.color } as React.CSSProperties}><div className="competitor-vendor-card-head"><span>{item.monogram}</span><div><h3>{item.name}</h3><p>{item.english}</p></div><ArrowRight size={16}/></div><span className="competitor-vendor-category">{item.category}</span><p className="competitor-vendor-summary">{item.summary}</p><div className="competitor-card-countries">{countryCodes.map(code => <span key={code} className={rows.some(row => row.country === code) ? "covered" : ""}>{data.countries[code].flag} {data.countries[code].name}</span>)}</div><div className="competitor-vendor-card-foot"><span>{rows.length} 条公开记录</span><span>{latest ? `最近：${latest.date}` : "仅全球业务画像"}</span></div></button>;
+          const existingLatest = [...rows].sort((a, b) => b.sortDate.localeCompare(a.sortDate))[0];
+          const fresh = byVendor(item.id);
+          const latest = fresh[0] && (!existingLatest || fresh[0].date >= existingLatest.sortDate) ? fresh[0] : existingLatest;
+          return <button key={item.id} className="competitor-vendor-card" onClick={() => chooseVendor(item.id)} style={{ "--vendor-color": item.color } as React.CSSProperties}><div className="competitor-vendor-card-head"><span>{item.monogram}</span><div><h3>{item.name}</h3><p>{item.english}</p></div><ArrowRight size={16}/></div><span className="competitor-vendor-category">{item.category}</span><p className="competitor-vendor-summary">{item.summary}</p><div className="competitor-card-countries">{countryCodes.map(code => <span key={code} className={rows.some(row => row.country === code) ? "covered" : ""}>{data.countries[code].flag} {data.countries[code].name}</span>)}</div><div className="competitor-vendor-card-foot"><span>{rows.length} 条档案 · {fresh.length} 条更新</span><span>{latest ? `最近：${latest.date}` : "仅全球业务画像"}</span></div></button>;
         })}</div></section>}
 
         {selected && <section className="competitor-profile" style={{ "--vendor-color": selected.color } as React.CSSProperties}>
@@ -119,6 +126,7 @@ export function CompetitorInsights() {
           <div className="competitor-strategy-tags">{selected.strategy.map(item => <span key={item}>{item}</span>)}</div>
           <div className="competitor-business-grid">{selected.business.map((item, index) => <div key={item.name}><span>0{index + 1}</span><h3>{item.name}</h3><p>{item.detail}</p></div>)}</div>
           <SourceLinks sources={selected.businessSources} business/>
+          <InsightModuleUpdates rows={selectedUpdates} title="每日更新｜该厂商中文动态"/>
           <div className="competitor-coverage"><h3>三国公开覆盖状态</h3><div>{countryCodes.map(code => <CountryStatus key={code} vendor={selected.id} code={code} choose={setCountry}/>)}</div></div>
         </section>}
 

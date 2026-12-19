@@ -1,19 +1,22 @@
+"use client";
+
 import { Building2, ExternalLink, Scale, ShieldAlert, TrendingUp } from "lucide-react";
 import { Badge, Card } from "@/components/ui";
-import { InsightsRefresh } from "@/components/insights-refresh";
+import { InsightModuleUpdates, InsightsRefresh, translatedInsights, useInsightsSnapshot } from "@/components/insights-refresh";
 import analysis from "@/data/compliance-analysis.json";
 
 const dimensionLabels = Object.fromEntries(analysis.method.map(item => [item.id, item.label]));
 const countryColors: Record<string, string> = { iq: "#c13515", jo: "#2563eb", lb: "#2f7a2f" };
 
 export default function CompliancePage() {
+  const updates = useInsightsSnapshot("compliance");
   return <>
     <div className="hero">
       <div><div className="eyebrow">Compliance & Business Environment</div><h1>合规与营商分析</h1><p>{analysis.issue.replace("-", "—")} 快照 · 六维加权评分 · 风险、证据与行动建议</p></div>
       <Badge tone="amber"><Scale size={12}/> 更新于 {analysis.generated}</Badge>
     </div>
 
-    <InsightsRefresh group="compliance"/>
+    <InsightsRefresh group="compliance" state={updates}/>
     <Card className="card-pad methodology-card">
       <div className="section-head"><div><div className="section-title">评分规则</div><div className="section-sub">总分 = 各维度得分 × 权重；10 分代表风险更低、营商条件更成熟</div></div><Badge>0—10 分</Badge></div>
       <div className="method-grid">{analysis.method.map(item => <div className="method-item" key={item.id}><div><strong>{item.label}</strong><Badge tone="amber">{item.weight}%</Badge></div><p>{item.description}</p></div>)}</div>
@@ -33,6 +36,7 @@ export default function CompliancePage() {
           <div className="dimension-label"><span>{dimensionLabels[dimension.id]}</span><strong>{dimension.score.toFixed(1)}</strong></div>
           <div className="progress"><span style={{ width: `${dimension.score * 10}%`, background: color }}/></div>
           <p>{dimension.assessment}</p>
+          <InsightModuleUpdates rows={translatedInsights(updates, "compliance", country.code, dimension.id)} title="每日更新｜本维度公告" limit={3}/>
         </div>)}</div>
         <div className="compliance-detail-grid">
           <div><h3><ShieldAlert size={14}/>重点监控</h3><ul>{country.watchlist.map(item => <li key={item}>{item}</li>)}</ul></div>

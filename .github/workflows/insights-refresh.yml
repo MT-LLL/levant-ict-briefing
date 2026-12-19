@@ -12,7 +12,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,6 +24,12 @@ jobs:
       - run: pip install requests beautifulsoup4
       - name: Check public first-party sources
         run: python scripts/sync-insights.py
+      - name: Translate public titles and route verified disclosures
+        run: python scripts/localize-insights.py
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: kimi-k3
       - name: Save the verified snapshot
         id: save
         run: |
@@ -40,3 +46,4 @@ jobs:
         run: gh workflow run pages.yml --ref main
         env:
           GH_TOKEN: ${{ github.token }}
+

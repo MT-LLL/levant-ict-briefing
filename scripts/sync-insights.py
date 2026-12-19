@@ -131,7 +131,7 @@ def parse_payload(spec, content):
                 continue
             append(item.findtext("title"), item.findtext("link"), d if d and d <= TODAY else None)
     else:
-        page = BeautifulSoup(content, "html.parser")
+        page = BeautifulSoup(content.decode("utf-8") if kind == "tra" else content, "html.parser")
         for a in page.select("a[href]"):
             title = a.get_text(" ", strip=True)
             href = a["href"]
@@ -215,7 +215,13 @@ def main():
                     results = tasks[key].result()
                     if cached and max(r["date"] for r in results) < max(r["date"] for r in cached.values()):
                         raise ValueError("official source older than checked copy")
-                    merged = {**cached, **{r["url"]: r for r in results}}
+                    updated = {}
+                    for r in results:
+                        prev = cached.get(r["url"], {})
+                        if prev.get("title") == r["title"] and prev.get("titleZh"):
+                            r["titleZh"] = prev["titleZh"]
+                        updated[r["url"]] = r
+                    merged = {**cached, **updated}
                     rows = sorted(merged.values(), key=lambda r: (r["date"], r["url"]), reverse=True)[:18]
                     feed.update(status="ok", count=len(results), lastSuccessAt=CHECKED)
                     print(key, len(results), results[0]["date"])
@@ -239,3 +245,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
