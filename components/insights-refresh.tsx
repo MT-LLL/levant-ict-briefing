@@ -23,9 +23,15 @@ function localTime(value?: string) {
   if (!value || !Number.isFinite(Date.parse(value))) return "—";
   return new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Baghdad",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date(value));
 }
+export function InsightRefreshDate({ checkedAt }: { checkedAt: string }) {
+  const displayed = localTime(checkedAt);
+  if (displayed === "—") return <span>暂无后台采集记录</span>;
+  return <span>信源刷新 <strong><time dateTime={checkedAt} title={`最近一次后台采集：${displayed}（巴格达时间）`}>{displayed}</time></strong><small>（巴格达）</small></span>;
+}
 export function useInsightsSnapshot(group: Group) {
   const [data, setData] = useState(initial), [busy, setBusy] = useState(false), [message, setMessage] = useState("");
   const active = useRef(false);
+  const latest = useRef(initial);
   const refresh = useCallback(async (manual = false) => {
     if (active.current) return;
     active.current = true;
@@ -37,8 +43,11 @@ export function useInsightsSnapshot(group: Group) {
       if (!response.ok) throw Error("snapshot");
       const next: Snapshot = await response.json();
       if (next.schema !== 1 || !Array.isArray(next.feeds) || !Array.isArray(next.groups?.[group]) || !Number.isFinite(Date.parse(next.checkedAt))) throw Error("schema");
-      setData(current => next.checkedAt >= current.checkedAt ? next : current);
-      if (manual) setMessage(`已重新读取已发布数据。后台最近检查：${localTime(next.checkedAt)}（巴格达）。`);
+      if (Date.parse(next.checkedAt) >= Date.parse(latest.current.checkedAt)) {
+        latest.current = next;
+        setData(next);
+      }
+      if (manual) setMessage(`已重新读取已发布数据。后台最近检查：${localTime(latest.current.checkedAt)}（巴格达）。`);
     } catch {
       if (manual) setMessage("暂时读不到发布数据，保留上次结果。");
     } finally { active.current = false; setBusy(false); }

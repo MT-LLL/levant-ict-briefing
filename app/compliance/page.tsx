@@ -2,7 +2,7 @@
 
 import { Building2, ExternalLink, Scale, ShieldAlert, TrendingUp } from "lucide-react";
 import { Badge, Card } from "@/components/ui";
-import { InsightModuleUpdates, InsightsRefresh, translatedInsights, useInsightsSnapshot } from "@/components/insights-refresh";
+import { InsightRefreshDate, InsightModuleUpdates, InsightsRefresh, translatedInsights, useInsightsSnapshot } from "@/components/insights-refresh";
 import analysis from "@/data/compliance-analysis.json";
 
 const dimensionLabels = Object.fromEntries(analysis.method.map(item => [item.id, item.label]));
@@ -12,8 +12,8 @@ export default function CompliancePage() {
   const updates = useInsightsSnapshot("compliance");
   return <>
     <div className="hero">
-      <div><div className="eyebrow">Compliance & Business Environment</div><h1>合规与营商分析</h1><p>{analysis.issue.replace("-", "—")} 快照 · 六维加权评分 · 风险、证据与行动建议</p></div>
-      <Badge tone="amber"><Scale size={12}/> 更新于 {analysis.generated}</Badge>
+      <div><div className="eyebrow">Compliance & Business Environment</div><h1>合规与营商分析</h1><p>{analysis.issue.replace("-", "—")} 评分研判快照（{analysis.generated}） · 六维加权评分 · 风险、证据与行动建议</p></div>
+      <Badge tone="amber"><Scale size={12}/><InsightRefreshDate checkedAt={updates.data.checkedAt}/></Badge>
     </div>
 
     <InsightsRefresh group="compliance" state={updates}/>
