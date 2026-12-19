@@ -21,7 +21,7 @@ const modules: Module[] = [
   { id: "historical-snapshot", title: "IMF WEO 与世界银行：2024 历史基准", description: "三国七项指标采用 2024 年同年的历史值；阿盟联合报告作区域背景交叉参考。", category: "宏观经济", status: "已接入", icon: Database },
   { id: "gdp-path", title: "IMF WEO：实际 GDP 增速（2024—2028）", description: "展示五年实际 GDP 增速，明确区分历史值、估计值和预测值。", category: "宏观经济", status: "已接入", icon: TrendingUp },
   { id: "structural", title: "国家固定及结构性指标", description: "国土、人口、城镇化、移动与固定宽带、航空客运等结构性指标。", category: "国家结构", status: "已接入", icon: Landmark },
-  { id: "hormuz", title: "霍尔木兹海峡通行监测", description: "IMF PortWatch 周度趋势叠加 AIS 实时状态，支持自动与手动检测最新读数。", category: "能源与航运", status: "已接入", icon: Ship },
+  { id: "hormuz", title: "霍尔木兹海峡通行监测", description: "IMF PortWatch 船舶通行统计与官方航运公告分开展示，并标明数据日期。", category: "能源与航运", status: "已接入", icon: Ship },
   { id: "gulf", title: "波斯湾态势与运价指数", description: "海峡通行暴露、绕行能力与高频运价数据的公开可用性说明。", category: "能源与航运", status: "部分数据", icon: Activity },
   { id: "prices", title: "国际油价与天然气价格", description: "布伦特原油与 Henry Hub 天然气月度均价，截至 2026 年 10 月。", category: "能源与航运", status: "已接入", icon: Fuel },
   { id: "production", title: "各国油气产销量", description: "伊拉克生产、出口和炼油能力；其他国家不填造非同口径产量。", category: "能源与财政", status: "部分数据", icon: Fuel },
@@ -102,7 +102,7 @@ function DetailContent({ id }: { id: string }) {
   if (id === "gulf") {
     return <>
       <DataTable headers={["关键暴露／替代能力", "数值", "单位"]} rows={data.gulfInfrastructure.map(row => [row.item, row.value, row.unit])}/>
-      <h3 className="macro-subtitle">高频数据接入状态</h3><DataTable headers={["数据项", "当前状态", "处理方式"]} rows={[["波斯湾周度船舶态势", "已接入", "霍尔木兹模块展示 IMF PortWatch 日度序列、周度均值与 AIS 实时监测"], ["油轮／集装箱运价指数", "未接入", "Baltic Exchange 完整历史序列需授权，仅保留官方入口"], ["海峡油流量与绕行能力", "已接入", "采用 EIA 公开基准"]]}/>
+      <h3 className="macro-subtitle">高频数据接入状态</h3><DataTable headers={["数据项", "当前状态", "处理方式"]} rows={[["波斯湾周度船舶态势", "已接入", "霍尔木兹模块展示 IMF PortWatch 日度统计、周度均值与官方公告"], ["油轮／集装箱运价指数", "未接入", "Baltic Exchange 完整历史序列需授权，仅保留官方入口"], ["海峡油流量与绕行能力", "已接入", "采用 EIA 公开基准"]]}/>
       <SourceLinks keys={["eia2025", "portwatch", "baltic"]}/>
     </>;
   }
@@ -214,3 +214,4 @@ export function MacroDashboard() {
     {active && <section id="macro-detail" className="macro-detail" aria-live="polite"><div className="macro-detail-head"><div><span className="macro-detail-category">{active.category}</span><h2>{active.title}</h2><p>{active.description}</p></div><button onClick={() => setSelected(null)} aria-label="收起详情"><X size={18}/></button></div><div className="macro-detail-body"><DetailContent id={active.id}/></div></section>}
   </div>;
 }
+
