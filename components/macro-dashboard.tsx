@@ -21,8 +21,8 @@ const countryCodes = ["IRQ", "JOR", "LBN"];
 const colors = { IRQ: data.countries.IRQ.color, JOR: data.countries.JOR.color, LBN: data.countries.LBN.color };
 const modules: Module[] = [
   { id: "overview", title: "国家宏观总览（7）", description: "经济规模、增长、物价、债务、外部账户、就业与人口的最新可比快照。", category: "宏观经济", status: "已接入", icon: Globe2 },
-  { id: "fx", title: "官方汇率｜IQD、USD、RMB、JOD、LBP", description: "以 1 美元为基准，展示四种货币的官方参考报价、观测日期与来源。", category: "宏观经济", status: "已接入", icon: CircleDollarSign },
-  { id: "gdp-path", title: "IMF WEO：实际 GDP 增速（2024—2028）", description: "展示五年实际 GDP 增速，明确区分历史值、估计值和预测值。", category: "宏观经济", status: "已接入", icon: TrendingUp },
+  { id: "fx", title: "官方汇率｜IQD、USD、RMB、JOD、LBP", description: "以 1 美元为基准，展示官方参考报价、来源和近一年日度折线；个别币种历史覆盖不足。", category: "宏观经济", status: "已接入", icon: CircleDollarSign },
+  { id: "gdp-path", title: "IMF WEO：GDP 总量与实际增速（2024—2028）", description: "三国名义 GDP（十亿美元）与实际 GDP 年增长率分图、分表，保留未披露值。", category: "宏观经济", status: "已接入", icon: TrendingUp },
   { id: "structural", title: "国家固定及结构性指标", description: "国土、人口、城镇化、移动与固定宽带、航空客运等结构性指标。", category: "国家结构", status: "已接入", icon: Landmark },
   { id: "hormuz", title: "霍尔木兹海峡通行监测", description: "IMF PortWatch 船舶通行统计与官方航运公告分开展示，并标明数据日期。", category: "能源与航运", status: "已接入", icon: Ship },
   { id: "gulf", title: "波斯湾态势与运价指数", description: "实时查询最新发布的霍尔木兹通行数据，全年折线图可缩放至单周，并查看官方运价入口。", category: "能源与航运", status: "部分数据", icon: Activity },
@@ -78,12 +78,23 @@ function DetailContent({ id }: { id: string }) {
     </>;
   }
   if (id === "gdp-path") {
-    const labels = Array.from({ length: 5 }, (_, i) => String(2024 + i));
+    const labels = ["2024", "2025", "2026", "2027", "2028"];
+    const metrics = [
+      { key: "nominal", title: "名义 GDP 总量", unit: "十亿美元", precision: 1, description: "现价美元口径（IMF 指标 NGDPD）。总量受物价及汇率影响，不等于实际经济增长。" },
+      { key: "growth", title: "实际 GDP 增速", unit: "%", precision: 2, description: "按不变价计算的年度同比（IMF 指标 NGDP_RPCH），与名义 GDP 使用不同纵轴。" },
+    ] as const;
     return <>
-      <Note>2024 为历史值，2025 为估计值，2026—2028 为 IMF WEO 预测。黎巴嫩 2026—2028 年没有本次 WEO 序列，保留为空值。</Note>
-      <MacroLineChart labels={labels} unit="%" forecastFrom="2026" series={countryCodes.map(code => ({ name: data.countries[code as keyof typeof data.countries].name, color: colors[code as keyof typeof colors], values: labels.map(year => macroValue("growth", code, Number(year))) }))}/>
-      <DataTable headers={["年份", "数据属性", "伊拉克", "约旦", "黎巴嫩"]} rows={labels.map(year => [year, Number(year) <= 2024 ? "历史" : Number(year) === 2025 ? "估计" : "预测", ...countryCodes.map(code => fmt(macroValue("growth", code, Number(year)), 1))])}/>
-      <SourceLinks keys={["imf"]}/>
+      <Note>同一数据版本：IMF《世界经济展望》2026 年 10 月版。伊拉克、约旦 2024—2025 年为实绩，2026—2028 年为 IMF 预测；黎巴嫩 2024 年为实绩、2025 年为估计，之后未发布两项数据。预测和估计均以虚线标示，不补零或外推。</Note>
+      {metrics.map(metric => <section className="hormuz-panel" style={{marginBlock:"14px"}} key={metric.key}>
+        <h3 className="macro-subtitle">{metric.title}（{metric.unit}）</h3>
+        <p className="section-sub">{metric.description}</p>
+        <MacroLineChart labels={labels} unit={metric.unit} precision={metric.precision} forecastFrom="2026" series={countryCodes.map(code => ({ name: data.countries[code as keyof typeof data.countries].name, color: colors[code as keyof typeof colors], values: labels.map(year => macroValue(metric.key, code, Number(year))), dashedFrom: code==="LBN"?"2025":undefined, estimateAt: code==="LBN"?"2025":undefined }))}/>
+        <DataTable headers={["年份", "数据时期", "伊拉克", "约旦", "黎巴嫩"]} rows={labels.map(year => [year, year === "2024" ? "实绩" : year === "2025" ? "实绩／估计" : "IMF 预测", ...countryCodes.map(code => {
+          const v = macroValue(metric.key, code, Number(year));
+          return v === null ? "未发布" : fmt(v, metric.precision) + (metric.key === "growth" ? "%" : "") + (code === "LBN" && year === "2025" ? "（估计）" : "");
+        })])}/>
+      </section>)}
+      <SourceLinks keys={["imf", "imfWEOFile"]}/>
     </>;
   }
   if (id === "structural") {

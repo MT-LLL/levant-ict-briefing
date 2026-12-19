@@ -3,7 +3,7 @@
 import { useId,useState } from "react";
 import { Minus,Plus } from "lucide-react";
 
-type LineSeries={name:string;color:string;values:(number|null)[]};
+type LineSeries={name:string;color:string;values:(number|null)[];dashedFrom?:string;estimateAt?:string};
 const valid=(n:number|null|undefined):n is number=>typeof n==="number"&&Number.isFinite(n);
 export function MacroLineChart({labels,series,unit="",forecastFrom,calendar=false,precision=4}:{labels:string[];series:LineSeries[];unit?:string;forecastFrom?:string;calendar?:boolean;precision?:number}){
   const id=useId().replace(/:/g,"");
@@ -73,15 +73,17 @@ export function MacroLineChart({labels,series,unit="",forecastFrom,calendar=fals
       {visible.map((label,i)=>(i%Math.max(1,Math.ceil(count/7))===0||i===count-1)&&<text key={label+i} x={x(start+i)} y={256} textAnchor="middle" className="macro-axis-label">{label}</text>)}
       {forecast>=start&&forecast<=end&&<g><line x1={x(forecast)} x2={x(forecast)} y1={T} y2={B} className="macro-forecast-line"/><text x={Math.min(R-46,x(forecast)+6)} y={T+12} className="macro-forecast-label">预测区间</text></g>}
       {active>=start&&active<=end&&<line x1={x(active)} x2={x(active)} y1={T} y2={B} stroke="#748ea3" strokeDasharray="3 4"/>}
-      <g clipPath={`url(#chart-${id})`}>{series.map(s=><g key={s.name}>
-        <path d={path(s.values,0,forecast>=0?forecast:n-1)} fill="none" stroke={s.color} strokeWidth={2.4}/>
-        {forecast>=0&&<path d={path(s.values,forecast,n-1)} fill="none" stroke={s.color} strokeWidth={2.4} strokeDasharray="6 4"/>}
+      <g clipPath={`url(#chart-${id})`}>{series.map(s=>{
+        const firstDashed=s.dashedFrom?labels.indexOf(s.dashedFrom):forecast;
+        return <g key={s.name}>
+        <path d={path(s.values,0,firstDashed>=0?firstDashed-1:n-1)} fill="none" stroke={s.color} strokeWidth={2.4}/>
+        {firstDashed>=0&&<path d={path(s.values,Math.max(0,firstDashed-1),n-1)} fill="none" stroke={s.color} strokeWidth={2.4} strokeDasharray="6 4"/>}
         {visible.map((label,i)=>{const j=start+i,v=s.values[j];return valid(v)&&(count<31||j===active)?<circle key={label+i} cx={x(j)} cy={y(v)} r={j===active?4:2.7} fill="white" stroke={s.color} strokeWidth={1.7}/>:null;})}
-      </g>)}</g>
+      </g>;})}</g>
       {unit&&<text x={L} y={14} className="macro-unit-label">{unit}</text>}
     </svg>
     <div className="macro-legend">{series.map(s=><span key={s.name}><i style={{background:s.color}}/>{s.name}</span>)}</div>
-    <div className="gulf-week"><strong>{labels[active]}{forecast>=0&&active>=forecast?" · 预测区间":""}</strong><div>{series.map(s=><span key={s.name}>{s.name}：{display(s.values[active])}{unit&&valid(s.values[active])?` ${unit}`:""}</span>)}</div></div>
+    <div className="gulf-week"><strong>{labels[active]}{forecast>=0&&active>=forecast?" · 预测区间":""}</strong><div>{series.map(s=><span key={s.name}>{s.name}：{display(s.values[active])}{unit&&valid(s.values[active])?` ${unit}`:""}{s.estimateAt===labels[active]&&valid(s.values[active])?"（IMF 估计）":""}</span>)}</div></div>
   </div>;
 }
 export function MacroBarChart({ items, unit = "", color = "#2563eb" }: { items: { label: string; value: number; note?: string }[]; unit?: string; color?: string }) {

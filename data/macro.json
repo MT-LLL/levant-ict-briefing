@@ -1746,6 +1746,12 @@
     }
   ],
   "sources": {
+    "imfWEOFile": {
+      "publisher": "IMF WEO 原始工作簿",
+      "name": "2026 年 10 月 Countries 工作表（NGDPD、NGDP_RPCH 及最后实绩年份）",
+      "url": "https://data.imf.org/-/media/iData/External-Storage/Documents/0FA3DC49A04D446E9D69DBEB29979E1C/en/WEOOct2026all.xlsx",
+      "asOf": "2026 年 10 月 · XLSX"
+    },
     "imf": {
       "publisher": "国际货币基金组织（IMF）",
       "name": "World Economic Outlook 数据库（2026 年 10 月版）",
