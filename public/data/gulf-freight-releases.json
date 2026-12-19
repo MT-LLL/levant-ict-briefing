@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "snapshotAt": "2026-12-19T19:09:18.807Z",
+  "sources": [
+    {
+      "id": "scfi",
+      "label": "SCFI 上海出口集装箱运价 · 迪拜",
+      "kind": "集装箱 · 20 英尺 · USD/TEU",
+      "period": "2026-12-18",
+      "url": "https://www.sse.net.cn/index/singleIndex?indexType=scfi",
+      "terms": "https://www.sse.net.cn/indexIntro?indexName=scfi",
+      "status": "unavailable"
+    },
+    {
+      "id": "baltic",
+      "label": "Baltic TD3C · 中东湾至中国",
+      "kind": "原油油轮 · Worldscale",
+      "period": "2026-W51",
+      "url": "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-51.html",
+      "terms": "https://www.balticexchange.com/en/site-services/data-policy.html",
+      "status": "unavailable"
+    }
+  ]
+}

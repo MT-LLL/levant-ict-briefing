@@ -201,3 +201,21 @@ a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #d5a72f;o
 .operator-source a,.operator-detail td a{color:#155e95;text-decoration:underline;text-underline-offset:2px}
 .operator-missing{background:#fffaed;border-radius:6px;padding:.6rem}
 
+
+.gulf-module{display:grid;gap:16px;min-width:0}
+.gulf-chart{display:block;width:100%;height:auto;padding:.2rem 0;min-height:120px;cursor:crosshair}
+.gulf-controls{display:flex;align-items:center;gap:7px 12px;flex-wrap:wrap;margin:.45rem 0;color:#40566a;font-size:.85rem}
+.gulf-controls label,.gulf-controls button{display:flex;gap:.35rem;align-items:center}
+.gulf-controls button,.gulf-controls select{background:white;color:#21384d;border:1px solid #c9d8e4;border-radius:6px;padding:.3rem .42rem}
+.gulf-controls button:disabled{opacity:.45;cursor:not-allowed}
+.gulf-controls button:not(:disabled){cursor:pointer}
+.gulf-controls :focus-visible{outline:2px solid #1d5b84;outline-offset:2px}
+.gulf-range{flex:1 1 195px}
+.gulf-range input{min-width:80px;flex:1}
+.gulf-week{background:#f0f6fb;border-radius:8px;padding:.65rem .8rem;margin:.6rem 0}
+.gulf-week>div{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin:.3rem 0}
+.gulf-week details{margin-top:.45rem}
+.gulf-freight{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.65rem;margin:.65rem 0}
+.gulf-freight>div{display:grid;gap:.25rem;border:1px solid #dce7ee;border-radius:9px;padding:.65rem .8rem;color:#40566a;font-size:.86rem}
+.gulf-freight a{display:flex;align-items:center;gap:.35rem;color:#15598a;text-underline-offset:2px;text-decoration:underline}
+

@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AlertTriangle, ExternalLink, RefreshCw, Waves } from "lucide-react";
 import fallback from "@/data/hormuz-monitor.json";
+import { GulfYearChart } from "@/components/gulf-year-chart";
 
 type Daily = { date: string; total: number; tanker: number };
 type Week = { key: string; label: string; total: number; tanker: number; days: number; complete: boolean };
@@ -71,7 +72,7 @@ function TrendChart({ weeks, baseline }: { weeks: Week[]; baseline: number | nul
 }
 
 
-export function HormuzMonitor() {
+export function HormuzMonitor({expandedYear=false}:{expandedYear?:boolean}={}) {
   const [daily,setDaily]=useState(initial.daily);
   const [busy,setBusy]=useState(false);
   const [failed,setFailed]=useState(false);
@@ -141,13 +142,13 @@ export function HormuzMonitor() {
       <button onClick={()=>void refresh()} disabled={busy}><RefreshCw size={15} className={busy?"spinning":""}/>{busy?"查询中…":"刷新通行数据"}</button>
     </div>
     {(failed || (age!==null && age>10)) && <div className="hormuz-warning"><AlertTriangle size={15}/>{failed?"官方接口暂不可用，显示最近有效读数；缺测不记为零。":"最新数据日已超过 10 天，请留意发布延迟。"} </div>}
-    <section className="hormuz-panel">
+    {expandedYear?<GulfYearChart daily={daily}/>:<section className="hormuz-panel">
       <div className="hormuz-panel-heading"><div><span>IMF PORTWATCH · WEEKLY TREND</span><h3>霍尔木兹海峡周度通行趋势</h3></div><strong>数据日 {latest?.date??"—"}</strong></div>
       <p className="hormuz-method">一周按周一至周日统计，图中是该周已发布日的平均过境次数。虚线与空心点表示不满 7 天。AIS 信号可能因覆盖、干扰或关闭而漏计；数据会滞后，也可能修订。</p>
       <TrendChart weeks={weeks} baseline={baseline}/>
       <div className="hormuz-baseline-note"><span/>对比基准：2025-02-28 至 2026-02-27 日均 {nf(baseline,1)} 次</div>
       <details className="hormuz-weekly-details"><summary>查看最近 8 周数值</summary><div className="macro-table-wrap"><table className="macro-table"><thead><tr><th>周起始日</th><th>覆盖天数</th><th>船舶总过境（次／日）</th><th>油轮（次／日）</th></tr></thead><tbody>{weeks.slice(-8).reverse().map(week=><tr key={week.key}><td>{week.key}</td><td>{week.days}／7{week.complete?"":"（不完整）"}</td><td>{nf(week.total,1)}</td><td>{nf(week.tanker,1)}</td></tr>)}</tbody></table></div></details>
-    </section>
+    </section>}
     <section className="hormuz-panel hormuz-current">
       <div className="hormuz-panel-heading"><div><span>MARITIME ADVISORIES</span><h3>官方航运公告</h3></div><strong>MARAD 核查 {timeLabel(advisory?.checkedAt??null)}</strong></div>
       {advisoryStale&&<p className="hormuz-warning">公告快照超过 48 小时，请以发布方原页为准。</p>}
@@ -157,4 +158,5 @@ export function HormuzMonitor() {
     <div className="hormuz-sources"><a href="https://portwatch.imf.org/pages/chokepoint6" target="_blank" rel="noreferrer">IMF PortWatch 原始数据<ExternalLink size={11}/></a><a href="https://www.maritime.dot.gov/msci-advisories" target="_blank" rel="noreferrer">美国 MARAD 有效公告<ExternalLink size={11}/></a><a href="https://www.ukmto.org/partner-products/jmic-products" target="_blank" rel="noreferrer">UKMTO／JMIC 周报<ExternalLink size={11}/></a><a href="https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/" target="_blank" rel="noreferrer">EIA 能源流量基准<ExternalLink size={11}/></a><small>打开页面后每 30 分钟检查 PortWatch。来源：International Monetary Fund, PortWatch；站点按周计算均值。</small></div>
   </div>;
 }
+
 
