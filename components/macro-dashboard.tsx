@@ -5,6 +5,7 @@ import { Activity, BarChart3, BookOpen, ChevronDown, CircleDollarSign, Container
 import data from "@/data/macro.json";
 import { MacroBarChart, MacroLineChart } from "@/components/macro-charts";
 import { HormuzMonitor } from "@/components/hormuz-monitor";
+import { OperatorFinancials } from "@/components/operator-financials";
 import { PortsMonitor } from "@/components/ports-monitor";
 
 type Source = { publisher: string; name: string; url: string; asOf: string };
@@ -29,7 +30,7 @@ const modules: Module[] = [
   { id: "swf", title: "各国主权财富基金", description: "仅列可比的公开 AUM；三国首版均不以石油收入或央行储备冒充基金规模。", category: "资本市场", status: "口径说明", icon: Landmark },
   { id: "stocks", title: "各国股票市场", description: "上市公司市值与数量的年度序列，并链接三国官方交易所。", category: "资本市场", status: "部分数据", icon: BarChart3 },
   { id: "operators-annual", title: "运营商年度经营指标", description: "八家运营实体完整列示 2024—2026；2026 年按可比 H1 增速外推或明确不预测。", category: "ICT 运营商", status: "部分数据", icon: BarChart3 },
-  { id: "operators-quarterly", title: "运营商季度财务", description: "汇总已核验的 2024—2026 Q2／H1 实际披露，保留原币种与可比基期。", category: "ICT 运营商", status: "部分数据", icon: LineIcon },
+  { id: "operators-quarterly", title: "运营商季度财务", description: "按运营实体查看最新公开披露、原始文件和最近三年可比期间。", category: "ICT 运营商", status: "部分数据", icon: LineIcon },
   { id: "ports", title: "港口吞吐量—周度趋势", description: "九港 AIS 周度到港活动、周环比与周同比；年度 TEU 分口径展示。", category: "能源与航运", status: "已接入", icon: Container },
   { id: "methodology", title: "数据口径说明", description: "历史值、估计值、预测值、币种、缺失值和运营实体边界的统一说明。", category: "说明与来源", status: "口径说明", icon: BookOpen },
   { id: "sources", title: "宏观数据信息来源", description: "集中列出数据集、发布机构、数据截点与原始链接，便于逐项回溯。", category: "说明与来源", status: "已接入", icon: Database }
@@ -162,11 +163,7 @@ function DetailContent({ id }: { id: string }) {
     </>;
   }
   if (id === "operators-quarterly") {
-    return <>
-      <DataTable headers={["国家", "运营实体", "期间", "数据属性", "收入", "EBITDA", "净利润", "客户数", "补充披露"]} rows={data.operatorsQuarterly.map(row => [data.countries[row.country as keyof typeof data.countries].name, row.operator, row.period, row.dataType, row.revenue, row.ebitda, row.netIncome, row.customers, row.note])}/>
-      <Note tone="amber">Q2 为单季度，H1 为上半年累计，不可相加；所有记录均为实际值，不是季度预测。仅列已核验披露，未公开期间不以零值或估算补齐。Asiacell 的 QAR 半年度数据不能与其 IQD 年度值直接相加；Orange 2024 H1、Zain 2024 H1 及其他私营运营商未获同口径可比值。</Note>
-      <SourceLinks keys={["zainQuarter", "asiacellQuarter", "asiacellQuarter2024", "orangeQuarter"]}/>
-    </>;
+    return <OperatorFinancials/>;
   }
   if (id === "ports") {
     return <>
@@ -214,4 +211,5 @@ export function MacroDashboard() {
     {active && <section id="macro-detail" className="macro-detail" aria-live="polite"><div className="macro-detail-head"><div><span className="macro-detail-category">{active.category}</span><h2>{active.title}</h2><p>{active.description}</p></div><button onClick={() => setSelected(null)} aria-label="收起详情"><X size={18}/></button></div><div className="macro-detail-body"><DetailContent id={active.id}/></div></section>}
   </div>;
 }
+
 

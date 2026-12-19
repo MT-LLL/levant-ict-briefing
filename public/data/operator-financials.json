@@ -1,0 +1,562 @@
+{
+  "schema": 1,
+  "reviewedAt": "2026-12-19",
+  "snapshotAt": "2026-12-19T18:58:19.631Z",
+  "sources": {
+    "zain": {
+      "label": "Zain Group",
+      "url": "https://zain.com/en/investor-relations/"
+    },
+    "ooredoo": {
+      "label": "Ooredoo Group",
+      "url": "https://www.ooredoo.com/en/investors/financial_information/quarterly-analyst-presentations/"
+    },
+    "orange": {
+      "label": "Orange Jordan",
+      "url": "https://orange.jo/en/corporate/investors-relations"
+    },
+    "beyon": {
+      "label": "Beyon / Bahrain Bourse",
+      "url": "https://bahrainbourse.com/en/Pages/CompanyProfile.aspx?CompanyNameSymbol=BEYON"
+    },
+    "korek": {
+      "label": "Korek 官网",
+      "url": "https://www.korektel.com/business/about-us"
+    },
+    "alfa": {
+      "label": "Alfa 官网",
+      "url": "https://www.alfa.com.lb/"
+    },
+    "touch": {
+      "label": "Touch 官网",
+      "url": "https://www.touch.com.lb/"
+    },
+    "asiacell": {
+      "label": "Asiacell 季度财报",
+      "url": "https://www.asiacell.com/about-us/investor-relations/SFP-ARFS/gininfo"
+    }
+  },
+  "checks": {
+    "zain": {
+      "status": "unavailable",
+      "checkedAt": "2026-12-19T18:58:19.631Z",
+      "latest": {
+        "label": "2026 Q3 投资者报告",
+        "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q3_2026.pdf"
+      }
+    },
+    "ooredoo": {
+      "status": "unavailable",
+      "checkedAt": "2026-12-19T18:58:19.631Z",
+      "latest": {
+        "label": "2026 9M 业绩简报",
+        "url": "https://www.ooredoo.com/wp-content/uploads/2026/11/ORDS_Presentation_-9M-2026_FINAL.pdf"
+      }
+    },
+    "orange": {
+      "status": "reviewed",
+      "checkedAt": "2026-12-19T18:58:19.631Z",
+      "latest": {
+        "label": "2026 Q3 经审阅财报",
+        "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecommunications%20Company%20-%20September%202026%20-%20Final%20Copy.pdf"
+      }
+    },
+    "beyon": {
+      "status": "reviewed",
+      "checkedAt": "2026-12-19T18:58:19.631Z",
+      "latest": {
+        "label": "2026 Q3 交易所财报 · 约旦分部",
+        "url": "https://bahrainbourse.com/NewAttachments/04112026074526/04112026074526_File1.pdf#page=17"
+      }
+    },
+    "asiacell": {
+      "status": "unavailable",
+      "checkedAt": "2026-12-19T18:58:19.631Z",
+      "latest": {
+        "label": "2026 Q3 公司财报（阿语）",
+        "url": "https://www.asiacell.com/resources/pdf/Q3-2026-ar.pdf#page=2"
+      }
+    }
+  },
+  "operators": [
+    {
+      "id": "zain-iq",
+      "op": "Zain Iraq",
+      "country": "IRQ",
+      "provider": "zain",
+      "scope": "Zain Group 披露的伊拉克运营实体。USD 为原披露币种。",
+      "rows": [
+        {
+          "year": 2024,
+          "period": "9M",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q3_2025.pdf#page=30",
+          "values": {
+            "revenue": 801,
+            "ebitda": 329,
+            "netIncome": 93
+          }
+        },
+        {
+          "year": 2025,
+          "period": "9M",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q3_2026.pdf#page=30",
+          "values": {
+            "revenue": 942,
+            "ebitda": 350,
+            "netIncome": 113
+          }
+        },
+        {
+          "year": 2026,
+          "period": "9M",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q3_2026.pdf#page=30",
+          "values": {
+            "revenue": 1028,
+            "ebitda": 358,
+            "netIncome": 108,
+            "customers": 21.1,
+            "capex": 113
+          }
+        },
+        {
+          "year": 2025,
+          "period": "Q3",
+          "currency": "USD",
+          "url": "https://zain.com/en/press/zaingroup2025-q3",
+          "values": {
+            "revenue": 342
+          }
+        },
+        {
+          "year": 2026,
+          "period": "Q3",
+          "currency": "USD",
+          "url": "https://zain.com/en/press-release/zaingroup2026-q3",
+          "values": {
+            "revenue": 368,
+            "ebitda": 126
+          }
+        },
+        {
+          "year": 2025,
+          "period": "H1",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q2_2026.pdf",
+          "values": {
+            "revenue": 599,
+            "ebitda": 222.00000000000003,
+            "netIncome": 66
+          }
+        },
+        {
+          "year": 2026,
+          "period": "Q2",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q2_2026.pdf",
+          "values": {
+            "revenue": 334
+          }
+        },
+        {
+          "year": 2026,
+          "period": "H1",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q2_2026.pdf",
+          "values": {
+            "revenue": 660,
+            "ebitda": 231.99999999999997,
+            "netIncome": 71,
+            "customers": 20.4,
+            "capex": 59
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "asiacell",
+      "op": "Asiacell",
+      "country": "IRQ",
+      "provider": "ooredoo",
+      "scope": "9M 为 Ooredoo 披露的 Asiacell（QAR），Q3 单季为 Asiacell 自有报告（IQD，收入为经营收入）。两种币种不混算。",
+      "rows": [
+        {
+          "year": 2024,
+          "period": "9M",
+          "currency": "QAR",
+          "url": "https://www.ooredoo.com/en/media/news_view/ooredoo-group-q3-2024-ooredoos-commercial-and-financial-momentum-continues-as-normalised-net-profit-rises-15/",
+          "values": {
+            "revenue": 3847,
+            "ebitda": 1825,
+            "customers": 18.6
+          }
+        },
+        {
+          "year": 2025,
+          "period": "9M",
+          "currency": "QAR",
+          "url": "https://www.ooredoo.com/en/media/news_view/ooredoo-group-delivers-another-quarter-of-excellent-results-net-profit-up-by-6/",
+          "values": {
+            "revenue": 4141,
+            "ebitda": 1920,
+            "customers": 19.8
+          }
+        },
+        {
+          "year": 2026,
+          "period": "9M",
+          "currency": "QAR",
+          "url": "https://www.ooredoo.com/wp-content/uploads/2026/11/ORDS_Presentation_-9M-2026_FINAL.pdf#page=26",
+          "values": {
+            "revenue": 4247,
+            "ebitda": 1915,
+            "customers": 20.1
+          }
+        },
+        {
+          "year": 2026,
+          "period": "Q3",
+          "currency": "IQD",
+          "url": "https://www.asiacell.com/resources/pdf/Q3-2026-ar.pdf#page=2",
+          "values": {
+            "revenue": 532905,
+            "netIncome": 121050
+          }
+        },
+        {
+          "year": 2024,
+          "period": "H1",
+          "currency": "QAR",
+          "url": "https://www.ooredoo.com/en/media/news_view/ooredoo-group-h1-2024/",
+          "values": {
+            "revenue": 2486,
+            "ebitda": 1176,
+            "customers": 18.3
+          }
+        },
+        {
+          "year": 2025,
+          "period": "H1",
+          "currency": "QAR",
+          "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5223169",
+          "values": {
+            "revenue": 2691,
+            "ebitda": 1216,
+            "customers": 19.4
+          }
+        },
+        {
+          "year": 2026,
+          "period": "H1",
+          "currency": "QAR",
+          "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5223169",
+          "values": {
+            "revenue": 2776,
+            "ebitda": 1254,
+            "customers": 20.2
+          }
+        }
+      ],
+      "extras": [
+        {
+          "label": "Asiacell 本地 Q3 原始财报（阿语，IQD）",
+          "url": "https://www.asiacell.com/resources/pdf/Q3-2026-ar.pdf#page=2"
+        },
+        {
+          "label": "Asiacell 自有财报目录",
+          "url": "https://www.asiacell.com/about-us/investor-relations/SFP-ARFS/gininfo"
+        }
+      ]
+    },
+    {
+      "id": "korek",
+      "op": "Korek Telecom",
+      "country": "IRQ",
+      "provider": "korek",
+      "scope": "未找到可核验的同口径公开季度财务；公司官网不是财报。",
+      "rows": [],
+      "extras": []
+    },
+    {
+      "id": "zain-jo",
+      "op": "Zain Jordan",
+      "country": "JOR",
+      "provider": "zain",
+      "scope": "Zain Group 披露的约旦运营实体，非集团合并值。",
+      "rows": [
+        {
+          "year": 2024,
+          "period": "9M",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q3_2025.pdf#page=32",
+          "values": {
+            "revenue": 411,
+            "ebitda": 167,
+            "netIncome": 56
+          }
+        },
+        {
+          "year": 2025,
+          "period": "9M",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q3_2026.pdf#page=32",
+          "values": {
+            "revenue": 441,
+            "ebitda": 170,
+            "netIncome": 59,
+            "customers": 4.3,
+            "capex": 41
+          }
+        },
+        {
+          "year": 2026,
+          "period": "9M",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q3_2026.pdf#page=32",
+          "values": {
+            "revenue": 461,
+            "ebitda": 178,
+            "netIncome": 61,
+            "customers": 4.4,
+            "capex": 36
+          }
+        },
+        {
+          "year": 2025,
+          "period": "Q3",
+          "currency": "USD",
+          "url": "https://zain.com/en/press/zaingroup2025-q3",
+          "values": {
+            "revenue": 152,
+            "ebitda": 58
+          }
+        },
+        {
+          "year": 2026,
+          "period": "Q3",
+          "currency": "USD",
+          "url": "https://zain.com/en/press-release/zaingroup2026-q3",
+          "values": {
+            "revenue": 159
+          }
+        },
+        {
+          "year": 2025,
+          "period": "Q2",
+          "currency": "USD",
+          "url": "https://zain.com/en/press-release/zaingroup2025-q2",
+          "values": {
+            "revenue": 148
+          }
+        },
+        {
+          "year": 2025,
+          "period": "H1",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q2_2026.pdf",
+          "values": {
+            "revenue": 289,
+            "ebitda": 112.00000000000001,
+            "netIncome": 39
+          }
+        },
+        {
+          "year": 2026,
+          "period": "Q2",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q2_2026.pdf",
+          "values": {
+            "revenue": 154,
+            "ebitda": 60,
+            "netIncome": 21
+          }
+        },
+        {
+          "year": 2026,
+          "period": "H1",
+          "currency": "USD",
+          "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q2_2026.pdf",
+          "values": {
+            "revenue": 302,
+            "ebitda": 117,
+            "netIncome": 40,
+            "customers": 4.3,
+            "capex": 5
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "orange-jo",
+      "op": "Orange Jordan",
+      "country": "JOR",
+      "provider": "orange",
+      "scope": "Jordan Telecommunications Company 合并中期财报，经审阅、未经审计。",
+      "rows": [
+        {
+          "year": 2024,
+          "period": "9M",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecommunications%20Company%20-%20Q3%202025%20-%20V2_1.pdf#page=5",
+          "values": {
+            "revenue": 269.994218,
+            "netIncome": 31.037058
+          }
+        },
+        {
+          "year": 2025,
+          "period": "9M",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecommunications%20Company%20-%20September%202026%20-%20Final%20Copy.pdf#page=5",
+          "values": {
+            "revenue": 270.363415,
+            "netIncome": 28.21952
+          }
+        },
+        {
+          "year": 2026,
+          "period": "9M",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecommunications%20Company%20-%20September%202026%20-%20Final%20Copy.pdf#page=5",
+          "values": {
+            "revenue": 278.139497,
+            "netIncome": 32.643275
+          }
+        },
+        {
+          "year": 2024,
+          "period": "Q3",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecommunications%20Company%20-%20Q3%202025%20-%20V2_1.pdf#page=5",
+          "values": {
+            "revenue": 90.752039,
+            "netIncome": 9.787252
+          }
+        },
+        {
+          "year": 2025,
+          "period": "Q3",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecommunications%20Company%20-%20September%202026%20-%20Final%20Copy.pdf#page=5",
+          "values": {
+            "revenue": 94.134664,
+            "netIncome": 10.633767
+          }
+        },
+        {
+          "year": 2026,
+          "period": "Q3",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecommunications%20Company%20-%20September%202026%20-%20Final%20Copy.pdf#page=5",
+          "values": {
+            "revenue": 95.730212,
+            "netIncome": 12.417075
+          }
+        },
+        {
+          "year": 2025,
+          "period": "Q2",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecom%20Group%20FS%20-%20June%202026%20%28Review%29_0.pdf",
+          "values": {
+            "revenue": 87.08,
+            "netIncome": 8.7
+          }
+        },
+        {
+          "year": 2025,
+          "period": "H1",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecom%20Group%20FS%20-%20June%202026%20%28Review%29_0.pdf",
+          "values": {
+            "revenue": 176.23,
+            "netIncome": 17.59
+          }
+        },
+        {
+          "year": 2026,
+          "period": "Q2",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecom%20Group%20FS%20-%20June%202026%20%28Review%29_0.pdf",
+          "values": {
+            "revenue": 91.36,
+            "netIncome": 10.89
+          }
+        },
+        {
+          "year": 2026,
+          "period": "H1",
+          "currency": "JOD",
+          "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecom%20Group%20FS%20-%20June%202026%20%28Review%29_0.pdf",
+          "values": {
+            "revenue": 182.41,
+            "netIncome": 20.23
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "umniah",
+      "op": "Umniah",
+      "country": "JOR",
+      "provider": "beyon",
+      "scope": "采用 Beyon 财报约旦地理分部的对外收入及分部利润（BHD）。不是 Umniah 单体净利润。",
+      "rows": [
+        {
+          "year": 2024,
+          "period": "9M",
+          "currency": "BHD",
+          "url": "https://beyon.com/wp-content/uploads/2025/10/Beyon-Group-FS_Q3-2025-v9_Clean.pdf#page=20",
+          "values": {
+            "revenue": 80.332,
+            "segmentProfit": 6.866
+          }
+        },
+        {
+          "year": 2025,
+          "period": "9M",
+          "currency": "BHD",
+          "url": "https://bahrainbourse.com/NewAttachments/04112026074526/04112026074526_File1.pdf#page=17",
+          "values": {
+            "revenue": 86.364,
+            "segmentProfit": 8.218
+          }
+        },
+        {
+          "year": 2026,
+          "period": "9M",
+          "currency": "BHD",
+          "url": "https://bahrainbourse.com/NewAttachments/04112026074526/04112026074526_File1.pdf#page=17",
+          "values": {
+            "revenue": 88.285,
+            "segmentProfit": 9.468
+          }
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "alfa",
+      "op": "Alfa",
+      "country": "LBN",
+      "provider": "alfa",
+      "scope": "未找到 MIC1 的可比公开季度财务；不以招标金额或行业数据替代。",
+      "rows": [],
+      "extras": []
+    },
+    {
+      "id": "touch",
+      "op": "touch",
+      "country": "LBN",
+      "provider": "touch",
+      "scope": "未找到 MIC2 的可比公开季度财务；不以招标金额或行业数据替代。",
+      "rows": [],
+      "extras": []
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { Building2, CalendarDays, ChevronDown, CircleDollarSign, Database, ExternalLink, Landmark, Lightbulb, Search, ShieldCheck, Target, TrendingUp, UsersRound, X } from "lucide-react";
 import data from "@/data/customers.json";
+import { OperatorFinancials } from "@/components/operator-financials";
 
 type CountryCode = "IRQ" | "JOR" | "LBN";
 type CountryFilter = "ALL" | CountryCode;
@@ -81,6 +82,7 @@ export function CustomerInsights() {
           </button>
           {open && <div className="customer-detail" id={`customer-${item.id}`}>
             <div className="customer-account-list"><h3><Building2 size={16}/>客户对象</h3><ul>{item.customers.map(customer => <li key={customer}>{customer}</li>)}</ul></div>
+            {item.id === "telecom" && <OperatorFinancials country={country}/>}
             <div className="customer-detail-grid">
               <DetailSection icon={Landmark} title="基础｜主营与组织"><p>{item.foundation}</p></DetailSection>
               <DetailSection icon={CircleDollarSign} title="预算｜公开披露边界"><p>{item.budget}</p></DetailSection>
@@ -100,3 +102,4 @@ export function CustomerInsights() {
     <div className="customer-footer"><CalendarDays size={14}/><span>预算、规划投资与项目融资严格区分；未公开字段明确留白，建议内容不作为客户官方立场。</span></div>
   </div>;
 }
+
