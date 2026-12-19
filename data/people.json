@@ -2,7 +2,7 @@
   {
     "id": 1,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Nizar Amidi",
     "role": "共和国总统",
     "tg": null,
     "fb": null,
@@ -10,14 +10,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "核心"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/04/11/council-of-representatives-elects-nizar-muhammad-said-as-president-of-the-republic-of-iraq/",
+    "priority": "核心",
+    "sourceDate": "2026-04-11"
   },
   {
     "id": 2,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Ali Faleh Al-Zaidi",
     "role": "总理",
     "tg": null,
     "fb": null,
@@ -25,9 +26,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "核心"
+    "verified": "2026-12-19",
+    "source": "https://cabinet.iq/",
+    "priority": "核心",
+    "sourceDate": null
   },
   {
     "id": 3,
@@ -40,14 +42,15 @@
     "li": null,
     "account": "已核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "核心"
+    "verified": "2026-12-19",
+    "source": "https://cabinet.iq/",
+    "priority": "核心",
+    "sourceDate": null
   },
   {
     "id": 4,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Naif Al-Shammari",
     "role": "国防部长",
     "tg": "https://t.me/MODiraq",
     "fb": null,
@@ -55,14 +58,15 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "核心"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+    "priority": "核心",
+    "sourceDate": "2026-10-15"
   },
   {
     "id": 5,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Yasser Al-Maliki",
     "role": "内政部长",
     "tg": "https://t.me/moiiraqi",
     "fb": null,
@@ -70,9 +74,10 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "核心"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+    "priority": "核心",
+    "sourceDate": "2026-10-15"
   },
   {
     "id": 6,
@@ -83,16 +88,17 @@
     "fb": null,
     "x": "https://x.com/m_j_sanad",
     "li": null,
-    "account": "个人及机构账号已核验",
+    "account": "个人账号待官网复核",
     "person": "在任",
-    "verified": "2026-11-02",
-    "source": "https://www.moc.gov.iq/",
-    "priority": "核心"
+    "verified": "2026-12-19",
+    "source": "https://moc.gov.iq/news?lang=en",
+    "priority": "核心",
+    "sourceDate": null
   },
   {
     "id": 7,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Bassim Muhammad Khudair",
     "role": "石油部长",
     "tg": null,
     "fb": null,
@@ -100,14 +106,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "核心"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "核心",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 8,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Faleh Al-Sari",
     "role": "财政部长",
     "tg": "https://t.me/mofiraq",
     "fb": "https://www.facebook.com/mof.gov.iq",
@@ -115,14 +122,15 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.mof.gov.iq/",
-    "priority": "重点"
+    "verified": "2026-12-19",
+    "source": "https://ftc.mof.gov.iq/blog/index.php?entryid=102",
+    "priority": "重点",
+    "sourceDate": "2026-12-17"
   },
   {
     "id": 9,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Qutaiba Ghazi Majeed",
     "role": "规划部长",
     "tg": null,
     "fb": "https://www.facebook.com/p/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-100064619419429/",
@@ -130,14 +138,15 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://mop.gov.iq/",
-    "priority": "重点"
+    "verified": "2026-12-19",
+    "source": "https://mop.gov.iq/archives/41145",
+    "priority": "重点",
+    "sourceDate": "2026-12-13"
   },
   {
     "id": 10,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Mustafa Nizar Jumaa",
     "role": "贸易部长",
     "tg": null,
     "fb": null,
@@ -145,14 +154,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "重点"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "重点",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 11,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Muhammad Nouri",
     "role": "工业与矿产部长",
     "tg": null,
     "fb": null,
@@ -160,14 +170,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "重点"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "重点",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 12,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Ali Saad Wahib",
     "role": "电力部长",
     "tg": null,
     "fb": null,
@@ -175,14 +186,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "核心"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "核心",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 13,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Wahb Salman Muhammad",
     "role": "交通部长",
     "tg": null,
     "fb": null,
@@ -190,14 +202,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "重点"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "重点",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 14,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Haider Bahaa Al-Hasani",
     "role": "高等教育与科研部长",
     "tg": "https://t.me/moheiq",
     "fb": null,
@@ -205,14 +218,15 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.mohe.gov.iq/",
-    "priority": "重点"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+    "priority": "重点",
+    "sourceDate": "2026-10-15"
   },
   {
     "id": 15,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Abdul Karim Abtan",
     "role": "教育部长",
     "tg": null,
     "fb": null,
@@ -220,14 +234,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "一般"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "一般",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 16,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Abdul Hussein Aziz Ahmed",
     "role": "卫生部长",
     "tg": null,
     "fb": null,
@@ -235,14 +250,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "一般"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "一般",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 17,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Khalid Shwani",
     "role": "司法部长",
     "tg": null,
     "fb": null,
@@ -250,14 +266,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "一般"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "一般",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 18,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Mohammed Raad Al-Moussawi",
     "role": "劳动与社会事务部长",
     "tg": null,
     "fb": null,
@@ -265,29 +282,31 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "一般"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+    "priority": "一般",
+    "sourceDate": "2026-10-15"
   },
   {
     "id": 19,
     "country": "伊拉克",
-    "name": "待官方核验",
-    "role": "水资源部长",
+    "name": "Muthanna Ali Mahdi",
+    "role": "水资源与湿地部长",
     "tg": null,
     "fb": null,
     "x": null,
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "重点"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "重点",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 20,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Rebaz Mohammed Abdullah Hamlan",
     "role": "住房、建设与市政部长",
     "tg": null,
     "fb": null,
@@ -295,14 +314,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "重点"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+    "priority": "重点",
+    "sourceDate": "2026-10-15"
   },
   {
     "id": 21,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Abdul Rahim Jasim Muhammad Al-Shammari",
     "role": "农业部长",
     "tg": null,
     "fb": null,
@@ -310,29 +330,31 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "一般"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "一般",
+    "sourceDate": "2026-05-14"
   },
   {
     "id": 22,
     "country": "伊拉克",
-    "name": "待官方核验",
-    "role": "文化、旅游与文物部长",
+    "name": "Yassin Al-Ithawi",
+    "role": "文化部长",
     "tg": null,
     "fb": null,
     "x": null,
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "一般"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+    "priority": "一般",
+    "sourceDate": "2026-10-15"
   },
   {
     "id": 23,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Safaa Muhsin Al-Kinani",
     "role": "青年与体育部长",
     "tg": null,
     "fb": null,
@@ -340,14 +362,15 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "一般"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+    "priority": "一般",
+    "sourceDate": "2026-10-15"
   },
   {
     "id": 24,
     "country": "伊拉克",
-    "name": "待官方核验",
+    "name": "Sarwa Abdul Wahid",
     "role": "环境部长",
     "tg": null,
     "fb": null,
@@ -355,9 +378,74 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.cabinet.iq/",
-    "priority": "一般"
+    "verified": "2026-12-19",
+    "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+    "priority": "一般",
+    "sourceDate": "2026-05-14"
+  },
+  {
+    "id": 79,
+    "country": "伊拉克",
+    "name": "Mohammed Sahib Al-Darraji",
+    "role": "数字经济、治理、科学与技术部长",
+    "source": "https://iq.parliament.iq/en/2026/11/18/transport-and-communications-committee-reviews-digital-transformation-vision-with-minister-of-digital-economy/",
+    "sourceDate": "2026-11-18",
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
+  },
+  {
+    "id": 80,
+    "country": "伊拉克",
+    "name": "Mohammed Ali Abdul Hadi Al-Dakhil",
+    "role": "旅游部长",
+    "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+    "sourceDate": "2026-10-15",
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
+  },
+  {
+    "id": 81,
+    "country": "伊拉克",
+    "name": "Blasim Salim",
+    "role": "通信与媒体委员会（CMC）委员长",
+    "source": "https://iq.parliament.iq/en/2026/09/21/parliamentary-transportation-communications-and-governance-committee-hosts-head-and-board-members-of-media-and-communications-commission-to-discuss-media-and-telecommunications-sectors/",
+    "sourceDate": "2026-09-21",
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
+  },
+  {
+    "id": 82,
+    "country": "伊拉克",
+    "name": "Baligh Mithqal Abu Kallal",
+    "role": "通信与媒体委员会（CMC）执行机构负责人",
+    "source": "https://cmc.iq/?p=21763",
+    "sourceDate": "2026-12-08",
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
   },
   {
     "id": 1,
@@ -370,9 +458,10 @@
     "li": null,
     "account": "首相府机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-02",
-    "source": "https://pm.gov.jo/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 2,
@@ -385,9 +474,10 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://mfa.gov.jo/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 3,
@@ -400,9 +490,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 4,
@@ -415,9 +506,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 5,
@@ -430,9 +522,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 6,
@@ -445,9 +538,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 7,
@@ -460,9 +554,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 8,
@@ -475,9 +570,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 9,
@@ -490,9 +586,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 10,
@@ -505,9 +602,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 11,
@@ -520,9 +618,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 12,
@@ -535,9 +634,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 13,
@@ -550,9 +650,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 14,
@@ -565,9 +666,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 15,
@@ -580,9 +682,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 16,
@@ -595,9 +698,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 17,
@@ -610,9 +714,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 18,
@@ -625,9 +730,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 19,
@@ -640,9 +746,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 20,
@@ -655,9 +762,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 21,
@@ -670,9 +778,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 22,
@@ -685,9 +794,10 @@
     "li": null,
     "account": "MoDEE 机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-02",
-    "source": "https://www.modee.gov.jo/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 23,
@@ -700,9 +810,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 24,
@@ -715,9 +826,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 25,
@@ -730,9 +842,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 26,
@@ -745,9 +858,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 27,
@@ -760,9 +874,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 28,
@@ -775,9 +890,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 29,
@@ -790,9 +906,10 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.moin.gov.jo/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 30,
@@ -805,9 +922,42 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://pm.gov.jo/AR/CustomPages/Government",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
+  },
+  {
+    "id": 83,
+    "country": "约旦",
+    "name": "Abdullah II",
+    "role": "国王",
+    "source": "https://rhc.jo/en",
+    "sourceDate": null,
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
+  },
+  {
+    "id": 84,
+    "country": "约旦",
+    "name": "Lara Mohammad Al-Khatib",
+    "role": "电信监管委员会（TRC）主席兼首席执行官",
+    "source": "https://trc.gov.jo/EN/ListDetails/Chairman_and_members_of_the_Board/1278/7",
+    "sourceDate": null,
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
   },
   {
     "id": 1,
@@ -816,13 +966,14 @@
     "role": "总理",
     "tg": null,
     "fb": null,
-    "x": "https://x.com/grandserail",
+    "x": "https://x.com/govoflebanon",
     "li": null,
-    "account": "总理府机构账号已核验",
+    "account": "政府官方平台（非个人账号）",
     "person": "在任",
-    "verified": "2026-11-02",
-    "source": "https://www.pcm.gov.lb/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 2,
@@ -835,9 +986,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 3,
@@ -850,9 +1002,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 4,
@@ -865,9 +1018,10 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.culture.gov.lb/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 5,
@@ -880,9 +1034,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 6,
@@ -895,9 +1050,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 7,
@@ -910,9 +1066,10 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.mot.gov.lb/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 8,
@@ -925,9 +1082,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 9,
@@ -940,9 +1098,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 10,
@@ -955,9 +1114,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 11,
@@ -970,9 +1130,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 12,
@@ -985,9 +1146,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 13,
@@ -1000,9 +1162,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 14,
@@ -1015,9 +1178,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 15,
@@ -1030,9 +1194,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 16,
@@ -1045,9 +1210,10 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.mehe.gov.lb/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 17,
@@ -1060,9 +1226,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 18,
@@ -1075,9 +1242,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 19,
@@ -1090,9 +1258,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 20,
@@ -1105,9 +1274,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 21,
@@ -1120,9 +1290,10 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.agriculture.gov.lb/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 22,
@@ -1135,9 +1306,10 @@
     "li": null,
     "account": "待核验",
     "person": "在任",
-    "verified": "2026-09-06",
-    "source": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 23,
@@ -1150,9 +1322,10 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.moe.gov.lb/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
   },
   {
     "id": 24,
@@ -1165,8 +1338,57 @@
     "li": null,
     "account": "机构账号已核验",
     "person": "在任",
-    "verified": "2026-11-03",
-    "source": "https://www.moph.gov.lb/",
-    "priority": "官方内阁名录；社媒账号待逐项核验"
+    "verified": "2026-12-19",
+    "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+    "priority": "官方内阁名录；社媒账号待逐项核验",
+    "sourceDate": null
+  },
+  {
+    "id": 85,
+    "country": "黎巴嫩",
+    "name": "Joseph Aoun",
+    "role": "共和国总统",
+    "source": "https://presidency.gov.lb/media/news/1839",
+    "sourceDate": "2026-12-14",
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
+  },
+  {
+    "id": 86,
+    "country": "黎巴嫩",
+    "name": "Jenny Gemayel",
+    "role": "电信监管局（TRA）主席兼首席执行官",
+    "source": "https://www.tra.gov.lb/NewsDetails.aspx?pageid=3944",
+    "sourceDate": "2026-12-11",
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
+  },
+  {
+    "id": 87,
+    "country": "黎巴嫩",
+    "name": "Ahmad Bassam Oueidat",
+    "role": "国营电信运营商 Ogero 董事长兼总经理",
+    "source": "https://ogero.gov.lb/meet.php",
+    "sourceDate": null,
+    "verified": "2026-12-19",
+    "priority": "核心",
+    "person": "在任",
+    "account": "个人账号未单独核验",
+    "tg": null,
+    "fb": null,
+    "x": null,
+    "li": null
   }
 ]

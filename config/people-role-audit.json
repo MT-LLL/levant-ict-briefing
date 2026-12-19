@@ -1,0 +1,745 @@
+{
+  "checkedOn": "2026-12-19",
+  "records": [
+    {
+      "id": 1,
+      "name": "Nizar Amidi",
+      "role": "共和国总统",
+      "source": "https://iq.parliament.iq/en/2026/04/11/council-of-representatives-elects-nizar-muhammad-said-as-president-of-the-republic-of-iraq/",
+      "sourceDate": "2026-04-11",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 2,
+      "name": "Ali Faleh Al-Zaidi",
+      "role": "总理",
+      "source": "https://cabinet.iq/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 3,
+      "name": "Fuad Hussein",
+      "role": "外交部长",
+      "source": "https://cabinet.iq/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 4,
+      "name": "Naif Al-Shammari",
+      "role": "国防部长",
+      "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "sourceDate": "2026-10-15",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 5,
+      "name": "Yasser Al-Maliki",
+      "role": "内政部长",
+      "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "sourceDate": "2026-10-15",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 6,
+      "name": "Mustafa Sanad",
+      "role": "通信部长",
+      "source": "https://moc.gov.iq/news?lang=en",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 7,
+      "name": "Bassim Muhammad Khudair",
+      "role": "石油部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 8,
+      "name": "Faleh Al-Sari",
+      "role": "财政部长",
+      "source": "https://ftc.mof.gov.iq/blog/index.php?entryid=102",
+      "sourceDate": "2026-12-17",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 9,
+      "name": "Qutaiba Ghazi Majeed",
+      "role": "规划部长",
+      "source": "https://mop.gov.iq/archives/41145",
+      "sourceDate": "2026-12-13",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 10,
+      "name": "Mustafa Nizar Jumaa",
+      "role": "贸易部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 11,
+      "name": "Muhammad Nouri",
+      "role": "工业与矿产部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 12,
+      "name": "Ali Saad Wahib",
+      "role": "电力部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 13,
+      "name": "Wahb Salman Muhammad",
+      "role": "交通部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 14,
+      "name": "Haider Bahaa Al-Hasani",
+      "role": "高等教育与科研部长",
+      "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "sourceDate": "2026-10-15",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 15,
+      "name": "Abdul Karim Abtan",
+      "role": "教育部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 16,
+      "name": "Abdul Hussein Aziz Ahmed",
+      "role": "卫生部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 17,
+      "name": "Khalid Shwani",
+      "role": "司法部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 18,
+      "name": "Mohammed Raad Al-Moussawi",
+      "role": "劳动与社会事务部长",
+      "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "sourceDate": "2026-10-15",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 19,
+      "name": "Muthanna Ali Mahdi",
+      "role": "水资源与湿地部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 20,
+      "name": "Rebaz Mohammed Abdullah Hamlan",
+      "role": "住房、建设与市政部长",
+      "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "sourceDate": "2026-10-15",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 21,
+      "name": "Abdul Rahim Jasim Muhammad Al-Shammari",
+      "role": "农业部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 22,
+      "name": "Yassin Al-Ithawi",
+      "role": "文化部长",
+      "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "sourceDate": "2026-10-15",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 23,
+      "name": "Safaa Muhsin Al-Kinani",
+      "role": "青年与体育部长",
+      "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "sourceDate": "2026-10-15",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 24,
+      "name": "Sarwa Abdul Wahid",
+      "role": "环境部长",
+      "source": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "sourceDate": "2026-05-14",
+      "verified": "2026-12-19",
+      "country": "伊拉克"
+    },
+    {
+      "id": 1,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 2,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 3,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 4,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 5,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 6,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 7,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 8,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 9,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 10,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 11,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 12,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 13,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 14,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 15,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 16,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 17,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 18,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 19,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 20,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 21,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 22,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 23,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 24,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 25,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 26,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 27,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 28,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 29,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 30,
+      "source": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "约旦"
+    },
+    {
+      "id": 1,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 2,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 3,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 4,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 5,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 6,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 7,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 8,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 9,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 10,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 11,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 12,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 13,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 14,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 15,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 16,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 17,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 18,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 19,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 20,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 21,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 22,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 23,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    },
+    {
+      "id": 24,
+      "source": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "country": "黎巴嫩"
+    }
+  ],
+  "additions": [
+    {
+      "id": 79,
+      "country": "伊拉克",
+      "name": "Mohammed Sahib Al-Darraji",
+      "role": "数字经济、治理、科学与技术部长",
+      "source": "https://iq.parliament.iq/en/2026/11/18/transport-and-communications-committee-reviews-digital-transformation-vision-with-minister-of-digital-economy/",
+      "sourceDate": "2026-11-18",
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    },
+    {
+      "id": 80,
+      "country": "伊拉克",
+      "name": "Mohammed Ali Abdul Hadi Al-Dakhil",
+      "role": "旅游部长",
+      "source": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "sourceDate": "2026-10-15",
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    },
+    {
+      "id": 81,
+      "country": "伊拉克",
+      "name": "Blasim Salim",
+      "role": "通信与媒体委员会（CMC）委员长",
+      "source": "https://iq.parliament.iq/en/2026/09/21/parliamentary-transportation-communications-and-governance-committee-hosts-head-and-board-members-of-media-and-communications-commission-to-discuss-media-and-telecommunications-sectors/",
+      "sourceDate": "2026-09-21",
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    },
+    {
+      "id": 82,
+      "country": "伊拉克",
+      "name": "Baligh Mithqal Abu Kallal",
+      "role": "通信与媒体委员会（CMC）执行机构负责人",
+      "source": "https://cmc.iq/?p=21763",
+      "sourceDate": "2026-12-08",
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    },
+    {
+      "id": 83,
+      "country": "约旦",
+      "name": "Abdullah II",
+      "role": "国王",
+      "source": "https://rhc.jo/en",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    },
+    {
+      "id": 84,
+      "country": "约旦",
+      "name": "Lara Mohammad Al-Khatib",
+      "role": "电信监管委员会（TRC）主席兼首席执行官",
+      "source": "https://trc.gov.jo/EN/ListDetails/Chairman_and_members_of_the_Board/1278/7",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    },
+    {
+      "id": 85,
+      "country": "黎巴嫩",
+      "name": "Joseph Aoun",
+      "role": "共和国总统",
+      "source": "https://presidency.gov.lb/media/news/1839",
+      "sourceDate": "2026-12-14",
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    },
+    {
+      "id": 86,
+      "country": "黎巴嫩",
+      "name": "Jenny Gemayel",
+      "role": "电信监管局（TRA）主席兼首席执行官",
+      "source": "https://www.tra.gov.lb/NewsDetails.aspx?pageid=3944",
+      "sourceDate": "2026-12-11",
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    },
+    {
+      "id": 87,
+      "country": "黎巴嫩",
+      "name": "Ahmad Bassam Oueidat",
+      "role": "国营电信运营商 Ogero 董事长兼总经理",
+      "source": "https://ogero.gov.lb/meet.php",
+      "sourceDate": null,
+      "verified": "2026-12-19",
+      "priority": "核心",
+      "person": "在任",
+      "account": "个人账号未单独核验",
+      "tg": null,
+      "fb": null,
+      "x": null,
+      "li": null
+    }
+  ]
+}

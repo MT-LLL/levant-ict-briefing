@@ -30,7 +30,7 @@ function Navigation() {
 }
 
 export function AppShell({ children }: { children: React.ReactNode }) {
-  const verified = sources.filter(source => source.status === "正常" || source.status === "已核验").length;
+  const verified = sources.filter(source => source.identityStatus === "confirmed").length;
   return <div className="shell">
     <header className="topbar">
       <div className="topbar-main">
@@ -46,7 +46,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </div>
       <div className="topbar-nav">
         <Navigation/>
-        <div className="source-status"><span className="online"/>{verified}/{sources.length} 个信源已核验</div>
+        <div className="source-status"><span className="online"/>{verified}/{sources.length} 个账号已复核</div>
       </div>
     </header>
     <main className="main"><div className="content">{children}</div></main>

@@ -1,0 +1,269 @@
+{
+  "checkedAt": "2026-12-19T19:54:55+00:00",
+  "rows": {
+    "iq-moc-tg": {
+      "identity": "confirmed",
+      "officialEvidence": "https://moc.gov.iq/",
+      "collection": "error",
+      "httpStatus": 403,
+      "checkNote": "公开预览返回 HTTP 403，未能自动采集",
+      "verificationNote": "伊拉克通信部官网列出该账号。"
+    },
+    "iq-sanad-x": {
+      "identity": "not_linked",
+      "officialEvidence": "https://moc.gov.iq/",
+      "collection": "link"
+    },
+    "iq-cmc-tg": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://cmc.iq/",
+      "collection": "error",
+      "httpStatus": 403,
+      "checkNote": "公开预览返回 HTTP 403，未能自动采集"
+    },
+    "iq-cmc-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://t.me/iraqcmc",
+      "collection": "link",
+      "verificationNote": "CMC 公开机构资料页列出对应账号；与自动采集健康度分开。"
+    },
+    "iq-cmc-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://t.me/iraqcmc",
+      "collection": "link",
+      "verificationNote": "CMC 公开机构资料页列出对应账号；与自动采集健康度分开。"
+    },
+    "iq-itpc-x": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://itpc.gov.iq/",
+      "collection": "link"
+    },
+    "iq-pmo-x": {
+      "identity": "not_linked",
+      "officialEvidence": "https://cabinet.iq/",
+      "collection": "link"
+    },
+    "iq-mofa-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://mofa.gov.iq/",
+      "collection": "link"
+    },
+    "iq-mofa-tg": {
+      "identity": "confirmed",
+      "officialEvidence": "https://mofa.gov.iq/",
+      "collection": "error",
+      "httpStatus": 403,
+      "checkNote": "公开预览返回 HTTP 403，未能自动采集"
+    },
+    "jo-trc-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://trc.gov.jo/ebv4.0/root_storage/ar/eb_list_page/q3-2025-0.pdf#page=1",
+      "collection": "link",
+      "verificationNote": "约旦电信监管委员会公开统计报告首页列出 @TRCJO。"
+    },
+    "jo-modee-x": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://www.modee.gov.jo/",
+      "collection": "link"
+    },
+    "jo-pm-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.pm.gov.jo/AR/Pages/مواقع_التواصل_الاجتماعي",
+      "collection": "link",
+      "verificationNote": "约旦首相府社媒页面列出 @PrimeMinistry。"
+    },
+    "jo-ytj-x": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://www.modee.gov.jo/",
+      "collection": "link"
+    },
+    "lb-tra-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.tra.gov.lb/",
+      "collection": "link",
+      "verificationNote": "黎巴嫩电信监管局官网列出该机构账号。"
+    },
+    "lb-ogero-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.ogero.gov.lb/",
+      "collection": "link",
+      "verificationNote": "机构官网链接已核对；负责人另由 Ogero 领导页核实。"
+    },
+    "lb-pm-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://pcm.gov.lb/news/42624/",
+      "collection": "link",
+      "verificationNote": "以总理府新公告的政府发布平台 @govoflebanon 替换旧入口；不判定旧账号已停用。"
+    },
+    "iq-mod-tg": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://mod.mil.iq/",
+      "collection": "error",
+      "httpStatus": 403,
+      "checkNote": "公开预览返回 HTTP 403，未能自动采集"
+    },
+    "iq-moi-tg": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://moi.gov.iq/",
+      "collection": "error",
+      "httpStatus": 403,
+      "checkNote": "公开预览返回 HTTP 403，未能自动采集"
+    },
+    "iq-mohe-tg": {
+      "identity": "not_linked",
+      "officialEvidence": "https://mohesr.gov.iq/",
+      "collection": "error",
+      "httpStatus": 403,
+      "checkNote": "公开预览返回 HTTP 403，未能自动采集"
+    },
+    "iq-mof-tg": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.mof.gov.iq/",
+      "collection": "error",
+      "httpStatus": 403,
+      "checkNote": "公开预览返回 HTTP 403，未能自动采集"
+    },
+    "iq-mof-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.mof.gov.iq/",
+      "collection": "link"
+    },
+    "iq-mof-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.mof.gov.iq/",
+      "collection": "link"
+    },
+    "iq-mop-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://mop.gov.iq/",
+      "collection": "link"
+    },
+    "jo-mofa-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://mfa.gov.jo/",
+      "collection": "link"
+    },
+    "jo-mofa-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://mfa.gov.jo/",
+      "collection": "link"
+    },
+    "lb-moph-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.moph.gov.lb/",
+      "collection": "link"
+    },
+    "lb-moph-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.moph.gov.lb/",
+      "collection": "link"
+    },
+    "lb-mehe-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.mehe.gov.lb/",
+      "collection": "link"
+    },
+    "lb-mehe-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.mehe.gov.lb/",
+      "collection": "link"
+    },
+    "lb-moe-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.moe.gov.lb/",
+      "collection": "link"
+    },
+    "lb-moa-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://agriculture.gov.lb/",
+      "collection": "link"
+    },
+    "lb-moa-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://agriculture.gov.lb/",
+      "collection": "link"
+    },
+    "lb-moc-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://culture.gov.lb/",
+      "collection": "link"
+    },
+    "lb-moc-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://culture.gov.lb/",
+      "collection": "link"
+    },
+    "lb-mot-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://mot.gov.lb/",
+      "collection": "link"
+    },
+    "lb-mot-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://mot.gov.lb/",
+      "collection": "link"
+    },
+    "jo-moin-x": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://www.moin.gov.jo/",
+      "collection": "link"
+    },
+    "jo-moin-fb": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://www.moin.gov.jo/",
+      "collection": "link"
+    },
+    "jo-nepco-fb": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://www.nepco.com.jo/",
+      "collection": "link"
+    },
+    "jo-nepco-li": {
+      "identity": "site_unavailable",
+      "officialEvidence": "https://www.nepco.com.jo/",
+      "collection": "link"
+    },
+    "lb-idal-x": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.investinlebanon.gov.lb/pt/about_us/contact_us",
+      "collection": "link",
+      "verificationNote": "IDAL 官网联系方式页列出对应账号。"
+    },
+    "lb-idal-fb": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.investinlebanon.gov.lb/pt/about_us/contact_us",
+      "collection": "link",
+      "verificationNote": "IDAL 官网联系方式页列出对应账号。"
+    },
+    "lb-idal-li": {
+      "identity": "confirmed",
+      "officialEvidence": "https://www.investinlebanon.gov.lb/pt/about_us/contact_us",
+      "collection": "link",
+      "verificationNote": "IDAL 官网联系方式页列出对应账号。"
+    },
+    "iq-moc-x": {
+      "collection": "link",
+      "identity": "confirmed",
+      "officialEvidence": "https://moc.gov.iq/",
+      "verificationNote": "伊拉克通信部官网列出该账号。"
+    },
+    "iq-moc-fb": {
+      "collection": "link",
+      "identity": "confirmed",
+      "officialEvidence": "https://moc.gov.iq/",
+      "verificationNote": "伊拉克通信部官网列出该账号。"
+    },
+    "lb-tra-fb": {
+      "collection": "link",
+      "identity": "confirmed",
+      "officialEvidence": "https://www.tra.gov.lb/",
+      "verificationNote": "黎巴嫩电信监管局官网列出该机构账号。"
+    },
+    "lb-tra-li": {
+      "collection": "link",
+      "identity": "confirmed",
+      "officialEvidence": "https://www.tra.gov.lb/",
+      "verificationNote": "黎巴嫩电信监管局官网列出该机构账号。"
+    }
+  }
+}
