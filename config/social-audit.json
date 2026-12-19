@@ -1,13 +1,14 @@
 {
-  "checkedAt": "2026-12-19T19:54:55+00:00",
+  "checkedAt": "2026-12-19T20:03:26+00:00",
   "rows": {
     "iq-moc-tg": {
       "identity": "confirmed",
       "officialEvidence": "https://moc.gov.iq/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://t.me/mociraq2023",
       "collection": "error",
       "httpStatus": 403,
-      "checkNote": "公开预览返回 HTTP 403，未能自动采集",
-      "verificationNote": "伊拉克通信部官网列出该账号。"
+      "checkNote": "公开预览返回 HTTP 403，未能自动采集"
     },
     "iq-sanad-x": {
       "identity": "not_linked",
@@ -22,16 +23,20 @@
       "checkNote": "公开预览返回 HTTP 403，未能自动采集"
     },
     "iq-cmc-x": {
-      "identity": "confirmed",
+      "identity": "retained",
       "officialEvidence": "https://t.me/iraqcmc",
-      "collection": "link",
-      "verificationNote": "CMC 公开机构资料页列出对应账号；与自动采集健康度分开。"
+      "lastEvidenceAt": "2026-12-19T19:54:55+00:00",
+      "verifiedProfile": "https://x.com/iraqcmc",
+      "verificationNote": "CMC 公开机构资料页列出对应账号；与自动采集健康度分开。",
+      "collection": "link"
     },
     "iq-cmc-fb": {
-      "identity": "confirmed",
+      "identity": "retained",
       "officialEvidence": "https://t.me/iraqcmc",
-      "collection": "link",
-      "verificationNote": "CMC 公开机构资料页列出对应账号；与自动采集健康度分开。"
+      "lastEvidenceAt": "2026-12-19T19:54:55+00:00",
+      "verifiedProfile": "https://www.facebook.com/iraqicmc/",
+      "verificationNote": "CMC 公开机构资料页列出对应账号；与自动采集健康度分开。",
+      "collection": "link"
     },
     "iq-itpc-x": {
       "identity": "site_unavailable",
@@ -46,20 +51,26 @@
     "iq-mofa-x": {
       "identity": "confirmed",
       "officialEvidence": "https://mofa.gov.iq/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/iraqimofa",
       "collection": "link"
     },
     "iq-mofa-tg": {
       "identity": "confirmed",
       "officialEvidence": "https://mofa.gov.iq/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://t.me/iqmofa",
       "collection": "error",
       "httpStatus": 403,
       "checkNote": "公开预览返回 HTTP 403，未能自动采集"
     },
     "jo-trc-x": {
-      "identity": "confirmed",
+      "identity": "retained",
       "officialEvidence": "https://trc.gov.jo/ebv4.0/root_storage/ar/eb_list_page/q3-2025-0.pdf#page=1",
-      "collection": "link",
-      "verificationNote": "约旦电信监管委员会公开统计报告首页列出 @TRCJO。"
+      "lastEvidenceAt": "2026-12-19T19:54:55+00:00",
+      "verifiedProfile": "https://x.com/TRCJO",
+      "verificationNote": "约旦电信监管委员会公开统计报告首页列出 @TRCJO。",
+      "collection": "link"
     },
     "jo-modee-x": {
       "identity": "site_unavailable",
@@ -67,10 +78,12 @@
       "collection": "link"
     },
     "jo-pm-x": {
-      "identity": "confirmed",
+      "identity": "retained",
       "officialEvidence": "https://www.pm.gov.jo/AR/Pages/مواقع_التواصل_الاجتماعي",
-      "collection": "link",
-      "verificationNote": "约旦首相府社媒页面列出 @PrimeMinistry。"
+      "lastEvidenceAt": "2026-12-19T19:54:55+00:00",
+      "verifiedProfile": "https://x.com/PrimeMinistry",
+      "verificationNote": "约旦首相府社媒页面列出 @PrimeMinistry。",
+      "collection": "link"
     },
     "jo-ytj-x": {
       "identity": "site_unavailable",
@@ -80,20 +93,24 @@
     "lb-tra-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.tra.gov.lb/",
-      "collection": "link",
-      "verificationNote": "黎巴嫩电信监管局官网列出该机构账号。"
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/TRALebanon",
+      "collection": "link"
     },
     "lb-ogero-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.ogero.gov.lb/",
-      "collection": "link",
-      "verificationNote": "机构官网链接已核对；负责人另由 Ogero 领导页核实。"
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/OgeroTelecom",
+      "collection": "link"
     },
     "lb-pm-x": {
-      "identity": "confirmed",
+      "identity": "retained",
       "officialEvidence": "https://pcm.gov.lb/news/42624/",
-      "collection": "link",
-      "verificationNote": "以总理府新公告的政府发布平台 @govoflebanon 替换旧入口；不判定旧账号已停用。"
+      "lastEvidenceAt": "2026-12-19T19:54:55+00:00",
+      "verifiedProfile": "https://x.com/govoflebanon",
+      "verificationNote": "以总理府新公告的政府发布平台 @govoflebanon 替换旧入口；不判定旧账号已停用。",
+      "collection": "link"
     },
     "iq-mod-tg": {
       "identity": "site_unavailable",
@@ -119,6 +136,8 @@
     "iq-mof-tg": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mof.gov.iq/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://t.me/mofiraq",
       "collection": "error",
       "httpStatus": 403,
       "checkNote": "公开预览返回 HTTP 403，未能自动采集"
@@ -126,81 +145,113 @@
     "iq-mof-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mof.gov.iq/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/MofIraq",
       "collection": "link"
     },
     "iq-mof-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mof.gov.iq/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/mof.gov.iq",
       "collection": "link"
     },
     "iq-mop-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://mop.gov.iq/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/p/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-100064619419429/",
       "collection": "link"
     },
     "jo-mofa-x": {
       "identity": "confirmed",
       "officialEvidence": "https://mfa.gov.jo/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/ForeignMinistry",
       "collection": "link"
     },
     "jo-mofa-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://mfa.gov.jo/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/ForeignMinistryJo",
       "collection": "link"
     },
     "lb-moph-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.moph.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/mophleb",
       "collection": "link"
     },
     "lb-moph-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.moph.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/mophleb",
       "collection": "link"
     },
     "lb-mehe-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mehe.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/MeheLebanon",
       "collection": "link"
     },
     "lb-mehe-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mehe.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/MEHELebanon",
       "collection": "link"
     },
     "lb-moe-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.moe.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/MinistryOfEnvironment",
       "collection": "link"
     },
     "lb-moa-x": {
       "identity": "confirmed",
       "officialEvidence": "https://agriculture.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/MoaLebanon",
       "collection": "link"
     },
     "lb-moa-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://agriculture.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/MOALebanonOfficial",
       "collection": "link"
     },
     "lb-moc-x": {
       "identity": "confirmed",
       "officialEvidence": "https://culture.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/MocLebanon",
       "collection": "link"
     },
     "lb-moc-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://culture.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/LebaneseMinistryOfCulture",
       "collection": "link"
     },
     "lb-mot-x": {
       "identity": "confirmed",
       "officialEvidence": "https://mot.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/motlebofficial",
       "collection": "link"
     },
     "lb-mot-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://mot.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/ministryoftourismlebanon",
       "collection": "link"
     },
     "jo-moin-x": {
@@ -225,45 +276,52 @@
     },
     "lb-idal-x": {
       "identity": "confirmed",
-      "officialEvidence": "https://www.investinlebanon.gov.lb/pt/about_us/contact_us",
-      "collection": "link",
-      "verificationNote": "IDAL 官网联系方式页列出对应账号。"
+      "officialEvidence": "https://investinlebanon.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/Invest_Lebanon",
+      "collection": "link"
     },
     "lb-idal-fb": {
       "identity": "confirmed",
-      "officialEvidence": "https://www.investinlebanon.gov.lb/pt/about_us/contact_us",
-      "collection": "link",
-      "verificationNote": "IDAL 官网联系方式页列出对应账号。"
+      "officialEvidence": "https://investinlebanon.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/InvestinLebanon",
+      "collection": "link"
     },
     "lb-idal-li": {
       "identity": "confirmed",
-      "officialEvidence": "https://www.investinlebanon.gov.lb/pt/about_us/contact_us",
-      "collection": "link",
-      "verificationNote": "IDAL 官网联系方式页列出对应账号。"
+      "officialEvidence": "https://investinlebanon.gov.lb/",
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.linkedin.com/company/investment-development-authority-of-lebanon",
+      "collection": "link"
     },
     "iq-moc-x": {
-      "collection": "link",
       "identity": "confirmed",
       "officialEvidence": "https://moc.gov.iq/",
-      "verificationNote": "伊拉克通信部官网列出该账号。"
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://x.com/moc_gov_iq",
+      "collection": "link"
     },
     "iq-moc-fb": {
-      "collection": "link",
       "identity": "confirmed",
       "officialEvidence": "https://moc.gov.iq/",
-      "verificationNote": "伊拉克通信部官网列出该账号。"
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/moc.gov.iq",
+      "collection": "link"
     },
     "lb-tra-fb": {
-      "collection": "link",
       "identity": "confirmed",
       "officialEvidence": "https://www.tra.gov.lb/",
-      "verificationNote": "黎巴嫩电信监管局官网列出该机构账号。"
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.facebook.com/TRALebanon",
+      "collection": "link"
     },
     "lb-tra-li": {
-      "collection": "link",
       "identity": "confirmed",
       "officialEvidence": "https://www.tra.gov.lb/",
-      "verificationNote": "黎巴嫩电信监管局官网列出该机构账号。"
+      "lastEvidenceAt": "2026-12-19T20:03:26+00:00",
+      "verifiedProfile": "https://www.linkedin.com/company/tralebanon/",
+      "collection": "link"
     }
   }
 }

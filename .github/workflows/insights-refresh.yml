@@ -1,7 +1,5 @@
 name: Refresh customer, competitor and compliance insights
 on:
-  schedule:
-    - cron: "43 4 * * *"
   workflow_dispatch:
 permissions:
   contents: write

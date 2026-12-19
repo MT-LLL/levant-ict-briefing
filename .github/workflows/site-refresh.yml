@@ -1,0 +1,61 @@
+name: Daily intelligence site refresh
+on:
+  schedule:
+    - cron: "7 5 * * *" # 08:07 Asia/Baghdad (UTC+3)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/site-refresh.yml"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: daily-intelligence-site-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install collectors
+        run: |
+          npm install --legacy-peer-deps --no-audit --no-fund
+          python -m pip install requests beautifulsoup4 openpyxl xlrd
+          sudo apt-get update -qq
+          sudo apt-get install -y poppler-utils
+      - name: Check first-party data and build freshness manifest
+        run: python scripts/refresh-site.py
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: kimi-k3
+      - name: Commit observed data and recorded check results
+        id: update
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for file in data/country-profiles.json data/macro.json data/worldbank-check.json data/people-source-check.json data/ports-weekly.json data/hormuz-monitor.json config/social-audit.json public/data/site-refresh.json public/data/macro-markets.json public/data/gulf-freight-releases.json public/data/operator-financials.json public/data/insights-refresh.json; do
+            if [ -f "$file" ]; then git add -- "$file"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh official intelligence sources and freshness badges'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Publish static website only
+        if: steps.update.outputs.changed == 'true'
+        run: gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

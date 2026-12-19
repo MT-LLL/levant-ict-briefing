@@ -467,23 +467,8 @@
     "mobile": [
       {
         "country": "IRQ",
-        "year": 2024,
-        "value": 100.080276677726
-      },
-      {
-        "country": "IRQ",
-        "year": 2023,
-        "value": 101.388721479182
-      },
-      {
-        "country": "IRQ",
-        "year": 2022,
-        "value": 99.1323661916548
-      },
-      {
-        "country": "IRQ",
-        "year": 2021,
-        "value": 94.6092832170426
+        "year": 2019,
+        "value": 90.3685290100393
       },
       {
         "country": "IRQ",
@@ -492,28 +477,33 @@
       },
       {
         "country": "IRQ",
-        "year": 2019,
-        "value": 90.3685290100393
-      },
-      {
-        "country": "JOR",
-        "year": 2024,
-        "value": 69.6426153972396
-      },
-      {
-        "country": "JOR",
-        "year": 2023,
-        "value": 67.545678186078
-      },
-      {
-        "country": "JOR",
-        "year": 2022,
-        "value": 67.7457074341635
-      },
-      {
-        "country": "JOR",
         "year": 2021,
-        "value": 65.7448847660422
+        "value": 94.6092832170426
+      },
+      {
+        "country": "IRQ",
+        "year": 2022,
+        "value": 99.1323661916548
+      },
+      {
+        "country": "IRQ",
+        "year": 2023,
+        "value": 101.388721479181
+      },
+      {
+        "country": "IRQ",
+        "year": 2024,
+        "value": 100.080276677725
+      },
+      {
+        "country": "IRQ",
+        "year": 2025,
+        "value": 99.8826603747526
+      },
+      {
+        "country": "JOR",
+        "year": 2019,
+        "value": 72.8902684631993
       },
       {
         "country": "JOR",
@@ -522,18 +512,33 @@
       },
       {
         "country": "JOR",
-        "year": 2019,
-        "value": 72.8902684631993
-      },
-      {
-        "country": "LBN",
-        "year": 2022,
-        "value": 74.0148340435503
-      },
-      {
-        "country": "LBN",
         "year": 2021,
-        "value": 74.9935205999452
+        "value": 65.7448847660422
+      },
+      {
+        "country": "JOR",
+        "year": 2022,
+        "value": 67.7457074341635
+      },
+      {
+        "country": "JOR",
+        "year": 2023,
+        "value": 67.545678186078
+      },
+      {
+        "country": "JOR",
+        "year": 2024,
+        "value": 69.6426153972396
+      },
+      {
+        "country": "JOR",
+        "year": 2025,
+        "value": 74.0944114082115
+      },
+      {
+        "country": "LBN",
+        "year": 2019,
+        "value": 73.1364785867655
       },
       {
         "country": "LBN",
@@ -542,30 +547,20 @@
       },
       {
         "country": "LBN",
-        "year": 2019,
-        "value": 73.1364785867655
+        "year": 2021,
+        "value": 74.9935205999452
+      },
+      {
+        "country": "LBN",
+        "year": 2022,
+        "value": 74.0148340435503
       }
     ],
     "broadband": [
       {
         "country": "IRQ",
-        "year": 2024,
-        "value": 17.6333290365333
-      },
-      {
-        "country": "IRQ",
-        "year": 2023,
-        "value": 17.2312565041583
-      },
-      {
-        "country": "IRQ",
-        "year": 2022,
-        "value": 14.4912960130678
-      },
-      {
-        "country": "IRQ",
-        "year": 2021,
-        "value": 14.8275236561145
+        "year": 2019,
+        "value": 11.0677657654898
       },
       {
         "country": "IRQ",
@@ -574,28 +569,33 @@
       },
       {
         "country": "IRQ",
-        "year": 2019,
-        "value": 11.0677657654898
-      },
-      {
-        "country": "JOR",
-        "year": 2024,
-        "value": 7.01801006087142
-      },
-      {
-        "country": "JOR",
-        "year": 2023,
-        "value": 7.03749462484875
-      },
-      {
-        "country": "JOR",
-        "year": 2022,
-        "value": 7.0736531298176
-      },
-      {
-        "country": "JOR",
         "year": 2021,
-        "value": 6.45876564968631
+        "value": 14.8275236561145
+      },
+      {
+        "country": "IRQ",
+        "year": 2022,
+        "value": 14.4912960130678
+      },
+      {
+        "country": "IRQ",
+        "year": 2023,
+        "value": 17.2312565041583
+      },
+      {
+        "country": "IRQ",
+        "year": 2024,
+        "value": 17.6333290365332
+      },
+      {
+        "country": "IRQ",
+        "year": 2025,
+        "value": 16.4580064122296
+      },
+      {
+        "country": "JOR",
+        "year": 2019,
+        "value": 4.28692534434619
       },
       {
         "country": "JOR",
@@ -604,18 +604,33 @@
       },
       {
         "country": "JOR",
-        "year": 2019,
-        "value": 4.28692534434619
-      },
-      {
-        "country": "LBN",
-        "year": 2022,
-        "value": 7.29166684799988
-      },
-      {
-        "country": "LBN",
         "year": 2021,
-        "value": 7.55615217723581
+        "value": 6.45876564968631
+      },
+      {
+        "country": "JOR",
+        "year": 2022,
+        "value": 7.0736531298176
+      },
+      {
+        "country": "JOR",
+        "year": 2023,
+        "value": 7.03749462484875
+      },
+      {
+        "country": "JOR",
+        "year": 2024,
+        "value": 7.01801006087142
+      },
+      {
+        "country": "JOR",
+        "year": 2025,
+        "value": 7.19130912713168
+      },
+      {
+        "country": "LBN",
+        "year": 2019,
+        "value": 7.24813507210341
       },
       {
         "country": "LBN",
@@ -624,8 +639,13 @@
       },
       {
         "country": "LBN",
-        "year": 2019,
-        "value": 7.24813507210341
+        "year": 2021,
+        "value": 7.55615217723581
+      },
+      {
+        "country": "LBN",
+        "year": 2022,
+        "value": 7.29166684799988
       }
     ],
     "air": [
@@ -770,8 +790,8 @@
     "oilRent": [
       {
         "country": "IRQ",
-        "year": 2021,
-        "value": 42.7870984915076
+        "year": 2019,
+        "value": 40.2312783051026
       },
       {
         "country": "IRQ",
@@ -780,8 +800,18 @@
       },
       {
         "country": "IRQ",
+        "year": 2021,
+        "value": 42.7870984915076
+      },
+      {
+        "country": "JOR",
         "year": 2019,
-        "value": 40.2312783051026
+        "value": 0.000787731412940435
+      },
+      {
+        "country": "JOR",
+        "year": 2020,
+        "value": 0.000467720334463903
       },
       {
         "country": "JOR",
@@ -789,29 +819,19 @@
         "value": 0.0143633135367042
       },
       {
-        "country": "JOR",
-        "year": 2020,
-        "value": 0.0004677203344639
+        "country": "LBN",
+        "year": 2019,
+        "value": 0
       },
       {
-        "country": "JOR",
-        "year": 2019,
-        "value": 0.0007877314129404
+        "country": "LBN",
+        "year": 2020,
+        "value": 0
       },
       {
         "country": "LBN",
         "year": 2021,
-        "value": 0.0
-      },
-      {
-        "country": "LBN",
-        "year": 2020,
-        "value": 0.0
-      },
-      {
-        "country": "LBN",
-        "year": 2019,
-        "value": 0.0
+        "value": 0
       }
     ],
     "gasRent": [

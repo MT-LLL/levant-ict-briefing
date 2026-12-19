@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { ArrowRight, BookOpenCheck, Building2, CheckCircle2, CircleDollarSign, Database, ExternalLink, Flag, Globe2, Landmark, Network, ShieldCheck, Ship, Users, UsersRound, Wifi, type LucideIcon } from "lucide-react";
 import data from "@/data/country-profiles.json";
+import { SiteRefreshStatus } from "@/components/site-refresh";
 
 type CountryCode = "IRQ" | "JOR" | "LBN";
 type View = "ALL" | CountryCode;
@@ -91,7 +92,7 @@ function CountryCards({ choose }: { choose: (code: CountryCode) => void }) {
     const growth = getMetric("growth").values[code];
     return <button key={code} className="profile-country-card" style={{ "--profile-country": country.color } as React.CSSProperties} onClick={() => choose(code)}>
       <div className="profile-country-card-head"><span className="profile-flag">{country.flag}</span><div><h2>{country.name}</h2><p>{code === "IRQ" ? "Iraq" : code === "JOR" ? "Jordan" : "Lebanon"}</p></div><span className="profile-enter">单国画像<ArrowRight size={14}/></span></div>
-      <div className="profile-country-main"><span>2025 年名义 GDP</span><strong>{formatValue(getMetric("gdp"), gdp)}<small>十亿美元</small></strong><Period value={gdp}/></div>
+      <div className="profile-country-main"><span>{gdp?.year ? `${gdp.year} 年名义 GDP` : "名义 GDP"}</span><strong>{formatValue(getMetric("gdp"), gdp)}<small>十亿美元</small></strong><Period value={gdp}/></div>
       <div className="profile-country-mini"><div><span>人口</span><strong>{formatValue(getMetric("population"), population)} 百万</strong></div><div><span>实际增长</span><strong>{formatValue(getMetric("growth"), growth)}%</strong></div><div><span>互联网使用率</span><strong>{formatValue(getMetric("internet"), internet)}%</strong></div></div>
     </button>;
   })}</div>;
@@ -137,7 +138,7 @@ export function CountryProfile() {
   }, [view]);
 
   return <div className="profile-page">
-    <div className="profile-heading"><div><div className="eyebrow">Country Profiles · Dual-source Verification</div><h1><span/>国家画像</h1><p>伊拉克、约旦、黎巴嫩核心指标、ICT 市场、基础设施与国家数字战略</p></div><div className="profile-updated"><Database size={15}/><span>数据核验至<strong>{data.meta.updated}</strong></span></div></div>
+    <div className="profile-heading"><div><div className="eyebrow">Country Profiles · Dual-source Verification</div><h1><span/>国家画像</h1><p>伊拉克、约旦、黎巴嫩核心指标、ICT 市场、基础设施与国家数字战略</p></div><SiteRefreshStatus page="profile" className="profile-updated"/></div>
     <div className="profile-method"><ShieldCheck size={19}/><div><strong>国际官方数据 × 本土政府披露</strong><p>{data.meta.note} IMF 的 <b>E</b> 表示估计值；“—”表示官方数据集中无公开记录。</p></div></div>
     <div className="profile-tabs" role="tablist" aria-label="国家画像切换">{(["ALL", ...codes] as View[]).map(code => <button key={code} role="tab" aria-selected={view === code} className={view === code ? "active" : ""} onClick={() => setView(code)}>{code === "ALL" ? <><Globe2 size={15}/>三国总览</> : <><span>{data.countries[code].flag}</span>{data.countries[code].name}</>}</button>)}</div>
 

@@ -1,4 +1,4 @@
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile, rename } from "node:fs/promises";
 
 const endpoint = "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query";
 const output = new URL("../data/ports-weekly.json", import.meta.url);
@@ -107,5 +107,13 @@ const payload = {
   },
   ports: results
 };
-await writeFile(output, `${JSON.stringify(payload, null, 2)}\n`);
+const previous=JSON.parse(await readFile(output,"utf8"));
+for (const port of results) {
+  const past=previous.ports?.find(p=>p.id===port.id);
+  if (past?.latestDailyDate && port.latestDailyDate < past.latestDailyDate)
+    throw new Error(`Older official data for ${port.id}; keeping the published snapshot`);
+}
+const temp=new URL("./ports-weekly.json.tmp",output);
+await writeFile(temp, `${JSON.stringify(payload, null, 2)}\n`);
+await rename(temp,output);
 console.log(`Wrote ${results.length} ports; latest ${payload.meta.latestDailyDate}`);

@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Activity, BarChart3, BookOpen, ChevronDown, CircleDollarSign, Container, Database, ExternalLink, Fuel, Globe2, Landmark, LineChart as LineIcon, Search, Ship, TrendingUp, X, type LucideIcon } from "lucide-react";
 import data from "@/data/macro.json";
+import { SiteRefreshStatus } from "@/components/site-refresh";
 import { MacroBarChart, MacroLineChart } from "@/components/macro-charts";
 import { EnergyPriceMonitor, OfficialExchangeMonitor } from "@/components/macro-markets";
 import { GulfFreight } from "@/components/gulf-freight";
@@ -219,7 +220,7 @@ export function MacroDashboard() {
     window.setTimeout(() => document.getElementById("macro-detail")?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
   };
   return <div className="macro-page">
-    <div className="macro-heading"><div><div className="eyebrow">Country Macro Intelligence</div><h1><span/>国家宏观总览</h1><p>伊拉克、约旦、黎巴嫩宏观、能源、航运、资本市场与运营商数据</p></div><div className="macro-updated"><Database size={15}/><span>数据核验至<strong>{data.meta.updated}</strong></span></div></div>
+    <div className="macro-heading"><div><div className="eyebrow">Country Macro Intelligence</div><h1><span/>国家宏观总览</h1><p>伊拉克、约旦、黎巴嫩宏观、能源、航运、资本市场与运营商数据</p></div><SiteRefreshStatus page="macro" className="macro-updated"/></div>
     <div className="macro-search"><Search size={18}/><input value={query} onChange={event => setQuery(event.target.value)} placeholder="搜索宏观模块、指标或分类…" aria-label="搜索宏观模块"/>{query && <button onClick={() => setQuery("")} aria-label="清空搜索"><X size={16}/></button>}<span>{filtered.length} / 16</span></div>
     <div className="macro-board-head"><strong>本页模块</strong><span>点击卡片展开图表、数据表及来源</span></div>
     {filtered.length ? <div className="macro-module-grid">{filtered.map(module => {

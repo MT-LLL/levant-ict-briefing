@@ -24,12 +24,12 @@ export default function SourcesPage() {
     <Card className="table-card"><div className="table-wrap"><table className="data-table">
       <thead><tr><th>账号归属</th><th>国家</th><th>类型</th><th>机构／人员</th><th>平台入口及证据</th><th>层级</th><th>采集状态／近14天</th></tr></thead>
       <tbody>{sources.map(s => <tr key={s.id}>
-        <td><Badge tone={s.identityStatus === "confirmed" ? "green" : "amber"}><ShieldCheck size={10}/> {s.identityStatus === "confirmed" ? "本轮已复核" : "本轮未复证"}</Badge></td>
+        <td><Badge tone={s.identityStatus === "confirmed" ? "green" : "amber"}><ShieldCheck size={10}/> {s.identityStatus === "confirmed" ? "本轮已复核" : s.identityStatus==="retained" ? "保留已核验证据" : "本轮未复证"}</Badge></td>
         <td>{s.country}</td><td>{s.category}</td>
         <td><strong>{s.name}</strong><div className="section-sub" style={{marginTop:3}}>{s.owner}{("currentOfficeholder" in s)&&s.currentOfficeholder ? ` · ${s.currentOfficeholder}` : ""}</div></td>
         <td><a className="social-link" href={s.url} target="_blank" rel="noreferrer"><Radio size={10}/>{s.platform} · @{s.handle}<ExternalLink size={9}/></a>
-          <div className="section-sub" style={{marginTop:4}}>{s.identityStatus === "confirmed" && s.identityEvidence
-            ? <a href={s.identityEvidence} target="_blank" rel="noreferrer">{s.identityNote || "本轮官方账号佐证"} <ExternalLink size={9} style={{display:"inline"}}/></a>
+          <div className="section-sub" style={{marginTop:4}}>{(s.identityStatus === "confirmed" || s.identityStatus==="retained") && s.identityEvidence
+            ? <a href={s.identityEvidence} target="_blank" rel="noreferrer">{s.identityStatus==="retained"?"上次官方佐证："+timeLabel(s.lastIdentityProofAt):s.identityNote || "本轮官方账号佐证"} <ExternalLink size={9} style={{display:"inline"}}/></a>
             : <span title={s.verifiedBy}>{s.identityStatus==="not_linked"?"本轮官网未找到该链接":"暂未取得新的账号归属佐证"}</span>}</div></td>
         <td><Badge tone={s.tier === "T1" ? "red" : "default"}>{s.tier}</Badge></td>
         <td>{s.collectionMode === "link" ? "仅提供入口，不自动采集" : s.collectionStatus === "ok" && typeof s.posts14d === "number"

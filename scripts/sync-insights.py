@@ -218,7 +218,9 @@ def main():
                     updated = {}
                     for r in results:
                         prev = cached.get(r["url"], {})
-                        if prev.get("title") == r["title"] and prev.get("titleZh"):
+                        encoding_repair = (key == "tra" and r["date"] == prev.get("date")
+                                           and re.search(r"[ØÙ][\\sØÙ]|[\\x80-\\x9f]", prev.get("title","")))
+                        if (prev.get("title") == r["title"] or encoding_repair) and prev.get("titleZh"):
                             r["titleZh"] = prev["titleZh"]
                         updated[r["url"]] = r
                     merged = {**cached, **updated}

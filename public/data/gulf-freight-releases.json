@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-19T19:09:18.807Z",
+  "snapshotAt": "2026-12-19T20:03:19.849Z",
   "sources": [
     {
       "id": "scfi",
@@ -9,7 +9,7 @@
       "period": "2026-12-18",
       "url": "https://www.sse.net.cn/index/singleIndex?indexType=scfi",
       "terms": "https://www.sse.net.cn/indexIntro?indexName=scfi",
-      "status": "unavailable"
+      "status": "verified"
     },
     {
       "id": "baltic",

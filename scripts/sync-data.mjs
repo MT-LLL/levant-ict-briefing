@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import { execFileSync } from "node:child_process";
 import * as cheerio from "cheerio";
 
 const peopleHtml = await fs.readFile("config/personnel-monitoring.html", "utf8");
@@ -34,31 +35,31 @@ const reportFiles = (await fs.readdir("legacy"))
 if (!reportFiles.length) throw new Error("No briefing found in legacy/");
 const latestReport = reportFiles[0];
 
-// 发布日期（构建部署时间，巴格达时区 UTC+3）：顶栏、归档列表、原版报告三处统一联动
-const generated = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 10);
-const [gy, gm, gd] = generated.split("-").map(Number);
-const generatedZh = `${gy}年${gm}月${gd}日`;
-
-// 确保每期简报在 public/archive/ 有可访问副本（"查看原版长报告"链接目标）：
-// 最新一期的副本每次构建都重写，顶部日期同步为发布日期；历史期仅在缺失时复制，保持原貌
+// 站点重建只更新日更状态；简报发布日期独立于构建或采集日期。
+const pinned = JSON.parse(await fs.readFile("config/briefing-publication-dates.json", "utf8"));
+const reportHtml = await fs.readFile(`legacy/${latestReport}`, "utf8");
+function editionDate(file, html) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(pinned[file] || "")) return pinned[file];
+  const page=cheerio.load(html);
+  const dateMatch=page(".top-meta").first().text().match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+  if (dateMatch) return `${dateMatch[1]}-${dateMatch[2].padStart(2,"0")}-${dateMatch[3].padStart(2,"0")}`;
+  try {
+    const s=execFileSync("git", ["log","--reverse","--diff-filter=A","--format=%aI","--",`legacy/${file}`],{encoding:"utf8",timeout:5000,stdio:["ignore","pipe","ignore"]}).trim().split("\n")[0];
+    if (s && Number.isFinite(Date.parse(s))) return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Baghdad",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(s));
+  } catch { /* No checked-in publication evidence; do not guess. */ }
+  return null;
+}
+const generated=editionDate(latestReport,reportHtml) || "未记录";
+await fs.mkdir("public/archive",{recursive:true});
 for (const file of reportFiles) {
-  const target = `public/archive/${file}`;
-  if (file === latestReport) {
-    let archived = await fs.readFile(`legacy/${file}`, "utf8");
-    archived = archived.replace(/自动生成 · \d{4}年\d{1,2}月\d{1,2}日/, `自动生成 · ${generatedZh}`);
-    await fs.writeFile(target, archived);
-    console.log(`Archived ${file}（发布日期已同步：${generatedZh}）`);
+  const target=`public/archive/${file}`;
+  if (file===latestReport) {
+    await fs.writeFile(target, reportHtml);
   } else {
-    try {
-      await fs.access(target);
-    } catch {
-      await fs.copyFile(`legacy/${file}`, target);
-      console.log(`Archived ${file} to public/archive/`);
-    }
+    try { await fs.access(target); }
+    catch { await fs.copyFile(`legacy/${file}`,target); }
   }
 }
-
-const reportHtml = await fs.readFile(`legacy/${latestReport}`, "utf8");
 const $ = cheerio.load(reportHtml);
 const summary = $(".ov-list li").map((_, el) => $(el).text().replace(/\s+/g, " ").trim()).get();
 const issue = latestReport.replace(/\.html$/i, "").toUpperCase();
@@ -108,6 +109,7 @@ for (const source of sources) {
   source.identityStatus = current.identity ?? "unreviewed";
   source.identityEvidence = current.officialEvidence ?? null;
   source.identityNote = current.verificationNote ?? null;
+  source.lastIdentityProofAt = current.lastEvidenceAt ?? (current.identity === "confirmed" ? sourceAudit.checkedAt : null);
   source.identityCheckedAt = sourceAudit.checkedAt;
   source.collectionCheckedAt = source.collectionMode === "auto" ? sourceAudit.checkedAt : null;
   source.collectionStatus = source.collectionMode === "auto" ? current.collection ?? "pending" : "link";
@@ -199,11 +201,10 @@ const archive = [];
 for (const file of archiveFiles) {
   const html = await fs.readFile(`public/archive/${file}`, "utf8");
   const page = cheerio.load(html);
-  const dateMatch = page(".top-meta").first().text().match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
   archive.push({
     week: file.replace(/\.html$/i, "").toUpperCase().replace("-", "—"),
     // 最新一期显示发布日期（与顶栏一致），历史期保留各自起草日期
-    date: file === latestReport ? generated : (dateMatch ? `${dateMatch[1]}-${dateMatch[2].padStart(2, "0")}-${dateMatch[3].padStart(2, "0")}` : page(".retro-date").first().text().trim() || "历史期"),
+    date: file === latestReport ? generated : (editionDate(file, html) || page(".retro-date").first().text().trim() || "历史期"),
     file,
     current: file === latestReport
   });

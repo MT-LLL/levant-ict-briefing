@@ -88,6 +88,9 @@ def preview(handle):
 
 def main():
     sources=json.loads((ROOT/"config/sources.json").read_text())
+    audit_file=ROOT/"config/social-audit.json"
+    try: previous=json.loads(audit_file.read_text())
+    except (OSError, ValueError): previous={"rows":{}}
     with ThreadPoolExecutor(max_workers=6) as pool:
         checks={url:pool.submit(office_links,url) for url in sorted(set(HOSTS.values()))}
         previews={s["id"]:pool.submit(preview,s["handle"]) for s in sources if s["platform"]=="Telegram"}
@@ -99,10 +102,20 @@ def main():
             identity="confirmed" if key and key in links else ("not_linked" if status=="checked" else status)
             row={"identity":identity}
             if url:row["officialEvidence"]=url
+            old=previous.get("rows",{}).get(id_,{})
+            if identity=="confirmed":
+                row["lastEvidenceAt"]=CHECKED
+                row["verifiedProfile"]=s["url"]
+            elif old.get("identity") in {"confirmed","retained"} and old.get("verifiedProfile",s["url"])==s["url"]:
+                row.update(identity="retained",officialEvidence=old.get("officialEvidence"),
+                           lastEvidenceAt=old.get("lastEvidenceAt") or previous.get("checkedAt"),
+                           verifiedProfile=s["url"],verificationNote=old.get("verificationNote"))
             if id_ in previews:row.update(previews[id_].result())
             else:row["collection"]="link"
             result[id_]=row
             print(id_,identity,row["collection"],row.get("httpStatus"),row.get("count"))
-    (ROOT/"config/social-audit.json").write_text(json.dumps({"checkedAt":CHECKED,"rows":result},ensure_ascii=False,indent=2)+"\n")
+    temp=audit_file.with_suffix(".tmp")
+    temp.write_text(json.dumps({"checkedAt":CHECKED,"rows":result},ensure_ascii=False,indent=2)+"\n")
+    temp.replace(audit_file)
 
 if __name__=="__main__":main()

@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-12-19T20:03:42+00:00",
+  "status": "partial",
+  "checked": 17,
+  "total": 17,
+  "reachable": 7,
+  "skipped": 0,
+  "invalidEvidenceRows": 0,
+  "roleSnapshotCheckedOn": "2026-12-19",
+  "method": "source_reachability_only",
+  "note": "仅检查官方证据链接能否访问。链接可访问不代表人员仍在任，任职名录和核验日期仅手动更新。",
+  "sources": [
+    {
+      "url": "https://iq.parliament.iq/en/2026/04/11/council-of-representatives-elects-nizar-muhammad-said-as-president-of-the-republic-of-iraq/",
+      "http": 403,
+      "status": "not_reachable"
+    },
+    {
+      "url": "https://cabinet.iq/",
+      "http": 200,
+      "status": "reachable"
+    },
+    {
+      "url": "https://iq.parliament.iq/en/2026/10/15/the-council-of-representatives-votes-on-deputy-prime-ministers-and-eleven-cabinet-members/",
+      "http": 403,
+      "status": "not_reachable"
+    },
+    {
+      "url": "https://moc.gov.iq/news?lang=en",
+      "http": 200,
+      "status": "reachable"
+    },
+    {
+      "url": "https://iq.parliament.iq/en/2026/05/14/council-of-representatives-votes-on-the-ministerial-curriculum-and-grants-confidence-to-the-government-of-mr-ali-al-zaydi/",
+      "http": 403,
+      "status": "not_reachable"
+    },
+    {
+      "url": "https://ftc.mof.gov.iq/blog/index.php?entryid=102",
+      "http": 503,
+      "status": "not_reachable"
+    },
+    {
+      "url": "https://mop.gov.iq/archives/41145",
+      "http": 200,
+      "status": "reachable"
+    },
+    {
+      "url": "https://www.pm.gov.jo/AR/CustomPages/Government",
+      "http": null,
+      "status": "network_error"
+    },
+    {
+      "url": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
+      "http": 200,
+      "status": "reachable"
+    },
+    {
+      "url": "https://iq.parliament.iq/en/2026/11/18/transport-and-communications-committee-reviews-digital-transformation-vision-with-minister-of-digital-economy/",
+      "http": 403,
+      "status": "not_reachable"
+    },
+    {
+      "url": "https://iq.parliament.iq/en/2026/09/21/parliamentary-transportation-communications-and-governance-committee-hosts-head-and-board-members-of-media-and-communications-commission-to-discuss-media-and-telecommunications-sectors/",
+      "http": 403,
+      "status": "not_reachable"
+    },
+    {
+      "url": "https://cmc.iq/?p=21763",
+      "http": 403,
+      "status": "not_reachable"
+    },
+    {
+      "url": "https://rhc.jo/en",
+      "http": null,
+      "status": "network_error"
+    },
+    {
+      "url": "https://trc.gov.jo/EN/ListDetails/Chairman_and_members_of_the_Board/1278/7",
+      "http": null,
+      "status": "network_error"
+    },
+    {
+      "url": "https://presidency.gov.lb/media/news/1839",
+      "http": 200,
+      "status": "reachable"
+    },
+    {
+      "url": "https://www.tra.gov.lb/NewsDetails.aspx?pageid=3944",
+      "http": 200,
+      "status": "reachable"
+    },
+    {
+      "url": "https://ogero.gov.lb/meet.php",
+      "http": 200,
+      "status": "reachable"
+    }
+  ]
+}

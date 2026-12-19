@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Archive, BriefcaseBusiness, ChartNoAxesCombined, LayoutDashboard, Map, Newspaper, Radio, Scale, Users, UsersRound } from "lucide-react";
 import report from "@/data/report.json";
 import sources from "@/data/sources.json";
+import { SiteRefreshProvider, SiteRefreshStatus, siteRefreshPage } from "@/components/site-refresh";
 
 const links = [
   { href: "/", label: "情报总览", icon: LayoutDashboard },
@@ -30,11 +31,12 @@ function Navigation() {
 }
 
 export function AppShell({ children }: { children: React.ReactNode }) {
+  const page = siteRefreshPage(usePathname());
   const verified = sources.filter(source => source.identityStatus === "confirmed").length;
-  return <div className="shell">
+  return <SiteRefreshProvider><div className="shell">
     <header className="topbar">
       <div className="topbar-main">
-        <Link href="/" className="brand" aria-label="返回情报总览">
+        <Link href="/" className="brand" data-site-refresh-home="true" aria-label="返回情报总览">
           <div className="brand-mark"><Radio size={20} aria-hidden="true"/>黎凡特 ICT 情报中心</div>
           <div className="brand-sub">Iraq · Jordan · Lebanon · 双周决策情报驾驶舱</div>
         </Link>
@@ -42,13 +44,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div className="page-title">伊拉克代表处 ICT 双周简报</div>
           <div className="top-meta">李辉 00621351 · MSSD AI团队</div>
         </div>
-        <div className="top-actions"><span className="chip">{report.issue.replace("-", "—")}</span><span className="chip">更新于 {report.generated}</span></div>
+        <div className="top-actions"><span className="chip">{report.issue.replace("-", "—")}</span><span className="chip">简报日期 {report.generated}</span></div>
       </div>
       <div className="topbar-nav">
         <Navigation/>
         <div className="source-status"><span className="online"/>{verified}/{sources.length} 个账号已复核</div>
       </div>
     </header>
-    <main className="main"><div className="content">{children}</div></main>
-  </div>;
+    <main className="main"><div className="content">{page && page !== "profile" && page !== "macro" && <SiteRefreshStatus page={page}/>} {children}</div></main>
+  </div></SiteRefreshProvider>;
 }

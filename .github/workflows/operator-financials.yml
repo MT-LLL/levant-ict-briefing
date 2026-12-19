@@ -1,7 +1,5 @@
 name: Refresh operator financial disclosures
 on:
-  schedule:
-    - cron: "43 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
