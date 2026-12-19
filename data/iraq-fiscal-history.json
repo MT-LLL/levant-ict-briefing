@@ -1,0 +1,128 @@
+{
+  "sources": [
+    {
+      "id": "cbi22",
+      "label": "伊拉克央行 2022 年经济报告 · 表 17",
+      "url": "https://cbi.iq/static/uploads/up/file-170012864033584.pdf#page=49",
+      "years": "2021–2022"
+    },
+    {
+      "id": "cbi23",
+      "label": "伊拉克央行 2023 年经济报告 · 表 17",
+      "url": "https://cbi.iq/static/uploads/up/file-172604414782721.pdf#page=42",
+      "years": "2022–2023"
+    },
+    {
+      "id": "cbi24",
+      "label": "伊拉克央行 2024 年经济报告 · 表 20",
+      "url": "https://cbi.iq/static/uploads/up/file-176457747042584.pdf#page=42",
+      "years": "2023–2024（交叉核对）"
+    },
+    {
+      "id": "cbi25",
+      "label": "伊拉克央行 2025 年经济报告 · 表 19",
+      "url": "https://cbi.iq/static/uploads/up/file-179628879146243.pdf#page=42",
+      "years": "2024–2025"
+    },
+    {
+      "id": "cbi25context",
+      "label": "伊拉克央行 2025 年经济报告 · 财政章节",
+      "url": "https://cbi.iq/static/uploads/up/file-179628879146243.pdf#page=41",
+      "years": "2024–2025（油价、出口量）"
+    }
+  ],
+  "columns": [
+    "收入及财富税",
+    "商品税与生产规费",
+    "其它收入",
+    "转移收入",
+    "规费",
+    "公共部门利润上缴",
+    "资本性收入"
+  ],
+  "rows": [
+    {
+      "year": 2021,
+      "total": 109.0815,
+      "petroleum": 95.2703,
+      "components": [
+        3.2526,
+        1.2837,
+        1.5617,
+        4.9903,
+        1.1379,
+        1.5139,
+        0.0711
+      ],
+      "evidence": "cbi22"
+    },
+    {
+      "year": 2022,
+      "total": 161.6974,
+      "petroleum": 153.6233,
+      "components": [
+        2.7781,
+        1.1333,
+        1.1243,
+        1.0417,
+        1.2579,
+        0.6414,
+        0.0974
+      ],
+      "evidence": "cbi22"
+    },
+    {
+      "year": 2023,
+      "total": 135.6812,
+      "petroleum": 124.4287,
+      "components": [
+        4.9231,
+        0.9901,
+        3.4194,
+        -1.2593,
+        1.3108,
+        1.7032,
+        0.1652
+      ],
+      "evidence": "cbi23"
+    },
+    {
+      "year": 2024,
+      "total": 140.7741,
+      "petroleum": 125.2851,
+      "components": [
+        3.9274,
+        2.0748,
+        4.0291,
+        0.8068,
+        1.2653,
+        3.2362,
+        0.1494
+      ],
+      "evidence": "cbi25"
+    },
+    {
+      "year": 2025,
+      "total": 124.1852,
+      "petroleum": 108.4123,
+      "components": [
+        3.5685,
+        2.5104,
+        4.5546,
+        1.4014,
+        1.1686,
+        2.3221,
+        0.2473
+      ],
+      "evidence": "cbi25"
+    }
+  ],
+  "oilContext": {
+    "baseYear": 2024,
+    "basePrice": 77.43,
+    "baseVolume": 1047,
+    "newYear": 2025,
+    "newPrice": 68.43,
+    "newVolume": 1016.9
+  }
+}

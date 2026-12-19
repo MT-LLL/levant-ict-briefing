@@ -8,6 +8,7 @@ import { EnergyPriceMonitor, OfficialExchangeMonitor } from "@/components/macro-
 import { GulfFreight } from "@/components/gulf-freight";
 import { HormuzMonitor } from "@/components/hormuz-monitor";
 import { OperatorFinancials } from "@/components/operator-financials";
+import { IraqFiscalMonitor } from "@/components/iraq-fiscal-monitor";
 import { PortsMonitor } from "@/components/ports-monitor";
 
 type Source = { publisher: string; name: string; url: string; asOf: string };
@@ -28,7 +29,7 @@ const modules: Module[] = [
   { id: "gulf", title: "波斯湾态势与运价指数", description: "实时查询最新发布的霍尔木兹通行数据，全年折线图可缩放至单周，并查看官方运价入口。", category: "能源与航运", status: "部分数据", icon: Activity },
   { id: "prices", title: "国际油价与天然气价格", description: "EIA 日度原油与天然气现货价，按各自单位绘图，可缩放并定位日期。", category: "能源与航运", status: "已接入", icon: Fuel },
   { id: "production", title: "各国油气产销量", description: "伊拉克生产、出口和炼油能力；其他国家不填造非同口径产量。", category: "能源与财政", status: "部分数据", icon: Fuel },
-  { id: "fiscal", title: "油气与非油财政收入", description: "伊拉克中央政府油气与非油收入，列示本币规模及 GDP 占比。", category: "能源与财政", status: "部分数据", icon: CircleDollarSign },
+  { id: "fiscal", title: "油气与非油财政收入", description: "伊拉克 2021—2025 公共预算实际收入：五年金额、石油占比及非油分项折线，附财政部／央行原表。", category: "能源与财政", status: "部分数据", icon: CircleDollarSign },
   { id: "swf", title: "各国主权财富基金", description: "仅列可比的公开 AUM；三国首版均不以石油收入或央行储备冒充基金规模。", category: "资本市场", status: "口径说明", icon: Landmark },
   { id: "stocks", title: "各国股票市场", description: "上市公司市值与数量的年度序列，并链接三国官方交易所。", category: "资本市场", status: "部分数据", icon: BarChart3 },
   { id: "operators-annual", title: "运营商年度经营指标", description: "八家运营实体完整列示 2024—2026；2026 年按可比 H1 增速外推或明确不预测。", category: "ICT 运营商", status: "部分数据", icon: BarChart3 },
@@ -146,14 +147,7 @@ function DetailContent({ id }: { id: string }) {
       <Note tone="amber">资源租金占 GDP 是经济结构指标，不等于油气产量、销量或财政收入。约旦、黎巴嫩不以零值代替未披露的产销量。</Note><SourceLinks keys={["imfIraq", "wb"]}/>
     </>;
   }
-  if (id === "fiscal") {
-    return <>
-      <Note>伊拉克中央政府口径；2024 为 IMF 估计值。单位为万亿伊拉克第纳尔，GDP 占比采用同一报告口径。</Note>
-      <DataTable headers={["年份", "总收入", "油气收入", "非油收入", "总收入／GDP", "油气／GDP", "非油／GDP"]} rows={data.iraqFiscal.map(row => [row.year, fmt(row.revenue, 1), fmt(row.oil, 1), fmt(row.nonOil, 1), `${fmt(row.revenuePct, 1)}%`, `${fmt(row.oilPct, 1)}%`, `${fmt(row.nonOilPct, 1)}%`])}/>
-      <MacroBarChart items={data.iraqFiscal.flatMap(row => [{ label: `${row.year} 油气收入`, value: row.oil }, { label: `${row.year} 非油收入`, value: row.nonOil }])} unit="万亿 IQD" color="#0b5c78"/>
-      <Note tone="amber">约旦、黎巴嫩首版未获取与伊拉克完全同口径的油气／非油财政拆分，因此不合并排序。</Note><SourceLinks keys={["imfIraq"]}/>
-    </>;
-  }
+  if (id === "fiscal") return <IraqFiscalMonitor/>;
   if (id === "swf") {
     return <>
       <Note tone="amber">首版未找到三国可按同一披露口径比较的主权财富基金 AUM 公开序列。央行外汇储备、石油出口收入和财政结余均不等同于主权财富基金资产。</Note>
