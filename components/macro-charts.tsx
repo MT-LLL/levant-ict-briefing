@@ -5,8 +5,7 @@ import { Minus,Plus } from "lucide-react";
 
 type LineSeries={name:string;color:string;values:(number|null)[]};
 const valid=(n:number|null|undefined):n is number=>typeof n==="number"&&Number.isFinite(n);
-const display=(n:number|null|undefined)=>valid(n)?n.toLocaleString("zh-CN",{maximumFractionDigits:4}):"—";
-export function MacroLineChart({labels,series,unit="",forecastFrom}:{labels:string[];series:LineSeries[];unit?:string;forecastFrom?:string}){
+export function MacroLineChart({labels,series,unit="",forecastFrom,calendar=false,precision=4}:{labels:string[];series:LineSeries[];unit?:string;forecastFrom?:string;calendar?:boolean;precision?:number}){
   const id=useId().replace(/:/g,"");
   const [windowSize,setWindow]=useState<number|null>(null);
   const [offset,setOffset]=useState(0);
@@ -24,7 +23,20 @@ export function MacroLineChart({labels,series,unit="",forecastFrom}:{labels:stri
   if(!all.length){min=0;max=1;}
   if(min===max){const pad=Math.max(.01,Math.abs(min)*.05);min-=pad;max+=pad;}
   else{const pad=(max-min)*.11;min-=pad;max+=pad;}
-  const x=(i:number)=>count===1?(L+R)/2:L+(R-L)*(i-start)/(count-1);
+  const display=(v:number|null|undefined)=>valid(v)?v.toLocaleString("zh-CN",{maximumFractionDigits:precision}):"—";
+  const times=calendar?labels.map(label=>Date.parse(label)):null;
+  const span=times?times[end]-times[start]:NaN;
+  const position=(i:number)=>count===1?.5:times&&Number.isFinite(span)&&span>0?(times[i]-times[start])/span:(i-start)/(count-1);
+  const x=(i:number)=>L+(R-L)*position(i);
+  const locate=(clientX:number,b:DOMRect)=>{
+    if(b.width<=0)return end;
+    const p=Math.max(0,Math.min(1,((clientX-b.left)*880/b.width-L)/(R-L)));
+    if(!times||!Number.isFinite(span)||span<=0)return start+Math.round(p*(count-1));
+    const t=times[start]+p*span;
+    let a=start,j=end;
+    while(a<j){const mid=(a+j)>>1;if(times[mid]<t)a=mid+1;else j=mid;}
+    return a>start&&t-times[a-1]<=times[a]-t?a-1:a;
+  };
   const y=(v:number)=>B-(B-T)*(v-min)/(max-min);
   const forecast=forecastFrom?labels.indexOf(forecastFrom):-1;
   const focus=(i:number,center=false)=>{
@@ -54,8 +66,8 @@ export function MacroLineChart({labels,series,unit="",forecastFrom}:{labels:stri
     </div>
     {count<n&&<div className="gulf-controls"><label className="gulf-range">移动时间范围 <input type="range" min={0} max={n-count} value={start} onChange={e=>{const a=Number(e.target.value);setOffset(a);setHover(null);setLocked(a+Math.floor(count/2));}}/></label><span>{labels[start]} 至 {labels[end]}</span></div>}
     <svg className="macro-line-chart" viewBox="0 0 880 270" role="img" aria-label={series.map(s=>s.name).join("、")+"趋势图"}
-     onPointerMove={e=>{if(e.pointerType==="touch")return;const b=e.currentTarget.getBoundingClientRect();const p=((e.clientX-b.left)*880/b.width-L)/(R-L);setHover(start+Math.round(Math.max(0,Math.min(1,p))*(count-1)));}} onPointerLeave={()=>setHover(null)}
-     onClick={e=>{const b=e.currentTarget.getBoundingClientRect();const p=((e.clientX-b.left)*880/b.width-L)/(R-L);focus(start+Math.round(Math.max(0,Math.min(1,p))*(count-1)));}}>
+     onPointerMove={e=>{if(e.pointerType==="touch")return;const b=e.currentTarget.getBoundingClientRect();setHover(locate(e.clientX,b));}} onPointerLeave={()=>setHover(null)}
+     onClick={e=>{const b=e.currentTarget.getBoundingClientRect();focus(locate(e.clientX,b));}}>
       <defs><clipPath id={`chart-${id}`}><rect x={L} y={T} width={R-L} height={B-T}/></clipPath></defs>
       {Array.from({length:5},(_,i)=>min+(max-min)*i/4).map((v,i)=><g key={i}><line x1={L} x2={R} y1={y(v)} y2={y(v)} className="macro-grid-line"/><text x={L-7} y={y(v)+4} textAnchor="end" className="macro-axis-label">{display(v)}</text></g>)}
       {visible.map((label,i)=>(i%Math.max(1,Math.ceil(count/7))===0||i===count-1)&&<text key={label+i} x={x(start+i)} y={256} textAnchor="middle" className="macro-axis-label">{label}</text>)}
