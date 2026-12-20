@@ -162,7 +162,7 @@ def enrich_article_texts(items, cfg):
 def main():
     cfg = load_json(ROOT / "config" / "collection.json")
     sources = load_json(ROOT / "config" / "sources.json")
-    days = cfg.get("days", 14)
+    days = int(os.environ.get("BRIEFING_LOOKBACK_DAYS") or cfg.get("days", 14))
     max_items = cfg.get("max_items_per_query", 20)
 
     all_items, health = [], []
@@ -205,11 +205,12 @@ def main():
     all_items.sort(key=lambda x: x.get("date") or "", reverse=True)
 
     # 3) 为新闻条目补抓正文（供 LLM 生成内嵌信源内容）
-    enrich = enrich_article_texts(all_items, cfg)
+    enrich = {"fetched": 0, "skipped": 0} if os.environ.get("BRIEFING_HEADLINES_ONLY") == "1" else enrich_article_texts(all_items, cfg)
     health.append({"source": "article_text", "status": "ok", **enrich})
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    from zoneinfo import ZoneInfo
+    today = datetime.now(ZoneInfo("Asia/Baghdad")).strftime("%Y-%m-%d")
     raw_path = RAW_DIR / f"{today}.json"
     health_path = RAW_DIR / f"health-{today}.json"
     with open(raw_path, "w", encoding="utf-8") as f:

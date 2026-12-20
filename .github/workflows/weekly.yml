@@ -1,21 +1,121 @@
-name: Weekly Briefing Mail
+name: Weekly ICT briefing and mail
 on:
   schedule:
-    - cron: "0 1 * * 5"      # 每周五 UTC 01:00 = 北京时间 09:00
-  workflow_dispatch:          # 允许在网页上手动触发
-
+    - cron: "0 6 * * 1" # Monday 09:00 Asia/Baghdad
+  workflow_dispatch:
+    inputs:
+      publish_and_send:
+        description: "Publish and send the last completed week (one attempt only); false = offline preview"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: daily-intelligence-site-refresh
+  cancel-in-progress: false
 jobs:
-  send:
+  release:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - name: Generate full-page original screenshot
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 lxml feedparser
+      - name: Offline regression tests
+        run: python -m unittest discover -s tests -p test_weekly_report.py
+      - name: Determine the previous completed Baghdad week
+        id: due
+        run: python scripts/check_issue_due.py
+      - name: Final source collection for completed week
+        if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || inputs.publish_and_send)
+        env:
+          BRIEFING_LOOKBACK_DAYS: "8"
+          BRIEFING_HEADLINES_ONLY: "1"
+        run: timeout 240 python scripts/collect.py || echo "::warning::Some final news sources failed; use retained dated evidence"
+      - name: Generate the seven-day edition
+        id: issue
+        if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || inputs.publish_and_send)
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: kimi-k3
+        run: python scripts/weekly-report.py weekly
+      - name: Preview only (no API, no mail, no publication)
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish_and_send
+        run: python scripts/weekly-report.py preview --offline
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish_and_send
+        with:
+          name: weekly-preview
+          path: data/weekly-preview.html
+      - name: Commit new immutable edition and dated ledger
+        if: steps.issue.outputs.issue != ''
+        env:
+          ISSUE: ${{ steps.issue.outputs.issue }}
         run: |
-          pip install playwright
-          playwright install chromium --with-deps
-          python scripts/make_preview.py
-      - run: python scripts/send_mail.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "legacy/weekly/${ISSUE}.html" "legacy/weekly/${ISSUE}.json" public/data/daily-intelligence.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish ${ISSUE} weekly ICT briefing"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
+      - name: Publish Pages and verify the exact HTML
+        if: steps.issue.outputs.issue != ''
+        env:
+          ISSUE: ${{ steps.issue.outputs.issue }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run pages.yml --ref main
+          for attempt in $(seq 1 30); do
+            if python scripts/send_mail.py --issue "$ISSUE" --verify-only; then exit 0; fi
+            sleep 20
+          done
+          echo "::error::Weekly edition did not reach Pages; no mail sent"
+          exit 1
+      - name: Confirm existing mailing configuration is present
+        if: steps.issue.outputs.issue != ''
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python -c 'import os; assert all(os.environ.get(k) for k in ("SMTP_USER","SMTP_PASS","MAIL_TO")), "Mail configuration missing; no reservation or mail"'
+      - name: Reserve one email attempt for this edition
+        if: steps.issue.outputs.issue != ''
+        env:
+          ISSUE: ${{ steps.issue.outputs.issue }}
+        run: |
+          git pull --rebase --autostash origin main
+          mkdir -p data/weekly-mail-reservations
+          marker="data/weekly-mail-reservations/$ISSUE.json"
+          if test -e "$marker"; then echo "::error::Edition already reserved; no duplicate email"; exit 1; fi
+          python -c 'import json,os;print(json.dumps({"issue":os.environ["ISSUE"],"state":"reserved","run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"]}))' > "$marker"
+          git add "$marker"
+          git commit -m "Reserve one mail attempt for $ISSUE"
+          git push origin HEAD:main
+      - name: Send weekly email with summary and seven-day links
+        if: steps.issue.outputs.issue != ''
+        env:
+          ISSUE: ${{ steps.issue.outputs.issue }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python scripts/send_mail.py --issue "$ISSUE"
+      - name: Record SMTP acceptance
+        if: steps.issue.outputs.issue != ''
+        env:
+          ISSUE: ${{ steps.issue.outputs.issue }}
+        run: |
+          marker="data/weekly-mail-reservations/$ISSUE.json"
+          python -c 'import json,sys;from pathlib import Path;p=Path(sys.argv[1]);d=json.loads(p.read_text());d["state"]="smtp-accepted";p.write_text(json.dumps(d)+"\n")' "$marker"
+          git add "$marker"
+          git commit -m "Record SMTP acceptance for $ISSUE"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

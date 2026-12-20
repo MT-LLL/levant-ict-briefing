@@ -9,7 +9,7 @@ import { SiteRefreshProvider, SiteRefreshStatus, siteRefreshPage } from "@/compo
 
 const links = [
   { href: "/", label: "情报总览", icon: LayoutDashboard },
-  { href: "/briefings", label: "双周简报", icon: Newspaper },
+  { href: "/briefings", label: "周报", icon: Newspaper },
   { href: "/macro", label: "国家宏观总览", icon: ChartNoAxesCombined },
   { href: "/profile", label: "国家画像", icon: Map },
   { href: "/customers", label: "客户洞察", icon: UsersRound },
@@ -38,10 +38,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <div className="topbar-main">
         <Link href="/" className="brand" data-site-refresh-home="true" aria-label="返回情报总览">
           <div className="brand-mark"><Radio size={20} aria-hidden="true"/>黎凡特 ICT 情报中心</div>
-          <div className="brand-sub">Iraq · Jordan · Lebanon · 双周决策情报驾驶舱</div>
+          <div className="brand-sub">Iraq · Jordan · Lebanon · 每日动态 · 周度决策情报</div>
         </Link>
         <div className="report-meta">
-          <div className="page-title">伊拉克代表处 ICT 双周简报</div>
+          <div className="page-title">伊拉克代表处 ICT 周报</div>
           <div className="top-meta">李辉 00621351 · MSSD AI团队</div>
         </div>
         <div className="top-actions"><span className="chip">{report.issue.replace("-", "—")}</span><span className="chip">简报日期 {report.generated}</span></div>

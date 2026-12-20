@@ -1,62 +1,23 @@
 #!/usr/bin/env python3
-"""
-检查是否需要出新期简报 (定时任务调用)。
-"""
-
+"""Select the last fully completed Baghdad ISO week; never select a future period."""
 import os
-import re
+from datetime import datetime,timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
-from datetime import datetime, timedelta
-
-ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_YEAR = 2026
-
-
+ROOT=Path(__file__).resolve().parents[1]
+def get_issue(now):
+    local=now.astimezone(ZoneInfo("Asia/Baghdad"))
+    first=local.date()-timedelta(days=local.weekday()+7)
+    year,week,_=first.isocalendar()
+    return f"{year}-W{week:02d}",first,first+timedelta(days=6)
 def main():
-    weeks = []
-    # 简报统一存放于 legacy/；兼容扫描根目录（历史遗留）
-    for pattern_dir in (ROOT / 'legacy', ROOT):
-        for f in pattern_dir.glob('w*-*.html'):
-            m = re.match(r'^w(\d+)-(\d+)\.html$', f.name)
-            if m:
-                weeks.append((int(m.group(1)), int(m.group(2))))
-
-    if not weeks:
-        _out('due', 'true')
-        _out('message', 'no issues yet, please generate the first one')
-        return
-
-    weeks.sort(reverse=True)
-    latest_start, latest_end = weeks[0]
-
-    try:
-        next_monday = datetime.strptime(f'{DEFAULT_YEAR}-W{latest_end + 1:02d}-1', '%G-W%V-%u')
-    except ValueError:
-        next_monday = datetime.strptime(f'{DEFAULT_YEAR + 1}-W01-1', '%G-W%V-%u')
-
-    now = datetime.now()
-    days = (now - next_monday).days
-
-    if days < 0:
-        _out('due', 'false')
-        _out('message', f'W{latest_start}-{latest_end} is latest, next in {-days} days')
-        print(f'Not due yet, latest W{latest_start}-{latest_end}, {-days} days left')
-    else:
-        nw1, nw2 = latest_end + 1, latest_end + 2
-        _out('due', 'true')
-        _out('next_weeks', f'{nw1}-{nw2}')
-        _out('message', f'overdue {days} days, please generate W{nw1}-{nw2}')
-        print(f'Due: please generate W{nw1}-{nw2}, overdue {days} days')
-
-
-def _out(key, value):
-    github_output = os.environ.get('GITHUB_OUTPUT')
-    if github_output:
-        with open(github_output, 'a') as f:
-            f.write(f'{key}={value}\n')
-    else:
-        print(f'[{key}={value}]')
-
-
-if __name__ == '__main__':
-    main()
+    now=datetime.now(ZoneInfo("Asia/Baghdad"));issue,start,end=get_issue(now)
+    # One attempt per edition, including reruns. Never fall back to the old issue.
+    reserved=(ROOT/"data/weekly-mail-reservations"/f"{issue}.json").exists()
+    eligible=not reserved and not (now.weekday()==0 and now.hour<9)
+    values={"due":str(eligible).lower(),"issue":issue,"start":str(start),"end":str(end),"message":f"{issue} {start}–{end}: "+("ready" if eligible else "reserved or before 09:00 Baghdad")}
+    for k,v in values.items(): print(f"{k}={v}")
+    if os.getenv("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+            for k,v in values.items():f.write(f"{k}={v}\n")
+if __name__=="__main__":main()

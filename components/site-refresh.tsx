@@ -5,7 +5,7 @@ import { Database, RefreshCw } from "lucide-react";
 import published from "@/public/data/site-refresh.json";
 
 const pageLabels = {
-  home: "情报总览", briefings: "双周简报", macro: "国家宏观总览", profile: "国家画像",
+  home: "情报总览", briefings: "周报", macro: "国家宏观总览", profile: "国家画像",
   customers: "客户洞察", competitors: "友商洞察", compliance: "合规与营商", people: "政府人员",
   sources: "社媒信源", archive: "历史归档",
 } as const;

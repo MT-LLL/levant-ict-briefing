@@ -325,4 +325,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit("Legacy biweekly publication retired; use scripts/weekly-report.py and weekly.yml.")

@@ -64,7 +64,7 @@ const $ = cheerio.load(reportHtml);
 const summary = $(".ov-list li").map((_, el) => $(el).text().replace(/\s+/g, " ").trim()).get();
 const issue = latestReport.replace(/\.html$/i, "").toUpperCase();
 const period = $(".retro-date").first().text().replace(/\s+/g, " ").trim() || "最近完整14天";
-const report = { issue, period, generated, sourceFile: latestReport, summary, countries: {}, stats: {} };
+let report = { issue, period, generated, sourceFile: latestReport, summary, countries: {}, stats: {} };
 for (const [code, name] of [["iq","伊拉克"],["jo","约旦"],["lb","黎巴嫩"]]) {
   const root = $(`#tab-${code}`);
   const sections = [];
@@ -100,6 +100,20 @@ report.stats = {
   telegram: allItems.filter((item) => item.badge.includes("Telegram") || item.links.some((link) => link.url?.includes("t.me/"))).length,
   countryCounts
 };
+
+// Weekly editions use ISO year+week IDs; old biweekly paths remain unchanged.
+const weekly = [];
+try {
+  for (const name of (await fs.readdir("legacy/weekly")).filter(n=>/^\d{4}-W\d{2}\.json$/.test(n)).sort().reverse()) {
+    const wk = JSON.parse(await fs.readFile(`legacy/weekly/${name}`, "utf8"));
+    if (wk.days?.length !== 7 || wk.sourceFile !== name.replace(".json", ".html")) throw new Error("Invalid weekly edition "+name);
+    await fs.copyFile(`legacy/weekly/${wk.sourceFile}`,`public/archive/${wk.sourceFile}`);
+    weekly.push(wk);
+  }
+} catch(error) { if(error.code!=="ENOENT") throw error; }
+if (weekly.length) report = weekly[0];
+await fs.writeFile("data/weekly-current.json", JSON.stringify(weekly[0] || {issue:null,days:[],summary:[],highlights:[]},null,2));
+await fs.writeFile("data/weekly-history.json", JSON.stringify(weekly.slice(0,5).reverse().map(w=>({period:w.issue,news:w.stats.news,opportunities:w.stats.opportunities})),null,2));
 
 const sources = JSON.parse(await fs.readFile("config/sources.json", "utf8"));
 const sourceAudit = JSON.parse(await fs.readFile("config/social-audit.json", "utf8"));
@@ -197,7 +211,7 @@ const archiveFiles = (await fs.readdir("public/archive"))
     const bw = b.match(/\d+/g).map(Number);
     return bw[0] - aw[0] || bw[1] - aw[1];
   });
-const archive = [];
+const archive = weekly.map(w=>({week:w.issue,date:w.generated,file:w.sourceFile,current:w.issue===report.issue,kind:"周报"}));
 for (const file of archiveFiles) {
   const html = await fs.readFile(`public/archive/${file}`, "utf8");
   const page = cheerio.load(html);
@@ -206,7 +220,8 @@ for (const file of archiveFiles) {
     // 最新一期显示发布日期（与顶栏一致），历史期保留各自起草日期
     date: file === latestReport ? generated : (editionDate(file, html) || page(".retro-date").first().text().trim() || "历史期"),
     file,
-    current: file === latestReport
+    current: !weekly.length && file === latestReport,
+    kind: "历史双周简报"
   });
 }
 await fs.writeFile("data/archive.json", JSON.stringify(archive, null, 2));

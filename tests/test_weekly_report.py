@@ -1,0 +1,47 @@
+import importlib.util
+import json
+import sys
+import tempfile
+import unittest
+from datetime import date,datetime,timezone
+from pathlib import Path
+from unittest.mock import patch
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/"scripts"))
+import check_issue_due as gate
+import send_mail as mail
+spec=importlib.util.spec_from_file_location("weekly",ROOT/"scripts/weekly-report.py")
+w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+def row(day, title="伊拉克通信部门公布新动态"):
+    return {"date":day,"country":"IQ","title":title,"kind":"官方披露","source":"官方来源","url":"https://example.gov/news"}
+class WeeklyTests(unittest.TestCase):
+    def test_closed_week_and_year_rollover(self):
+        self.assertEqual(w.closed_week(date(2026,12,21)),(date(2026,12,14),date(2026,12,20),"2026-W51"))
+        self.assertEqual(w.closed_week(date(2027,1,4))[2],"2026-W53")
+        self.assertEqual(w.closed_week(date(2027,1,11))[2],"2027-W01")
+        self.assertEqual(gate.get_issue(datetime(2026,12,20,21,0,tzinfo=timezone.utc))[0],"2026-W51")
+    def test_baghdad_publication_days(self):
+        self.assertEqual(w.publication_date("2026-12-13T21:00:00Z"),date(2026,12,14))
+        self.assertEqual(w.publication_date("2026-12-20T21:00:00Z"),date(2026,12,21))
+        self.assertIsNone(w.publication_date(None))
+    def test_seven_days_and_no_future_or_original_language(self):
+        ledger={"days":{"2026-12-14":{"items":[row("2026-12-14"),row("2026-12-14","English pending")]},"2026-12-21":{"items":[row("2026-12-21")]}}}
+        r=w.make_report(ledger,date(2026,12,21))
+        self.assertEqual(len(r["days"]),7);self.assertEqual(r["stats"]["news"],1)
+        self.assertEqual(r["days"][0]["pending"],1)
+        self.assertEqual(r["days"][-1]["date"],"2026-12-20")
+        self.assertNotIn("English pending",w.render(r));self.assertIn('id="day6"',w.render(r))
+    def test_empty_week_blocks(self):
+        with self.assertRaises(SystemExit):w.make_report({"days":{}},date(2026,12,21))
+    def test_html_escaping_and_email_summary(self):
+        r=w.make_report({"days":{"2026-12-14":{"items":[row("2026-12-14","网络 <script>alert(1)</script>")]}}},date(2026,12,21))
+        self.assertNotIn("<script>",w.render(r))
+        text=mail.build_email_html(r["issue"],"https://example.org/report",False,r)
+        self.assertIn("本期总结",text);self.assertIn("#day6",text);self.assertNotIn("<script>",text)
+    def test_email_rejects_yearless_and_invalid_dates(self):
+        with self.assertRaises(SystemExit):mail.edition("w49-50")
+        with tempfile.TemporaryDirectory() as t,patch.object(mail,"ROOT",Path(t)):
+            p=Path(t)/"legacy/weekly";p.mkdir(parents=True)
+            (p/"2026-W51.json").write_text(json.dumps({"issue":"2026-W51","days":[{"date":"2026-12-14"}]*7}))
+            with self.assertRaises(SystemExit):mail.edition("2026-W51")
+if __name__=="__main__":unittest.main()
