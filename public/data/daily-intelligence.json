@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T15:54:44+03:00",
+  "updatedAt": "2026-12-21T17:37:24+03:00",
   "days": {
     "2026-12-21": {
       "items": [
@@ -485,6 +485,15 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42QjRBTVVvb09nNXBiSC1mVTJYTVl3WjZKU3RzanpDNmJMQl9Pam9lRGFnSnNHUHRwRWpRRUJhR0U5ZWNpWmlpR0s0NVBwRjRMZTZsZ1hhR1l3WGp3?oc=5",
           "originalTitle": "Starry Internet: Plans, Prices, Cities and How It Works - Digital Boom",
           "title": "Starry互联网：套餐、价格、覆盖城市及其工作原理 - Digital Boom",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-19",
+          "country": "JO",
+          "source": "Digital Boom",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1USURzTm9GaDNmWEpWaUl0Ui1JOGkwSm1BOFZrSm9aNkNNQ1pBOXZFYU16V2JnbUZwaThGT1NMRW9VY1NZY1lqekFtX1czTlh6clhYd1YxRkw1N3ljTmlHR01mN3p6cUpITDh3b2Vpaw?oc=5",
+          "originalTitle": "Internet Providers in My Area: How to See Every One - Digital Boom",
+          "title": "我所在地区的互联网服务提供商：如何查看每一家 - Digital Boom",
           "kind": "新闻"
         },
         {
@@ -1204,6 +1213,15 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnhYVV9zRFVPQkNPYWZZLWhEeUs2UERyaWVSUzFXUEdIZml0UDFGam5BUjhRTDFzWXRxLVZaRUplelhzUklERVljTVV4QzMtd1lSS2NBZDl5QndWVHMycnBwSVYxal8zUkF4ZnpXaWlEb0NiMUhQRjlIcXMwdEhyNU91UGg?oc=5",
           "originalTitle": "HD Hyundai Heavy Becomes First Korean Shipbuilder to Earn Pentagon Cyber Certification - The Defense Post",
           "title": "HD现代重工成为首家获得五角大楼网络安全认证的韩国造船企业 - The Defense Post",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-14",
+          "country": "IQ",
+          "source": "IntelliNews",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDYyWEZsZVdXOG9BT29HQXpNRHpUVnRYa0Q3cXl1MFpmdk14VUp5ZUc5dUg4dTFsU1Z6UG1lSm9WVlVCNFVSRHRNV3lEdjlCNnJrb2xReWNfYTlNWEQ0ODN0MWNwLUlWaDl1aDVjWUx1bWZvQUl3WFFIM0RGQ1ZPWGRfZXhiR0lma1A3TWw3UXFlWmlHY1YtVGdXYkpJUFdBUjFDWWRCdFU3TjJFTlVqWA?oc=5",
+          "originalTitle": "Czech cybersecurity chief rebuffs PM’s criticism over widespread cyberattack - IntelliNews",
+          "title": "捷克网络安全负责人就大规模网络攻击回击总理的批评 - IntelliNews",
           "kind": "新闻"
         },
         {
@@ -3044,7 +3062,7 @@
           "source": "TelecomTV",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHdPSk5Kb1pFbWhwSFpNc3d1VFBoYXd0UHo4UEhkbllLSnBBQjM1dms3WnhFc2xoUjFmd25nb3RnRnZFWkNnRloteHNJU0pjUEhJYnV0OXhLZm0xdjc1dHRrcmJWM3ZQeUtfWlNQV001R1VTbWxyWG5EVXhFSHo3WdIBhgFBVV95cUxPcEJuSHBCZ0VjT1o0c3psYldGUl83TTVUbENjTjctNnVEUUdFZ3Uya2ZHdXVhNGZIRlJmY1l2YldFZEFSNmxVck1ESWF2OUFsdi12dUU0ckl5d2VTMEVqVDZGVkE0cF9XSEIxMzNOeTFZT2lVdEhZZ3B4MWNNcFd1N0lmVjdsdw?oc=5",
           "originalTitle": "What’s up with… Nokia, NTT, SpaceX - TelecomTV",
-          "title": "",
+          "title": "诺基亚、NTT、SpaceX近况如何…… - TelecomTV",
           "kind": "新闻"
         },
         {
@@ -3053,7 +3071,7 @@
           "source": "Telecompaper",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMHVrNUJxQkNuQzF3NUtUYzVHUFkwVjl2UDZ0OXBKOEhreWlwOVFhZmQ2WlR5UnBIRWk5Z2xweXFMenZKUkhncDlxZ01IbFdDOUs0NU9STHBpbnZRWXByRlF4Qy1iRU5BOUh1Rmh0S1pFSEUyQ1NfUldGeWRrTXRHZklYeVVwbDJvbEh0elFoc1RZNFNBNFVTYW4tOTlHMWVPenZObXdONnB4bXdyZGN3?oc=5",
           "originalTitle": "Vodafone Qatar and ITPC agree to explore international connectivity - Telecompaper",
-          "title": "",
+          "title": "沃达丰卡塔尔与ITPC同意探索国际互联互通 - Telecompaper",
           "kind": "新闻"
         },
         {
@@ -3062,7 +3080,7 @@
           "source": "L'Orient Today",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGQ5cnMwalZIMU5fX05xRXdPMkFjTmctUzJUUkphVF9HdHBhNFM0SXJLazMtTHJ1UTl5VFgzc0prcEVUMkFGa2dBeXFzSTMxbVEtcTdVbHBtUGVKN2JYMnVldHhSMUNIR0FfUGZ0TXNFS1cwOXd0MUxlcjJnU0d6Ylc1SDdlSVpXeVlCX3U1OHlMc3pZTkpUZFZTRGtVUWJjZHdDY2VULWFzNmRrNWxOSFlNWDE?oc=5",
           "originalTitle": "‘You really cut the power?’: The Lebanese Forces’ electric revenge - L'Orient Today",
-          "title": "",
+          "title": "“你们真的断电了？”：黎巴嫩力量的电力报复 - L'Orient Today",
           "kind": "新闻"
         }
       ],
@@ -3109,7 +3127,7 @@
           "source": "Developing Telecoms",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjI1U0R6ZGpkYXpQNi1ZZlFYTTdxaG5sNEppVnZrOHRrZXpmLTViNE9fLVBoUHZQNkMyMlRiX3hGTnRfNXlRSDluSVdZOFh4eW4yQ1BIS2FtZFRDakRSSkVjbEF2cXBvbnVHbFZSV2RCWWpIWHR2dVRQR05yWHBIaUpRaEI4RkRrWjZBNUN3RG5QREpoTFhHem1CMW5UNmo3UzdPUkVPdkRuZndsZEJqS0NJeWhRR3lKOGt2RWt2RW9WemFES0VNcGdtYVNvb0loNEJUVVd5bW8?oc=5",
           "originalTitle": "Vodafone Qatar and Iraq’s IPTC sign infrastructure collaboration deal - Developing Telecoms",
-          "title": "",
+          "title": "沃达丰卡塔尔与伊拉克IPTC签署基础设施合作协议 - Developing Telecoms",
           "kind": "新闻"
         },
         {
@@ -3173,7 +3191,7 @@
           "source": "@mofiraq",
           "url": "https://t.me/mofiraq/5840",
           "originalTitle": "وكيل وزارة المالية يبحث مع الوكالة الألمانية تطوير التعاون في الإصلاحات المالية وتعزيز الإيرادات غير النفطية",
-          "title": "",
+          "title": "财政部副部长与德国机构探讨在财政改革和增强非石油收入方面深化合作",
           "kind": "社媒"
         }
       ],
@@ -3228,7 +3246,7 @@
           "source": "Forbes Middle East",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUUtZeUtya05pMkxXeFZJYmFaekRxMHNvMHRRTWt2QmE1TGhtd3JjZUlMZEVUcmU1S0JnUTlXU20tSWE4ZEJKa3dnYW9XcGhUMzJmX1B6R0ozaEVKelN4SjktdWdSQVlUUWg0Z0dpZG9fOS1sZ2ZtWERtTzZzN3d4ZGpqYmhLWU5wekVNRk03SHkxNGNReDJvY3FRVnk2QU0zRWhjQnAxbF9zSEg2WXlvd0ZiV0o4OUhHZ2JBdDl3VFBfZU96N1R5bld1N2VIM3hxaUtV?oc=5",
           "originalTitle": "Iraq Signs Deal With Qatar To Build Digital Corridor Linking Asia And Europe - Forbes Middle East",
-          "title": "",
+          "title": "伊拉克与卡塔尔签署协议，建设连接亚洲与欧洲的数字走廊 - Forbes Middle East",
           "kind": "新闻"
         },
         {
