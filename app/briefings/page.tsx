@@ -16,5 +16,9 @@ export default function BriefingsPage(){
  {hasWeek?<><section className="card card-pad"><h2 className="section-title">本期总结</h2><div className="summary-list">{weekly.summary.map((s,i)=><div className="summary-item" key={i}><span className="summary-dot"/>{s}</div>)}</div></section><DailyTimeline days={weekly.days as Day[]} anchor={report.period.slice(0,10)}/></>:null}
  <DailyTimeline days={entries} anchor={anchor} live/><DailyOfficialHighlights/>
  {hasWeek?<BriefingView countries={report.countries}/>:<details className="card card-pad"><summary>上一期双周简报（历史归档）</summary><BriefingView countries={report.countries}/></details>}
- <SocialSignals signals={signals}/></>
+ <SocialSignals signals={signals}/>
+ <details className="card card-pad" style={{marginBlock:14}}><summary style={{cursor:"pointer",fontWeight:700}}>展开日度数据附录：官方汇率、油气价格与巡检快照</summary>
+ {hasWeek&&<DailyTimeline days={weekly.days as Day[]} anchor={report.period.slice(0,10)} dataOnly/>}
+ <DailyTimeline days={entries} anchor={anchor} live dataOnly/>
+ </details></>
 }

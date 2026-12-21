@@ -31,6 +31,18 @@ class WeeklyTests(unittest.TestCase):
         self.assertEqual(r["days"][0]["pending"],1)
         self.assertEqual(r["days"][-1]["date"],"2026-12-20")
         self.assertNotIn("English pending",w.render(r));self.assertIn('id="day6"',w.render(r))
+    def test_daily_figures_are_closed_below_all_seven_news_sections(self):
+        day="2026-12-14"
+        metric={"label":"布伦特","date":day,"value":85.39,"unit":"USD/bbl","url":"https://example.gov/oil","status":"官方历史观测"}
+        ledger={"days":{day:{"items":[row(day)],"observations":[metric],"metrics":[metric]}}}
+        page=w.render(w.make_report(ledger,date(2026,12,21)))
+        pos=page.index('<details id="daily-data">')
+        self.assertLess(page.index('id="day6"'),pos)
+        self.assertLess(page.index("新闻与信息"),pos)
+        self.assertNotIn("布伦特",page[:pos])
+        self.assertIn("85.39",page[pos:])
+        self.assertIn("https://example.gov/oil",page[pos:])
+        self.assertNotIn('<details id="daily-data" open',page)
     def test_empty_week_blocks(self):
         with self.assertRaises(SystemExit):w.make_report({"days":{}},date(2026,12,21))
     def test_html_escaping_and_email_summary(self):
