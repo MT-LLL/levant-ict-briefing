@@ -50,6 +50,25 @@ class WeeklyTests(unittest.TestCase):
         self.assertNotIn("<script>",w.render(r))
         text=mail.build_email_html(r["issue"],"https://example.org/report",False,r)
         self.assertIn("本期总结",text);self.assertIn("#day6",text);self.assertNotIn("<script>",text)
+    def test_email_newsletter_layout_and_original_links(self):
+        item=row("2026-12-14")
+        r=w.make_report({"days":{"2026-12-14":{"items":[item]}}},date(2026,12,21))
+        online="https://example.org/2026-W51.html"
+        message=mail.build_email_html(r["issue"],online,False,r)
+        self.assertIn('role="presentation"',message)
+        self.assertIn('[if mso]',message)
+        self.assertIn("本期总结",message)
+        self.assertIn("重点新闻",message)
+        self.assertIn("七天新闻速览",message)
+        self.assertIn(item["url"],message)
+        for i in range(7):
+            self.assertIn(f'{online}#day{i}',message)
+        self.assertIn(f'{online}#daily-data',message)
+        self.assertLess(message.index("七天新闻速览"),message.index("完整资料与日度数据"))
+        self.assertNotIn('cid:briefing-preview',message)
+        self.assertIn('cid:briefing-preview',mail.build_email_html(r["issue"],online,True,r))
+        r["days"][0]["items"][0]["url"]="javascript:alert(1)"
+        self.assertNotIn('href="javascript:',mail.build_email_html(r["issue"],online,False,r))
     def test_email_rejects_yearless_and_invalid_dates(self):
         with self.assertRaises(SystemExit):mail.edition("w49-50")
         with tempfile.TemporaryDirectory() as t,patch.object(mail,"ROOT",Path(t)):
