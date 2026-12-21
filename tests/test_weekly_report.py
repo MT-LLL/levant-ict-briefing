@@ -58,17 +58,29 @@ class WeeklyTests(unittest.TestCase):
         self.assertIn('role="presentation"',message)
         self.assertIn('[if mso]',message)
         self.assertIn("本期总结",message)
-        self.assertIn("重点新闻",message)
-        self.assertIn("七天新闻速览",message)
+        self.assertIn("关键动态及来源",message)
+        self.assertEqual(message.count("新闻与信息"),7)
         self.assertIn(item["url"],message)
         for i in range(7):
             self.assertIn(f'{online}#day{i}',message)
         self.assertIn(f'{online}#daily-data',message)
-        self.assertLess(message.index("七天新闻速览"),message.index("完整资料与日度数据"))
+        self.assertLess(message.index('id="day6"'),message.index("日度数据附录"))
         self.assertNotIn('cid:briefing-preview',message)
         self.assertIn('cid:briefing-preview',mail.build_email_html(r["issue"],online,True,r))
         r["days"][0]["items"][0]["url"]="javascript:alert(1)"
         self.assertNotIn('href="javascript:',mail.build_email_html(r["issue"],online,False,r))
+    def test_email_full_daily_content_matches_archive(self):
+        day="2026-12-14"
+        items=[{**row(day), "title":f"测试新闻 {i}", "url":f"https://example.org/news/{i}"} for i in range(5)]
+        r=w.make_report({"days":{day:{"items":items}}},date(2026,12,21))
+        message=mail.build_email_html(r["issue"],"https://example.org/report",False,r)
+        archive=w.render(r)
+        for it in items:
+            self.assertIn(it["title"],message)
+            self.assertIn(it["title"],archive)
+            self.assertIn(it["url"],message)
+        self.assertIn("测试新闻 4",message[message.index('id="day0"'):message.index('id="day1"')])
+        self.assertNotIn("查看当日全部",message)
     def test_email_rejects_yearless_and_invalid_dates(self):
         with self.assertRaises(SystemExit):mail.edition("w49-50")
         with tempfile.TemporaryDirectory() as t,patch.object(mail,"ROOT",Path(t)):
