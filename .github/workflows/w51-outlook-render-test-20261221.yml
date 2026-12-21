@@ -1,0 +1,71 @@
+name: W51 one-time Outlook rendering test
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/w51-outlook-render-test-20261221.yml"
+permissions:
+  contents: read
+jobs:
+  send-test:
+    # Only the initial addition of this uniquely named workflow can send.
+    if: github.event.before == '5df3a92510ecbcadfbafe44dad1ff27a770d4e2a' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify live W51 and send one clearly labelled test
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          python - <<'PY'
+          import sys, json, os, smtplib
+          from email.header import Header
+          from email.mime.multipart import MIMEMultipart
+          from email.mime.text import MIMEText
+          from email.mime.application import MIMEApplication
+          from pathlib import Path
+          sys.path.insert(0, "scripts")
+          import send_mail
+          issue = "2026-W51"
+          receipt = Path("data/weekly-mail-reservations") / (issue + ".json")
+          marker = json.loads(receipt.read_text(encoding="utf-8"))
+          if marker.get("issue") != issue or marker.get("state") != "smtp-accepted":
+              raise SystemExit("Existing production acceptance could not be verified. No test sent.")
+          path, report = send_mail.edition(issue)
+          online, source_html = send_mail.verify_published(path)
+          body = send_mail.build_email_html(issue, online, False, report)
+          if "七天新闻速览" not in body or 'role="presentation"' not in body:
+              raise SystemExit("New template missing. No test sent.")
+          recipients = send_mail.parse_recipients()
+          if len(recipients) != 1:
+              raise SystemExit("Original configuration had one recipient; current count differs. No test sent.")
+          sender = os.environ["SMTP_USER"]
+          if not sender or not os.environ.get("SMTP_PASS"):
+              raise SystemExit("Mail configuration missing. No test sent.")
+          msg = MIMEMultipart("mixed")
+          msg["Subject"] = Header("【测试】Levant ICT 周报 · 2026-W51", "utf-8")
+          msg["From"] = sender
+          msg["To"] = recipients[0]
+          related = MIMEMultipart("related")
+          related.attach(MIMEText(body, "html", "utf-8"))
+          msg.attach(related)
+          attachment = MIMEApplication(source_html.encode("utf-8"), _subtype="html")
+          attachment.add_header("Content-Disposition", "attachment", filename=path.name)
+          msg.attach(attachment)
+          try:
+              with smtplib.SMTP_SSL("smtp.qq.com", 465, timeout=35) as server:
+                  server.login(sender, os.environ["SMTP_PASS"])
+                  refused = server.sendmail(sender, recipients, msg.as_string())
+              if refused:
+                  raise RuntimeError("SMTP refused recipient")
+          except Exception:
+              print("Test SMTP outcome failed or uncertain; do not automatically retry.")
+              raise SystemExit(1)
+          print("W51 TEST accepted by SMTP: 1; failed: 0. Production receipt unchanged.")
+          PY
