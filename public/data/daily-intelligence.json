@@ -1,7 +1,235 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T22:57:45+03:00",
+  "updatedAt": "2026-12-21T15:54:44+03:00",
   "days": {
+    "2026-12-21": {
+      "items": [
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3431",
+          "originalTitle": "الدراسات المصرفية يستقبل وفداً أكاديمياً من جامعة بغداد",
+          "title": "银行研究所接待巴格达大学学术代表团",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3432",
+          "originalTitle": "اختتام برنامج تدريبي لمكافحة غسل الأموال وتمويل الإرهاب",
+          "title": "打击洗钱和恐怖主义融资培训项目结业",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3433",
+          "originalTitle": "المنصة الرقمية لكتب الكفاءة المالية وخطط التمويل",
+          "title": "财务效率文件与融资计划的数字平台",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41312",
+          "originalTitle": "وزارة التخطيط تعقدُ اجتماعاً مع السفارة البريطانية لبحث تعزيز التعاون المشترك بين الجانبين",
+          "title": "规划部与英国大使馆举行会议 探讨加强双方共同合作",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "IraqiNews",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbklvbEFlTEtlazVCSkthSFJiX094ekZ2YnE4TDdzMmRvRXNDVWUtMWFtZW8yeWtEbVFaTVRoX04yR18tb3AwNUV0bEZiQURuT3J0NnpyQXo0TWhoRlBWdmJ1djlXY1RlZEFkZUpjYV81TkEtQXBPYm11cE1Ud1pBVlJYVXpaRTFfLUUw?oc=5",
+          "originalTitle": "AI-powered hacking kits supercharge cyber criminals - IraqiNews",
+          "title": "AI驱动的黑客工具包极大助长了网络犯罪分子 - IraqiNews",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "@mofiraq",
+          "url": "https://t.me/mofiraq/5860",
+          "originalTitle": "ندوة تثقيفية حول دور الإعلام الحكومي في دعم الإصلاح المالي والتحول الرقمي",
+          "title": "关于政府媒体在支持金融改革和数字化转型中所发挥作用的科普研讨会",
+          "kind": "社媒"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "JO",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOFpvMGdmOHFjMk1lR245b2lMSFQ1MnlHMWFES1FCeGx3dnlBbW1zXzJua2JLU0FIMXBidTJLLWR0bDhaT25tdU95WnNwYmxKamlfZW5wSE9FLTg3UGZBdGppSi0zcUF1TXZuNWl5OWRfT3libUhNZk9qZ1I1Tl85TWQxV05Zdw?oc=5",
+          "originalTitle": "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7 - Yahoo Sports",
+          "title": "乔丹·洛夫贡献3次达阵，包装工队28-7击败海豚队 - 雅虎体育",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "JO",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGFvcmlJdlhYUmluWFBsbll0cTRkN1loS3Qya1N6OVRRSzllN0RLaEVxZk43Rkh5c0FwQnNlbllBWUhsSk5lY3d4MmhrQ01rdlpJeEMwMGgtcjdRblBjUUh0aEZ1ZUUzLWN2YUo5dnFDbjlxYWVMc09QY2JHZXpXcU9lNFFLVU10ZjQ4VDdMSF91SC1JLVE?oc=5",
+          "originalTitle": "Lions vs Vikings Anytime Touchdown Props: Jameson Williams, Jordan Addison - Yahoo Sports",
+          "title": "雄狮队对阵维京人队随时达阵投注：詹姆森·威廉姆斯、乔丹·艾迪生 - 雅虎体育",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "JO",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0preTA3bkNlcHZSWExIcFU3Njc4RU4xVHpHTjgxYlc2akVmVnQyWENudXczZlg0c3FkR0JhOUtEZjV2T0tNX29MRm44WkpCdjZ1aHBzTTN6LVNqeHQtTnk1UFNKVC1DbmZQSjFHdlNDalloaXdjWGR4ZXRuN1MyZXFRSE5mMnlJQkpjdzIwWVd1dExaM2NUSHdfV2RJYjhyanZINGtJZ24tQjc5dUZr?oc=5",
+          "originalTitle": "Private Equity’s Zombie Crisis Is Coming for Cyber Security - Bloomberg.com",
+          "title": "私募股权的僵尸危机正在逼近网络安全领域 - 彭博社",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "JO",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEZsTWRzRE40cDBTc0hlSVdZdDFPZFQ2d3JCSFZLYU5HM1dIT3NfdUg3NTEyck41d1JmZ0JzeC14czJrYnFPUVpFUzgyT1hpUGNBNGxNRlJaT0F5X0pmV1NydzF5amEzV2JMSUhnV1ZYYmxsYkxSQkxsLXEtRGhqU2NTNWdYaXFoNC1UU3RBNDEweDhUR1FWSXZMOVVoUFNhUXM0cDBxTXRXV2lTUmhvdG1pQUo?oc=5",
+          "originalTitle": "Private Equity’s Woes Are Becoming a Cybersecurity Risk - Bloomberg.com",
+          "title": "私募股权的困境正成为网络安全风险 - 彭博社",
+          "kind": "新闻"
+        }
+      ],
+      "checkedAt": "2026-12-21T12:52:50+00:00",
+      "metrics": [
+        {
+          "label": "布伦特",
+          "date": "2026-12-16",
+          "value": 85.39,
+          "unit": "美元/桶",
+          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
+          "status": "retained-newer"
+        },
+        {
+          "label": "亨利港天然气",
+          "date": "2026-12-15",
+          "value": 3.29,
+          "unit": "美元/MMBtu",
+          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
+          "status": "verified"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-18",
+          "value": 89500.0,
+          "unit": "每1美元兑本币",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "verified"
+        },
+        {
+          "label": "JOD/USD",
+          "date": "2026-12-21",
+          "value": 0.709,
+          "unit": "每1美元兑本币",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "verified"
+        },
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-17",
+          "value": 1520.0,
+          "unit": "每1美元兑本币",
+          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "status": "verified"
+        },
+        {
+          "label": "CNY/USD",
+          "date": "2026-12-18",
+          "value": 6.703756,
+          "unit": "每1美元兑本币",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "status": "verified"
+        }
+      ],
+      "checks": [
+        {
+          "label": "profile",
+          "status": "unavailable",
+          "note": "世界银行 0/16 项指标成功检查；每项保留观测年份，本土策略研判按原核验日期。"
+        },
+        {
+          "label": "macro-markets",
+          "status": "partial",
+          "note": "油气及汇率 5/6 个官方系列有效，未核实源使用保留值。"
+        },
+        {
+          "label": "ports",
+          "status": "unavailable",
+          "note": "本轮采集未完成，保留已发布资料。"
+        },
+        {
+          "label": "hormuz",
+          "status": "partial",
+          "note": "霍尔木兹船舶通行与航运公告独立采集；部分来源异常时保留原观测期。"
+        },
+        {
+          "label": "freight",
+          "status": "partial",
+          "note": "运价 1/2 个官方发布入口已检查，不复制授权点位。"
+        },
+        {
+          "label": "operator-financials",
+          "status": "partial",
+          "note": "运营商 1/5 个已接入披露目录正常，原财报期间不变。"
+        },
+        {
+          "label": "insights",
+          "status": "ok",
+          "note": "已完成本轮清单检查。"
+        },
+        {
+          "label": "people",
+          "status": "partial",
+          "note": "职务官方依据 8/17 可读；任免与在任日期仍以人工核验为准。"
+        },
+        {
+          "label": "sources",
+          "status": "partial",
+          "note": "账号归属本轮复证 27/47；Telegram 公开预览 7/7 可采集；其它平台仅列入口。"
+        },
+        {
+          "label": "customers",
+          "status": "partial",
+          "note": "官方信源 5/9 正常；58/59 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "competitors",
+          "status": "partial",
+          "note": "官方信源 1/6 正常；92/92 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "compliance",
+          "status": "partial",
+          "note": "官方信源 4/8 正常；32/32 条已有中文，已归类内容同步到子模块。"
+        }
+      ],
+      "newsCollectedAt": "2026-12-21T12:53:14.706138+00:00",
+      "newsSourcesOk": 17,
+      "newsSourcesTotal": 17,
+      "observations": [
+        {
+          "label": "JOD/USD 低值",
+          "date": "2026-12-21",
+          "value": 708,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "JOD/USD 高值",
+          "date": "2026-12-21",
+          "value": 710,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        }
+      ]
+    },
     "2026-12-20": {
       "items": [
         {
@@ -83,6 +311,33 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWV9DNGdQOXVnbFNNS3FGb1VpQmxGNGtwZ0Jxb19OalpaVVNiSlc3T3lWbUNaaUJHakZXOTZ6RUttQ2M1TjV5TnhWVDBvbF93M2RrMzVLczJPOHZNdjZvY2YtcmpFT0gxMWxjTXJtLURDMHVTQS1McXQ5NXBpYXRyb2dqaVlMa1UwNThCV0R0bzBTdndyT2x4Q19rcG1nTU9vQ2pfVGdXNTVjMnE1ODZhbDY2SW14Tk0xTUl2aUVrRWJKNndjcFhWbEJsNVBTdjUwcTgtRzFB?oc=5",
           "originalTitle": "Qatar's Guinness Record for World's Largest Cyber Drill Marks New Milestone in Cybersecurity Leadership - Fana News -",
           "title": "卡塔尔创下“世界最大规模网络演练”吉尼斯纪录，标志着网络安全领导力的新里程碑 - Fana News",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-20",
+          "country": "LB",
+          "source": "MTV Lebanon",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KTm15MmR4N1oyd2pkb1pKNURmeEVfRVU1SWJ4SVhMcXd1aV85LU5UaGtuVXRMbFFiUEtQQjgwUlNzR3Z1eTJrQVRYeUVzN0VDM2ljTnFJSzB3WDN2R3p3SA?oc=5",
+          "originalTitle": "ALIVE 2026 Digital Pollution: The Environmental Impact of the Internet - MTV Lebanon",
+          "title": "ALIVE 2026数字污染：互联网对环境的影响 - MTV黎巴嫩",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-20",
+          "country": "LB",
+          "source": "US Muslims",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVNJekVyRWY0TjRfZlFKbzBfZjE1TGtidEY0X25IOF9rZ0M2aW5VUUhKeUpnUzJwdTFsN0RaWkJUN0pROV9HTC1ubjJ2djhXc0ZhZVM0RXp4TWlSUEg5Y0cyekN1ekM1d24zVGpRa213ZFlDN29aaGxjMGhyQ1JCQXlpQmMyU0R0ODlQODNhd0hwSG9oMzRTc3l1bXJmZ9IBrgFBVV95cUxNU0xtU3I1Q3NPQnRNb0RwV21SU2xZRjB4S3VYRGMyVmFxUnBjZzZ4bFVpaF9HazBOdEg2dVJxaWxZSVM0UjA1Mjl5N0t2aFNOcGRScHhhV2FCNUNHUXZJREJjUTVhd01TQ1p5TWUtUDBQLU1fenFqbEpxZ00zb2xwS01tb3BVa0NrRTFtQ3VWcklYZVJCb1pwRWJvRVlkaEtZLWFKVnE3T2hIZWsyMFE?oc=5",
+          "originalTitle": "Cyberattack disrupts access to government websites in Libya - US Muslims",
+          "title": "网络攻击导致利比亚政府网站访问中断 - US Muslims",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-20",
+          "country": "LB",
+          "source": "Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkpqMHgxa0JYMjVabjlLem84eXUzX2tqMkNyeF9kTUFxSHFreGJpRVY3eHFxRkxVcnJVSDJQTXdrTlBrUlV1MXFDVnpITXFsaUFFSXVsZFZyc1pVc3lXSUViY3d0amFPUk9tVTRHbUtESHN6VUtPNG1abFlzY1JSM1pZRXEwRFlrZ3ZEMnoyb05CbkZsNjlXaFUwLV8wREJtaldubzBn?oc=5",
+          "originalTitle": "Malaysian banks set transaction limit amid cybersecurity threats | Asia News - Yeni Safak English",
+          "title": "马来西亚银行在网络安全威胁下设置交易限额 | 亚洲新闻 - Yeni Safak英文版",
           "kind": "新闻"
         }
       ],
@@ -284,10 +539,28 @@
         {
           "date": "2026-12-18",
           "country": "IQ",
+          "source": "Developing Telecoms",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbkdhU1Z2NW0waUN2Rlp2MWwzLXVhQnlQVTFmaC1Xa2YwMXQzMXFRT1lYTXlzemJnaU5rM2NhLThFY1hFM1QxcHVMeDBnMUpGaWUxYmRQOWUtemwzdlVlRzY1MTdQNWJSdlFvNDRmUC1Vc0w1Z1M3aEJFLVFGNVk0TC1jM1cxcWtUdllfZnIyM0V6dEw1ZzdNdjQ0QlFXV0t5enhnNE1OQmo1UE13QWRkUl93TUp2ZlY5dFVlZ05xek1GX3g3Q2o0dHNFTHFSYTdGa2c?oc=5",
+          "originalTitle": "MTN admits involvement in Irancell’s procurement of US tech - Developing Telecoms",
+          "title": "MTN承认参与Irancell采购美国技术 - Developing Telecoms",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-18",
+          "country": "IQ",
           "source": "yespress.io",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB4UldOTXBGYmZwT2tkRFh5U0prSkFWTDZRT0c2V18xRjh5ODc2Y0FJZHpKSTV3VHcwSmRodXlQX3A?oc=5",
           "originalTitle": "IRAQSKY - Connecting Iraq’s Institutional Technology - yespress.io",
           "title": "IRAQSKY——连接伊拉克的机构技术 - yespress.io",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-18",
+          "country": "IQ",
+          "source": "The Defense Post",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yVXVUUFJONWIyaTlvOG9jU2VNS3lYWTdMN2ZMX3NFNlBQVkwyMFBtWFYwdWxuOXFTYmRmNVVFdmFMbWhsdlNnejRRLWFJSmxzZ1pKeGQxRFNJOWtXZ1lteEhOSG9xTTZtXzh6S2FRQmVVajBwdUE?oc=5",
+          "originalTitle": "US Report Puts Iran War Damage to Diplomatic Sites in Iraq at $157 Million - The Defense Post",
+          "title": "",
           "kind": "新闻"
         },
         {
@@ -352,9 +625,26 @@
           "originalTitle": "Samia Kanaan on Identity, Internet Fame & What’s Next - YUNG",
           "title": "萨米娅·卡南谈身份、网络名气与下一步 - YUNG",
           "kind": "新闻"
+        },
+        {
+          "date": "2026-12-18",
+          "country": "LB",
+          "source": "United Nations Development Programme",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNanl3dF9RMTdDVHV4REFRLTkwb2h2amxfTmVMQWlDVlhWYzFVVkpqdC1TM2hWVjdacUdSMlg4Y0VkX0xDLUhzZHI0OGVVQ3JNME9KazZ5MWw3YkVfbWdjVUQ2WUo2M0ZmNTVpVG9pRk5oYWJfbHJqdExhMjhzSzdGRlZteWNCeXFha1AyYk16bzYzbDhrWGM1ckRyVnNWSUtXcXpvODNHa3N1NEJfNGllc2tJcXdWZlRvZTU0YlItU1hZWmI0cVpTVXZhVTc?oc=5",
+          "originalTitle": "UNDP Regional Director Reaffirms Commitment to Supporting Lebanon’s Recovery and Development - United Nations Development Programme",
+          "title": "联合国开发计划署区域主任重申支持黎巴嫩复苏与发展的承诺 - 联合国开发计划署",
+          "kind": "新闻"
         }
       ],
       "observations": [
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-18",
+          "value": 89500.0,
+          "unit": "",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "官方历史观测"
+        },
         {
           "label": "CNY/USD（ECB 交叉参考）",
           "date": "2026-12-18",
@@ -1567,6 +1857,22 @@
       ],
       "observations": [
         {
+          "label": "JOD/USD 低值",
+          "date": "2026-12-07",
+          "value": 708,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "JOD/USD 高值",
+          "date": "2026-12-07",
+          "value": 710,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
           "label": "布伦特",
           "date": "2026-12-07",
           "value": 95.19,
@@ -1588,22 +1894,6 @@
           "value": 1520.0,
           "unit": "",
           "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "JOD/USD 低值",
-          "date": "2026-12-07",
-          "value": 708,
-          "unit": "fils / USD",
-          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "JOD/USD 高值",
-          "date": "2026-12-07",
-          "value": 710,
-          "unit": "fils / USD",
-          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
           "status": "官方历史观测"
         },
         {
@@ -1651,7 +1941,7 @@
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLVJvd3FNcm9uYl9OS2tQbVRJcVFWcmlWaW1ib1NDZ1ZwWnA4VjE3VzlDc2NfSy1tRFZ0b0V3RU1wanZmeklrcFhxamtDNHR1c1Q5cTdkZnA5dDdyMm40eVRzU0dTeVVJQXR5OG9nZVZLTkFwRDBIbHQ2TVE4RkltX0RtTjVKRW9mS2NQM1g3dWhESzBSVW1TeWRJSDV5c1Naa1VkSnVKdG1yNnhMT3E5SU8zMDNzSXl1ZXhtajBKNGdWaDdxZjNzNFlfSlY1VFE?oc=5",
           "originalTitle": "Telecommunications Regulator Bans Automatic Price Hikes on Renewed Prepaid Mobile Plans - وكالة الانباء الاردنية",
-          "title": "",
+          "title": "电信监管机构禁止预付费移动套餐续费时自动涨价 - 约旦通讯社",
           "kind": "新闻"
         }
       ],
@@ -2456,7 +2746,7 @@
           "source": "Kurdistan24",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbUlZRVJ5TmZMblZkSWhNRHdVbVcwWXFLNU1CTFNnRFhGQkNfOWRkNFBwOUpnbEw3V1dVM3BQZFcxRC0yd3Z3bnFMQUtJV0RNTTBuZ3hWUF9MalVZWFJpMEdTSmV2X1E3Q2FScHVHUkc2QzNtaEJuN0pPcEVqVEF5UUMzU1NYN0hzRFMyclNMN2p2ZDBSbk5LdGdIcVRuNFlRZWZ6U3BjY0FTb3dURFRPUXJObEtNc3VNMm5ab0ZQT3Q0VkRZRjZmbEM0OGNiUzBZdGpYYjdYeURGOUl1QlJv?oc=5",
           "originalTitle": "KRG Communications Ministry: No Official Letter Received From Baghdad On Blocking Any Internet Platform - Kurdistan24",
-          "title": "",
+          "title": "库尔德斯坦地区政府通信部：未收到巴格达关于封锁任何互联网平台的正式信函 - Kurdistan24",
           "kind": "新闻"
         },
         {
@@ -2492,7 +2782,7 @@
           "source": "Zawya",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTJSdWxPZ0o3NExmbHpRb2JPZF9pRFRWQjFWSW1lRkhCSGlXYjhBdWhfeVR2TjFGLVFXN0VLZGNycHdOWGNETjRDQ3NLMkpFR3kxSkRwVTIzc1lReElvd2dVcEJ1RmhqaHNDbTZKMHRhOWNsSHhMeWNvNWZRSm1uLTFMYksyZ0FhM2toOTFsZ3pMUUFpZ19XTU1Sb3FzZEd3b2RjdmRxTll6ZU9WcE95RHB1ZUxzcXF0bjR2dnVSc0x5MlNKcVk5bzJ4elk5eGZ2eGFz?oc=5",
           "originalTitle": "Orange Jordan and Ericsson complete landmark digital billing transformation - Zawya",
-          "title": "",
+          "title": "约旦Orange公司与爱立信完成具有里程碑意义的数字计费转型 - Zawya",
           "kind": "新闻"
         },
         {
@@ -2501,7 +2791,7 @@
           "source": "Ammon News",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0WElIY1JUdGJsakNRWFFJeHhwV0FadzF6cy1XZXZ4UHNxblFmbXBrZ1Z4WHBMVFVtMUk3X1dqN2pXNUFXb0RKSmZueHZzUUE?oc=5",
           "originalTitle": "Uzbekistan eyes broad digital partnership with Jordan in AI, e-government, and IT outsourcing - Ammon News",
-          "title": "",
+          "title": "乌兹别克斯坦寻求与约旦在人工智能、电子政务和IT外包领域开展广泛的数字合作 - Ammon News",
           "kind": "新闻"
         },
         {
@@ -2510,7 +2800,7 @@
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0lQT0FqNFlGUUFGUUNfV1ZwM2xURGIwMTZwYUVuVjFNYnNuLVRfMGpDbkxuYWk2a2Q2Z3plc3RIVjNSeHVQaEs3UWlxQnI1STAxSVFPOFFwR1VBYjM4U1ZLQjFCNnRtWFFuMHdUN2piUWdBNlpFSDJNZlRzWFAwZ200WHE5b1ZRYWxUVw?oc=5",
           "originalTitle": "Telegram Blocked Nationwide Over Cybersecurity Concerns - The Jordan News Agency - وكالة الانباء الاردنية",
-          "title": "",
+          "title": "因网络安全担忧，Telegram在全国范围内被封禁 - 约旦通讯社",
           "kind": "新闻"
         },
         {
@@ -2519,7 +2809,7 @@
           "source": "Jordan Miller News",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNek1ySGR5d2FMa1d5Vjhic2VaOU9jd015S0lUMmVOUHdtdFNHd0xVbEdqVGI1WmNnVXVJTzUtN1NNSDg1RTdYSDFtLTQxcFp3Q0FfLW5jN1J5S0pZWGd1SDNodWhoVEFjd0tkb0hxSjVfZi1QLUEyeHdNLXM5NktmUC1VV1RLdVJqaVVPS0hHZ1RhVUR5dGlUMzBSSDE2YWMt?oc=5",
           "originalTitle": "Perry Local Schools to close Monday following cybersecurity incident - Jordan Miller News",
-          "title": "",
+          "title": "佩里地方学区因网络安全事件将于周一停课 - Jordan Miller News",
           "kind": "新闻"
         },
         {
@@ -2528,7 +2818,7 @@
           "source": "MLQ.ai",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVBhcldOTU9fRTFvU3BDQWpBU01mdTVSRXNHeHNXMXBycW85bzZVMUlseWc4WGhoMnFhSm5RTWpza0V5dEZRZk50WUlNOWRRLWduM29Vb0VIZkFlbHhadExtNlZZUkI1QW0zTk1fQW9qdEEySjFxT29jSXBaalVtSUN6bEpoU2pnWlM4c0RNMWQ4QmdZUXA1RFZQcnM3UFpqei1LdFpuUQ?oc=5",
           "originalTitle": "Jordan blocks Telegram nationwide, citing extremism, cybercrime and national security - MLQ.ai",
-          "title": "",
+          "title": "约旦以极端主义、网络犯罪和国家安全为由在全国范围内封禁Telegram - MLQ.ai",
           "kind": "新闻"
         },
         {
@@ -2537,7 +2827,7 @@
           "source": "HITC",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM3NhRjZqZUxaQjVMTk1KZHVyX2V1YzFvZDUtTE5uR1ktNTFQS0hoeFJJWGpUXzBjdzdMN2hFTzI1WldZVnlTRW9nbUlGdmFjZkFCSTNCTDNacUxDam9UZHFzUkdKNE1KeGE4YTc2NTB1TW9Na0JBV216b2NaWmlmcU90blliVzFXbXNDd1paWEZhSmhFWnkzcksyZ0FzSzhkeEh6bDZZN29HTlF3N1VSaVVaUDVmbjlGMjl0dnhvc08?oc=5",
           "originalTitle": "Bobby Ray calls for two rule changes at the 2027 Internet Invitational after winning this year’s event - HITC",
-          "title": "",
+          "title": "Bobby Ray在赢得今年赛事后呼吁2027年互联网邀请赛修改两项规则 - HITC",
           "kind": "新闻"
         }
       ],
@@ -2592,7 +2882,7 @@
           "source": "IraqiNews",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmFJZG5nV1E2dXoxQUljcXFvd1paT0ozbHlPR0FRaGF4LUhJd2tFSEhWNUhUaGNHSHotbFRfaHJsTm1zbGx6RVVuMkRwd0xVenpOQWZscndNcjRuWXRyckpVUHJqOU40ZERSV0JfUkw0c3BCaml4R1ZiRUwxVmF0dGY3ZjZldTA4bDJLMnU3UkhwbWtWQV8xVA?oc=5",
           "originalTitle": "Vodafone Qatar, Iraq’s ITPC sign deal on digital infrastructure - IraqiNews",
-          "title": "",
+          "title": "卡塔尔沃达丰与伊拉克ITPC签署数字基础设施协议 - IraqiNews",
           "kind": "新闻"
         },
         {
@@ -2601,7 +2891,7 @@
           "source": "SatellitePro ME",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV0o2b3VzTVRMOHVsYjF4WmpES2o3c2N3dENkNmlkZm1GeFQ2Sm1xRmZEU0UtQ1VzZ0FYYzFuSE5DY1ZTOHJTTlNJa2JqOWc4ckxzT0RZZHJLXzlXVFdXS2dneVItVUprbHBtRVNwd0tCUkZuWl9NQ3JwU1NXdzRaTG9HcWNqRkk1M3dicjdfMjB2Sjk3aDF3QS1WMA?oc=5",
           "originalTitle": "Vodafone Qatar and Iraq’s ITPC sign telecom infrastructure deal - SatellitePro ME",
-          "title": "",
+          "title": "卡塔尔沃达丰与伊拉克ITPC签署电信基础设施协议 - SatellitePro ME",
           "kind": "新闻"
         },
         {
@@ -2646,7 +2936,7 @@
           "source": "Fana News -",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNE95Z3c3UGJESGYtenkyNko5dUFjdDJWSFpKSHNMcXlieGJPWjZQUk51Yl85TEFDREtTZUFyTnFIWVU4VVVfemd3Ti0wbUxycGYzZnpJY0ZOaHJKcUdDV3d1R0kyMWN2LUtNVGx2Wk9hX0VFd1hZMjREVXotd2pMU0tiV29uVmN5cm83dzByay1uR1o3Q2kxWWtNTjZXYTF2aHhHYzJuY09fQzFNZks3dmNlOEs3czNhRDFqektvUFJCb1owNWZUSHNXbzh0UlVqZ09V?oc=5",
           "originalTitle": "Jordan Customs Launches New E-Services Package at Zarqa Free Zone to Advance Digital Transformation - Fana News -",
-          "title": "",
+          "title": "约旦海关在扎尔卡自由区推出新的电子服务包以推进数字化转型 - Fana News",
           "kind": "新闻"
         },
         {
@@ -2655,7 +2945,7 @@
           "source": "www.jordannews.jo",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRDVlQlFYQUpaLWdZeldPTmhCMnM4cWpzSE9WNlpqek5UTllKM2FmN25rTTRLSXoxVk1wQmVONTd3ZWZFSUpqM0drQXhBZmtsM1duYnJuTVN2b2N3cU1ETmZnYXJkZnNxV2VtUmVSYnpEVVVEU0R0aGQ2NFdQcjU2U3VQc0pkM1UxWktIMkNGamlhM2t3TU1pOGctYTdudjVCN0YxUmFnX3VQWW52TG1yTDA2STZWV29UdG5jajlGRWItcTdyekZWb2V2a3JLcjRORkg2R0xycHBFb3JoS2xBWXdwRFk?oc=5",
           "originalTitle": "Al-Samadi: strengthening cybersecurity a priority to protect data and keep government services running - www.jordannews.jo",
-          "title": "",
+          "title": "Al-Samadi：加强网络安全是保护数据和维持政府服务运行的优先事项 - www.jordannews.jo",
           "kind": "新闻"
         }
       ],
@@ -2732,7 +3022,7 @@
           "source": "Parade Magazine",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGdqZnZqaHhqQ1A1WWhfTjNkRTNPaWxRODl3UXp0Q2MzYTFqbzBQdVkyNm9QeF9yd01WTmpCeWJVQ3JGT0N5VHNtcXlkOEdYR0QtOEthdFdnc1B1ejNEcW5qcHJqZnNKeTdkSXNiX1RDYnpmTV9sZnJjeVY5dVpsam9yQ2NKN195VGc?oc=5",
           "originalTitle": "Aaron Rodgers Shares Rare Photo With Brother Jordan and the Internet Is Freaking Out - Parade Magazine",
-          "title": "",
+          "title": "Aaron Rodgers分享与弟弟Jordan的罕见合照，引发网友热议 - Parade Magazine",
           "kind": "新闻"
         }
       ]
@@ -6523,124 +6813,6 @@
           "label": "CNY/USD（ECB 交叉参考）",
           "date": "2026-09-22",
           "value": 6.700079,
-          "unit": "",
-          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "status": "官方历史观测"
-        }
-      ]
-    },
-    "2026-09-21": {
-      "items": [
-        {
-          "date": "2026-09-21",
-          "country": "GLOBAL",
-          "source": "爱立信 · 美国 SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026062810/a2609216-k.htm",
-          "originalTitle": "爱立信 · 6-K",
-          "title": "爱立信：境外发行人信息披露（表格 6-K）",
-          "kind": "官方披露"
-        },
-        {
-          "date": "2026-09-21",
-          "country": "IQ",
-          "source": "Middle East Forum",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUnBBZW9RTHhXWE5Zdm5TbzJ1amtfTWc2cjVDMXByZl9ZTkVsYm9qVWpxVDZSODFQU1RvSUpkQ3RVZDhUSWdKb1BESzRPeTkxSV9qUTlKNi1DRkdELWhaekZQT3Y5aHE5aVF2bVZ0c3lzX05WRjRhcDZuNWJMN2V5RGhiRTJwd1lZVTFmRGE5RVl0VkMwV25uVVZjU3k5Qm5uUWJxRmNjdGFMTWZjRS12Vm90T2VISWQt?oc=5",
-          "originalTitle": "To Combat Iranian Proxies, Trump Should Target Their Penetration of Iraqi Telecom - Middle East Forum",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-21",
-          "country": "IQ",
-          "source": "@MODiraq",
-          "url": "https://t.me/MODiraq/13068",
-          "originalTitle": "رئيس أركان الجيش يجري اتصالاً هاتفياً مع نظيره البريطاني ويبحث معه انتهاء مهمة التحالف في 30 أيلول",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-09-21",
-          "country": "IQ",
-          "source": "@MODiraq",
-          "url": "https://t.me/MODiraq/13069",
-          "originalTitle": "رئيس أركان الجيش يجري اتصالاً هاتفياً مع نظيره الفرنسي لبحث مستجدات الأوضاع وسحب القوات الفرنسية من العراق",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-09-21",
-          "country": "IQ",
-          "source": "@iraqcmc",
-          "url": "https://t.me/iraqcmc/11000",
-          "originalTitle": "هيأة الإعلام والاتصالات ومدراء القنوات الفضائية يبحثون تعزيز الشراكة وتنظيم القطاع الإعلامي والاستعداد ليوم السيادة",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-09-21",
-          "country": "IQ",
-          "source": "@mociraq2023",
-          "url": "https://t.me/mociraq2023/1710",
-          "originalTitle": "وزير الاتصالات السيد مصطفى سند يلتقي السيد إيلدار سليموف سفير جمهورية أذربيجان لدى العراق حيث بحث اللقاء سبل تطوير العلا",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-09-21",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSDF5N3Z5aVhMWFB3UmgyeWl2dko3c2g0blNyQXBPZ3JOc21VZEtwVEQ2Y0RFZjhZQ0VTeWZ1OHhQT0U1LUgwNHRPeW9xY3FkSDhrYUUzaGNaMGp0Z0o3TUI1WEd5MjVNcFZUd3FaOFZfRU16cnZjOHBSOGxIdlZYYm94UjVGZVU?oc=5",
-          "originalTitle": "Packers Coach Matt LaFleur on Jordan Love vs. Jets - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-21",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2JnZ1M1Z1dJUEJ0LW1EUmluQnNwZ1BpQTdsakduZzZkdW8wTmtsdFNmSm1TWW84dElDZEp3RmlNOWpaQVlOckZSUldBaWE4WUFjekRKYmg0TlZSNmZwWlVMTUxHbHFmcVFHemVqNjJYNm5VRTZmUzRJSk1FanpZUlhMYTRvVWQ3Z21GUw?oc=5",
-          "originalTitle": "Jordan Love supplies his thoughts on how Packers won in Week 2 - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        }
-      ],
-      "observations": [
-        {
-          "label": "布伦特",
-          "date": "2026-09-21",
-          "value": 116.15,
-          "unit": "美元/桶",
-          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "亨利港天然气",
-          "date": "2026-09-21",
-          "value": 2.93,
-          "unit": "美元/MMBtu",
-          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "IQD/USD",
-          "date": "2026-09-21",
-          "value": 1320.0,
-          "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "LBP/USD",
-          "date": "2026-09-21",
-          "value": 89500.0,
-          "unit": "",
-          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "CNY/USD（ECB 交叉参考）",
-          "date": "2026-09-21",
-          "value": 6.695387,
           "unit": "",
           "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
           "status": "官方历史观测"
