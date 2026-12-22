@@ -19,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 from html import unescape
 from pathlib import Path
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote
 
 import feedparser
 import requests
@@ -171,26 +171,15 @@ def main():
 
     all_items, health = [], []
 
-    # Official Lebanon cabinet feed, retaining first-party article excerpts as
-    # model evidence (not re-publishing the Arabic body).
+    # Direct dated official government cards; the site's RSS channel is empty.
     label="official:pcm.gov.lb"
     try:
-        response=requests.get("https://pcm.gov.lb/feed/",headers=UA,timeout=12)
-        response.raise_for_status()
-        if urlsplit(response.url).hostname not in ("pcm.gov.lb","www.pcm.gov.lb"):raise ValueError("unexpected feed host")
-        feed=feedparser.parse(response.content)
-        official=[]
-        for entry in feed.entries[:40]:
-            if not getattr(entry,"published_parsed",None):continue
-            link=entry.get("link","")
-            if urlsplit(link).hostname not in ("pcm.gov.lb","www.pcm.gov.lb"):continue
-            title=unescape(entry.get("title","")).strip()
-            content=BeautifulSoup(entry.get("summary",""),"lxml").get_text(" ",strip=True)
-            published=datetime(*entry.published_parsed[:6],tzinfo=timezone.utc).isoformat()
-            if title:official.append({"platform":"Official","source":"黎巴嫩部长会议官网","country":"lb","title":title,"text":content[:1800],"url":link,"date":published})
-        if not feed.entries:raise ValueError("empty feed, not verified zero")
+        from pcm_news import collect as collect_pcm
+        official,errors=collect_pcm()
+        cutoff=(datetime.now(timezone.utc)-timedelta(days=days)).date().isoformat()
+        official=[r for r in official if r["date"]>=cutoff]
         all_items.extend(official)
-        health.append({"source":label,"status":"ok","count":len(official)})
+        health.append({"source":label,"status":"ok" if not errors else "partial","count":len(official)})
     except Exception as e:
         health.append({"source":label,"status":"error","error":str(e)})
 

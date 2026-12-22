@@ -188,3 +188,11 @@ class FocusTests(unittest.TestCase):
             translate_source_summaries(rows,date(2026,12,23),body_by_url={r["url"]:body},client=lambda p,*_:[{"id":p[0]["id"],"summaryZh":"政府与银行沟通改革方案，未发布预算金额或合同。"}])
         self.assertIn("未发布预算",r["summaryZh"])
         self.assertNotIn("analysis",r)
+
+    def test_official_pcm_html_requires_dated_article(self):
+        from pcm_news import parse_html
+        raw='<a href="https://pcm.gov.lb/government-news/123/" class="archive-post-grid-link"><span class="archive-post-grid-date">22 كانون الأول 2026</span><h2 class="archive-post-grid-title">وزارة الاتصالات</h2><p class="archive-post-grid-excerpt">public article excerpt</p></a><a href="https://pcm.gov.lb/news/456/"><h2 class="archive-post-grid-title">No date</h2></a>'
+        rows=parse_html(raw)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]["date"],"2026-12-22")
+        self.assertEqual(rows[0]["url"],"https://pcm.gov.lb/government-news/123/")
