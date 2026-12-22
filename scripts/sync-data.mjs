@@ -108,6 +108,7 @@ try {
     const wk = JSON.parse(await fs.readFile(`legacy/weekly/${name}`, "utf8"));
     if (wk.days?.length !== 7 || wk.sourceFile !== name.replace(".json", ".html")) throw new Error("Invalid weekly edition "+name);
     await fs.copyFile(`legacy/weekly/${wk.sourceFile}`,`public/archive/${wk.sourceFile}`);
+    await fs.copyFile(`legacy/weekly/${name}`,`public/archive/${name}`);
     weekly.push(wk);
   }
 } catch(error) { if(error.code!=="ENOENT") throw error; }

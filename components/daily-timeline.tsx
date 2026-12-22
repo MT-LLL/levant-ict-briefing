@@ -2,7 +2,7 @@
 import { useMemo, useState } from "react";
 import { ExternalLink } from "lucide-react";
 export type Analysis={sector:string;facts:string;impact:string;outlook:string;watch:string;basis:string;origin:string;confidence?:string};
-export type DayItem={date:string;country:string;source:string;url:string;title:string;kind:string;analysis?:Analysis};
+export type DayItem={date:string;country:string;source:string;url:string;title:string;kind:string;summaryZh?:string;analysis?:Analysis};
 export type Metric={label:string;date:string;value:number|string;unit:string;url:string;status:string};
 export type Day={date:string;checkedAt?:string|null;items:DayItem[];observations?:Metric[];metrics?:Metric[];checks?:{label:string;status:string;note:string}[];pending?:number};
 const countryNames:Record<string,string>={IQ:"伊拉克",JO:"约旦",LB:"黎巴嫩",GLOBAL:"全球/友商"};
@@ -37,10 +37,10 @@ function DataDetail({day}:{day:Day}){return <div className="card card-pad" style
 {day.observations?.length?<><h4>当天官方观测值</h4><MetricList rows={day.observations}/></>:<p className="section-sub">暂无该日官方观测值。</p>}
 {day.metrics?.length?<details style={{marginBlock:"12px"}}><summary>展开当日采集快照（可能含此前观测日）</summary><MetricList rows={day.metrics}/></details>:null}
 {day.checks?.length?<details style={{marginBlock:12}}><summary>信源巡检状态</summary>{day.checks.map(c=><p key={c.label} className="section-sub">{c.label} · {c.status} · {c.note}</p>)}</details>:null}</div>}
-export function DailyTimeline({days,anchor,live=false,dataOnly=false}:{days:Day[];anchor:string;live?:boolean;dataOnly?:boolean}){
+export function DailyTimeline({days,anchor,live=false,dataOnly=false,latestDate}:{days:Day[];anchor:string;live?:boolean;dataOnly?:boolean;latestDate?:string}){
  const map=useMemo(()=>new Map(days.map(d=>[d.date,d])),[days]);const [week,setWeek]=useState(monday(anchor));const [chosen,setChosen]=useState(live?anchor:monday(anchor));const dates=Array.from({length:7},(_,i)=>offset(week,i));const day=map.get(chosen)||{date:chosen,items:[]};
  function change(n:number){const w=offset(week,n*7);setWeek(w);setChosen(w);}
  return <section className="card card-pad" style={{marginBlock:14}}><div className="section-head"><div><h2 className="section-title">{dataOnly?(live?"每日数据 · 日历":"本期七天数据"):live?"今日简报 · 每日行业洞察":"本期七天明细"}</h2><p className="section-sub">{dataOnly?"按实际观测日及采集快照展示；未确认数据不当作零。":"新闻按当地发布日期归类；每日分析随信源刷新，原文可回溯。"}</p></div>{live&&<div className="top-actions"><button className="button secondary" onClick={()=>change(-1)}>上一周</button><button className="button secondary" disabled={week>=monday(anchor)} onClick={()=>change(1)}>下一周</button></div>}</div>
- <div className="tabs" style={{flexWrap:"wrap"}}>{dates.map((d,i)=><button key={d} className={"tab "+(chosen===d?"active":"")} onClick={()=>setChosen(d)} aria-pressed={chosen===d}>{weekdays[i]} {d.slice(5)}<br/>{d>anchor&&live?"未到日期":dataOnly?(map.get(d)?.observations?.length||map.get(d)?.metrics?.length?"有数据":"暂无数据"):(map.get(d)?.items.filter(r=>translated(r.title)).length??0)+"条"}</button>)}</div>
- {live&&chosen>anchor?<p className="section-sub">此日期尚未到来。</p>:dataOnly?<DataDetail day={day}/>:<Detail day={day} previous={live&&chosen===anchor?map.get(offset(chosen,-1)):undefined}/>}</section>
+ <div className="tabs" style={{flexWrap:"wrap"}}>{dates.map((d,i)=><button key={d} className={"tab "+(chosen===d?"active":"")} onClick={()=>setChosen(d)} aria-pressed={chosen===d}>{weekdays[i]} {d.slice(5)}<br/>{((latestDate&&d>latestDate)||(d>anchor&&live))?"待刷新中":dataOnly?(map.get(d)?.observations?.length||map.get(d)?.metrics?.length?"有数据":"暂无数据"):(map.get(d)?.items.filter(r=>translated(r.title)).length??0)+"条"}</button>)}</div>
+ {((latestDate&&chosen>latestDate)||(live&&chosen>anchor))?<p className="section-sub">此日期尚未到来，待刷新中。</p>:dataOnly?<DataDetail day={day}/>:<Detail day={day} previous={live&&chosen===anchor?map.get(offset(chosen,-1)):undefined}/>}</section>
 }

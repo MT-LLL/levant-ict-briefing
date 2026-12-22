@@ -6,15 +6,6 @@
       "items": [
         {
           "date": "2026-12-22",
-          "country": "GLOBAL",
-          "source": "中兴通讯",
-          "url": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/global/about/news/zte-recognized-as-5g-a-leader-in-the-gartner-mq.html",
-          "originalTitle": "ZTE Recognized as 5G-A Leader in the Gartner® MQ™ 2026-12-22",
-          "title": "中兴在Gartner® MQ™中被评为5G-A领导者",
-          "kind": "官方披露"
-        },
-        {
-          "date": "2026-12-22",
           "country": "IQ",
           "source": "伊拉克中央银行 CBI",
           "url": "https://cbi.iq/news/view/3434",
@@ -42,6 +33,15 @@
         },
         {
           "date": "2026-12-22",
+          "country": "JO",
+          "source": "Welcome to the United Nations",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdTA5bXlqM3VtZi1BQ183OEhPYzhURThXdTkyRHdWVkF4TGJmZUMzc0RJajVlV0FnNGdEVkVlclBORjNPaUpiRUpFWWxod28wcmJRWFRpOWUxLTZZNlhRaVplRXdIR1lKZ3NqWG14RU1UbEFwSFllNjdvZ2hiZnQ0dnI2RjJYZWZwaHdKN1pJNGsyNy05djR2RVk5ZWdRLVNhYURGb2UwM19tY1JaVGQyRmVUWDQ0c3lZcTVEZjhqNXRETDZFcnBwR1k0b2Y4bTQ?oc=5",
+          "originalTitle": "Strengthening Jordan’s capacities to counter nuclear and radiological terrorism and emerging technology threats - Welcome to the United Nations",
+          "title": "加强约旦应对核与放射性恐怖主义及新兴技术威胁的能力",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-22",
           "country": "IQ",
           "source": "伊拉克司法部（NINA 转述）",
           "url": "https://ninanews.com/website/News/Details?Key=1332630",
@@ -61,12 +61,79 @@
         },
         {
           "date": "2026-12-22",
-          "country": "JO",
-          "source": "Welcome to the United Nations",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdTA5bXlqM3VtZi1BQ183OEhPYzhURThXdTkyRHdWVkF4TGJmZUMzc0RJajVlV0FnNGdEVkVlclBORjNPaUpiRUpFWWxod28wcmJRWFRpOWUxLTZZNlhRaVplRXdIR1lKZ3NqWG14RU1UbEFwSFllNjdvZ2hiZnQ0dnI2RjJYZWZwaHdKN1pJNGsyNy05djR2RVk5ZWdRLVNhYURGb2UwM19tY1JaVGQyRmVUWDQ0c3lZcTVEZjhqNXRETDZFcnBwR1k0b2Y4bTQ?oc=5",
-          "originalTitle": "Strengthening Jordan’s capacities to counter nuclear and radiological terrorism and emerging technology threats - Welcome to the United Nations",
-          "title": "加强约旦应对核与放射性恐怖主义及新兴技术威胁的能力",
-          "kind": "新闻"
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网·通信部",
+          "url": "https://pcm.gov.lb/government-news/45225/",
+          "originalTitle": "وزارة الاتصالات | افتتاح مركز عمليات شبكة «ألفا» (NOC) المدعوم بالذكاء الاصطناعي",
+          "title": "Alfa 启用 AI 网络运营中心，通信部长提出明年启动5G扩展投资",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "运营商与网络",
+            "facts": "通信部长夏尔·哈吉出席 Alfa 人工智能网络运营中心启用仪式，强调从故障响应转向预测性维护。他表示计划在2027年启动5G投资并尽快推出扩展招标，5G将作为4G的延伸；暂无具体采购文件。",
+            "impact": "运营商对网络质量、拥塞管理和预测性维护的要求正在提高。可关注智能运维、网络自动化、IP承载以及无线容量扩容的实际技术要求。",
+            "outlook": "如扩容招标按部长表态推进，网络升级需求将更清晰；预算、覆盖城市和正式招标时间仍未确认。",
+            "watch": "跟踪通信部与 Alfa、touch 发布的正式招标、覆盖区域、预算批准及性能指标。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-22",
+          "country": "GLOBAL",
+          "source": "中兴通讯",
+          "url": "https://www.zte.com.cn/global/about/news/zte-recognized-as-5g-a-leader-in-the-gartner-mq.html",
+          "originalTitle": "ZTE Recognized as 5G-A Leader in the Gartner® MQ™ 2026-12-22",
+          "title": "中兴披露获列 Gartner 2026 年运营商 5G-A 网络基础设施领导者",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "友商与全球科技",
+            "facts": "中兴在12月22日的英文新闻稿称，Gartner 12月7日发布的运营商5G-A网络基础设施评价将其列入领导者象限。报告涉及无线接入、核心网和服务等能力；此处依据中兴披露，并非独立验证排名。",
+            "impact": "该披露可能用于运营商售前竞争，应准备可验证的无线与核心网性能、演进路径和交付能力对比，避免用厂商宣传替代项目证据。",
+            "outlook": "若客户将该报告纳入供应商评估，竞争将更重视端到端方案及演进能力；目前没有三国项目授标信息。",
+            "watch": "关注三国运营商技术规范、供应商短名单和独立测评，而非将 Gartner 象限直接等同于市场份额。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-22",
+          "country": "LB",
+          "source": "黎巴嫩总理办公室",
+          "url": "https://pcm.gov.lb/news/45272/",
+          "originalTitle": "الرئيس سلام يتلقى اتصالا من الرئيس الفرنسي إيمانويل ماكرون",
+          "title": "黎巴嫩总理与法国总统通话，提出社会项目和南部早期恢复需求",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "政务与监管",
+            "facts": "总理纳瓦夫·萨拉姆与法国总统马克龙通话，强调政府社会项目、南部早期恢复及公共安全支持是优先事项，并希望延续此前巴黎会议后续工作。公告未报告具体核准融资包。",
+            "impact": "重建及公共服务连续性可能影响当地政府和关键基础设施ICT投入节奏，需要分辨正式承诺、拨款和实际采购。",
+            "outlook": "若国际支持进一步形成拨款与项目执行清单，南部公共服务恢复可能逐步带动连接与基础设施需求。",
+            "watch": "关注政府及法国官方后续项目文件、拨款和范围；未核准项目不列为订单。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-22",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网·工业部",
+          "url": "https://pcm.gov.lb/government-news/45257/",
+          "originalTitle": "وزارة الصناعة | خطة استجابة صناعية لأزمة النفايات: تحويل النفايات إلى مواد أولية للقطاعين الصناعي والزراعي",
+          "title": "黎巴嫩工业部提出循环经济及废弃物处理计划",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "行业数字化",
+            "facts": "工业部提出源头分类、地方政府参与、现有分拣设施恢复及可持续资金安排，并建议通过 WhatsApp 提供多语言分类与收集时间指引。该措施为工业部方案，尚未披露ICT采购。",
+            "impact": "若城市公共服务数字化落地，可能涉及居民通知、数据平台和设施运营管理，但应先确认地方执行主体和资金来源。",
+            "outlook": "只有在地方政府形成执行方案并安排预算后，才可能产生相关数字平台实施需求。",
+            "watch": "关注地方政府实施文件、现有设施改造计划及资金到位。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
         }
       ],
       "checkedAt": "2026-12-22T12:33:28+00:00",
@@ -200,58 +267,11 @@
         {
           "date": "2026-12-21",
           "country": "IQ",
-          "source": "伊拉克中央银行 CBI",
-          "url": "https://cbi.iq/news/view/3432",
-          "originalTitle": "اختتام برنامج تدريبي لمكافحة غسل الأموال وتمويل الإرهاب",
-          "title": "打击洗钱和恐怖主义融资培训项目结业",
-          "kind": "官方披露"
-        },
-        {
-          "date": "2026-12-21",
-          "country": "IQ",
-          "source": "伊拉克中央银行 CBI",
-          "url": "https://cbi.iq/news/view/3433",
-          "originalTitle": "المنصة الرقمية لكتب الكفاءة المالية وخطط التمويل",
-          "title": "伊拉克央行完成融资计划数字平台与安全电子文书系统的对接",
-          "kind": "官方披露",
-          "analysis": {
-            "sector": "金融与金融科技",
-            "facts": "伊拉克央行公告称，财务能力文书与融资计划数字平台已经完成与电子安全文书系统的集成。公告本身没有披露供应商、金额或银行端强制上线时间。",
-            "impact": "数字文书的可信流转对系统互联、身份认证、加密、审计留痕与业务连续性提出需求。对于银行ICT，应先了解央行接口和合规要求，再评估网络安全、存储与灾备等组合方案的适用性。",
-            "outlook": "如果后续监管文件要求商业银行接入，未来一至两个季度可能出现接口改造或安全验证需求；未见实施范围前不能将其视为已确认采购。",
-            "watch": "关注央行正式通函、接口标准、银行端实施时间与验收要求；与银行客户核对存量系统及合规缺口。",
-            "basis": "来源正文",
-            "origin": "编辑核验研判",
-            "confidence": "待后续验证"
-          }
-        },
-        {
-          "date": "2026-12-21",
-          "country": "IQ",
-          "source": "伊拉克规划部",
-          "url": "https://mop.gov.iq/archives/41312",
-          "originalTitle": "وزارة التخطيط تعقدُ اجتماعاً مع السفارة البريطانية لبحث تعزيز التعاون المشترك بين الجانبين",
-          "title": "规划部与英国大使馆举行会议 探讨加强双方共同合作",
-          "kind": "官方披露"
-        },
-        {
-          "date": "2026-12-21",
-          "country": "JO",
-          "source": "Partex.AI 公司公告",
-          "url": "https://partex.ai/newsroom/partex-ai-acquires-altibbi",
-          "originalTitle": "Partex.AI acquires Altibbi, MENA's largest digital health platform",
-          "title": "德国生命科学AI企业 Partex.AI 收购约旦数字医疗平台 Altibbi",
-          "kind": "官方披露",
-          "analysis": {
-            "sector": "行业数字化",
-            "facts": "Partex.AI 发布收购 Altibbi 的公告，计划结合生命科学 AI 能力和 Altibbi 的阿语医疗咨询平台。公告未披露交易金额、算力采购规模或本地技术供应商。",
-            "impact": "阿语垂直医疗平台结合行业 AI，可能推动安全推理环境、医疗数据治理、访问控制与运营连续性需求。约旦医疗及云服务客户可关注其合规部署路径，不能据此认定平台将在约旦建设新数据中心。",
-            "outlook": "未来一至两个季度若产品发布、更大范围的医疗机构接入或本地基础设施扩容计划落地，相关云、网络与存储需求才更清晰；并购本身不等于ICT设备采购。",
-            "watch": "跟踪产品整合路线、数据托管地域、医院及保险机构合作和合规文件；具体验证是否有公开技术采购。",
-            "basis": "来源正文",
-            "origin": "编辑核验研判",
-            "confidence": "待后续验证"
-          }
+          "source": "@mofiraq",
+          "url": "https://t.me/mofiraq/5860",
+          "originalTitle": "ندوة تثقيفية حول دور الإعلام الحكومي في دعم الإصلاح المالي والتحول الرقمي",
+          "title": "关于政府媒体在支持金融改革和数字化转型中所发挥作用的科普研讨会",
+          "kind": "社媒"
         },
         {
           "date": "2026-12-21",
@@ -275,11 +295,40 @@
         {
           "date": "2026-12-21",
           "country": "IQ",
-          "source": "@mofiraq",
-          "url": "https://t.me/mofiraq/5860",
-          "originalTitle": "ندوة تثقيفية حول دور الإعلام الحكومي في دعم الإصلاح المالي والتحول الرقمي",
-          "title": "关于政府媒体在支持金融改革和数字化转型中所发挥作用的科普研讨会",
-          "kind": "社媒"
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3433",
+          "originalTitle": "المنصة الرقمية لكتب الكفاءة المالية وخطط التمويل",
+          "title": "伊拉克央行完成融资计划数字平台与安全电子文书系统的对接",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "金融与金融科技",
+            "facts": "伊拉克央行公告称，财务能力文书与融资计划数字平台已经完成与电子安全文书系统的集成。公告本身没有披露供应商、金额或银行端强制上线时间。",
+            "impact": "数字文书的可信流转对系统互联、身份认证、加密、审计留痕与业务连续性提出需求。对于银行ICT，应先了解央行接口和合规要求，再评估网络安全、存储与灾备等组合方案的适用性。",
+            "outlook": "如果后续监管文件要求商业银行接入，未来一至两个季度可能出现接口改造或安全验证需求；未见实施范围前不能将其视为已确认采购。",
+            "watch": "关注央行正式通函、接口标准、银行端实施时间与验收要求；与银行客户核对存量系统及合规缺口。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "country": "JO",
+          "source": "Partex.AI 公司公告",
+          "url": "https://partex.ai/newsroom/partex-ai-acquires-altibbi",
+          "originalTitle": "Partex.AI acquires Altibbi, MENA's largest digital health platform",
+          "title": "德国生命科学AI企业 Partex.AI 收购约旦数字医疗平台 Altibbi",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "行业数字化",
+            "facts": "Partex.AI 发布收购 Altibbi 的公告，计划结合生命科学 AI 能力和 Altibbi 的阿语医疗咨询平台。公告未披露交易金额、算力采购规模或本地技术供应商。",
+            "impact": "阿语垂直医疗平台结合行业 AI，可能推动安全推理环境、医疗数据治理、访问控制与运营连续性需求。约旦医疗及云服务客户可关注其合规部署路径，不能据此认定平台将在约旦建设新数据中心。",
+            "outlook": "未来一至两个季度若产品发布、更大范围的医疗机构接入或本地基础设施扩容计划落地，相关云、网络与存储需求才更清晰；并购本身不等于ICT设备采购。",
+            "watch": "跟踪产品整合路线、数据托管地域、医院及保险机构合作和合规文件；具体验证是否有公开技术采购。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-21",
@@ -295,6 +344,63 @@
             "impact": "若运营商后续扩容，用户实际体验、传输回程能力与站点供电可能比单一覆盖指标更重要。可以针对 Alfa、touch 与 Ogero 分别核对无线优化、光传输和数字能源需求，避免把全国覆盖规划等同已获资金。",
             "outlook": "2027 年重点城市覆盖能否按计划扩展，有赖财政与实施条件。若新城市清单和部署计划公布，可评估 RAN、光纤与站点改造的组合空间；当前没有新增招标证据。",
             "watch": "跟踪通信部和 TRA 官方部署地图、监管文件、运营商正式扩容与采购公告；区分现有捐赠站点和未来新采购。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网·通信部",
+          "url": "https://pcm.gov.lb/government-news/45220/",
+          "originalTitle": "وزارة الاتصالات | توقيع اتفاقية بين لبنان وسوريا لتوفير تجوال بيانات بأسعار مخفّضة",
+          "title": "黎巴嫩 touch 与叙利亚 Syriatel 签署低价数据漫游合作协议",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "运营商与网络",
+            "facts": "在两国通信部门支持下，touch 与 Syriatel 签署合作协议，为在黎巴嫩的叙利亚用户提供价格较低的数据漫游套餐。官方消息未公布具体资费、流量或基础设施采购。",
+            "impact": "跨境漫游套餐可能带动计费、漫游结算、策略控制及数据网络保障需求，但签署业务协议不等于设备订单。",
+            "outlook": "若套餐正式推出并有实际用户增长，运营商可能需要优化跨境业务容量及计费流程。",
+            "watch": "跟踪正式套餐、商用日期、用户使用量及运营商后续网络投资计划。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41312",
+          "originalTitle": "وزارة التخطيط تعقدُ اجتماعاً مع السفارة البريطانية لبحث تعزيز التعاون المشترك بين الجانبين",
+          "title": "伊拉克规划部与英国使馆讨论国际融资项目合作",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "宏观与营商",
+            "facts": "规划部与英国使馆代表讨论通过国际融资机构支持伊拉克项目，包括英国出口信贷机构；双方探讨政府受益机构提出项目的纳入要求与后续协调。会议未公布项目清单或批准金额。",
+            "impact": "国际融资可能为政府基础设施项目提供资金路径，需关注受益部委的项目优先级和融资附带条件。",
+            "outlook": "若双方后续公布融资获批项目及执行时间，才能评估ICT配套空间。现阶段属于合作讨论。",
+            "watch": "核对后续政府项目清单、英国出口融资正式公告及采购方式。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3432",
+          "originalTitle": "اختتام برنامج تدريبي لمكافحة غسل الأموال وتمويل الإرهاب",
+          "title": "伊拉克央行公布反洗钱及金融合规培训结业",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "金融与金融科技",
+            "facts": "央行银行研究中心12月21日发布消息，12月13至15日举办的培训覆盖银行和央行合规、审计、风控人员，涉及客户尽职调查、可疑交易识别、风险评估和报告流程。这是培训活动，不是新规则发布。",
+            "impact": "银行合规能力提升可能使风险控制、交易监测和数据治理受到更多关注；培训本身没有确认技术采购。",
+            "outlook": "如果央行后续出台更具体的合规技术要求，金融机构可能推进流程或系统完善。",
+            "watch": "核对央行正式通知、金融机构风险管理要求以及客户技术项目立项。",
             "basis": "来源正文",
             "origin": "编辑核验研判",
             "confidence": "待后续验证"
@@ -765,15 +871,6 @@
         {
           "date": "2026-12-19",
           "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1RuekFCMk1EWjlpb21SQ1JnZ3lHVklrYjVnbnFHTEVtTXRaLTZ2eTRZTmlFT04taXJVN2g4M09lb2ducExDNXFiUWNkVVlsWjgzRHdESmxLUkZKUmxSRldNUGJqNC1KYUdrSEE4UXJLY2ZBcm1YQW1EN0lWYTFMS1Q1MzUxemg0dGc?oc=5",
-          "originalTitle": "Dolphins vs. Packers Week 15 Picks & Predictions | Jordan Love's Must-Win Game - Yahoo Sports",
-          "title": "海豚队对阵包装工队第15周精选与预测 | 乔丹·洛夫的必胜之战 - 雅虎体育",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-19",
-          "country": "JO",
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNndJUGhHdEhjMjZQaHZIQTV6LXYza056V1NGdmQ5V1pZaGZ1UEgxbzdMVmp1T3V1QzlyeGV3aDdoeGVTRVhEbVpYbUVubFFJdERLRnpZYWItV3oyWkJMOGdTSmNzNURlQXE3Y1czbDZGSlVJRTdTRGVyWW9kMjl2a1RlVXBBa1I1WEpIMkxXcHJDY2FhdnliSlh2dXkyTW9sZDNzd1VLbjV3OUw4UFlKVWU5NjFHeWJ2UkE?oc=5",
           "originalTitle": "Jordan climbs to sixth place on 2026 Arab Digital Economy Index - وكالة الانباء الاردنية",
@@ -863,15 +960,6 @@
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcVVyN19URGU3djd3T3FDQzlJRFpoSnpkdmFlQzNvY2RMWF9ncWZlQm9sNGFZdTExRmcyc1FLeG5iSFViQlA0aUlWX3EwVmhzQWZ1TjluN3FTbndTbXE3OHBjNk01WWowUkVGNGs3M2d0UXc5alBDLVBLa0pnaDZpTk9Ta2VycVBTVUJYN0NiQ2NfcXl3RjZFdUVuVkxCTzNhVXJ4QzlnZFBWSVByMlAtSkVhR3IyVGRzYjJJYWo5Mks3TlljVC03RHBlQjBwUmtqeXdnZWxDekQ?oc=5",
           "originalTitle": "‘WE MADE TOO MANY MISTAKES’ TNT Tropang 5G import Rondae Hollis-Jefferson reflected on their tough 98-95 loss against the NLEX Road Warriors in Game 2. RHJ remained optimistic the team can bounce back even if they’re down 0-2 in the PBA Governors Cup finals. | via Paige Javier, ABS-CBN News - Facebook",
           "title": "“我们犯了太多错误”——TNT Tropang 5G队外援朗戴·霍利斯-杰弗森反思了他们在第二场比赛中以98-95惜败于NLEX Road Warriors队的艰难失利。尽管在PBA总督杯总决赛中以0-2落后，RHJ仍乐观认为球队能够反弹。| 来自Paige Javier，ABS-CBN新闻 - Facebook",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-18",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcllqVlhYNHlCNnFGUmVKSTcyRGFydHRNaWkzVE1aMnVSTkk4VWhQOFA4TS1EWGRSVWlja1RIUEM4LTBtWDVGWHJ1RHRIR3pRdE5PVkJ3cFVvUURiY2paMW8tVmJ5REhmS3k1ZmtiWTVpNHd4cGRFOWtGSG9oNGdvT2s3MGFYazdrMGZJ?oc=5",
-          "originalTitle": "St Louis Blues -Is there a market for Jordan Binnington - Yahoo Sports",
-          "title": "圣路易斯蓝调队——乔丹·宾宁顿是否有市场 - 雅虎体育",
           "kind": "新闻"
         },
         {
@@ -993,24 +1081,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
           "originalTitle": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
           "title": "消息人士称，伊朗一天内击中至少八艘油轮 - 路透社",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-17",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWhZZHVzTmdkeG1VU01uaEI1b1dsN01MNU1NbHRiMHdzNU1KVWZwOXpLcFpVcTR0X3BDazJkNUtleTlmRHVUVURFWlk2eE1PWGtEeFRWLU5ObklXMk9ZOTJDMDBzcklPOVlFcEhBQldNSWhVbVlZWnlCZnJDNDFmOXBYQQ?oc=5",
-          "originalTitle": "Packers QB Jordan Love on Adjusting Without Tucker Kraft - Yahoo Sports",
-          "title": "包装工队四分卫乔丹·洛夫谈在缺少塔克·克拉夫特情况下的调整",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-17",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXJtYzBDc0tDeE01REdSeWtmcGtaaVplRVVoUjhaSkhBWmxzNGtXUFE1NW9SQ1VkTVRieGQ3ZlBPN1l6YWZwRUpxNFFfRTF5ZkFjVjdaMzZ2TjRwcDREeF9yTEstQWJMRS1feTY1bm9JUTRVQ2VOcko2VlhJaXlGbmNKUQ?oc=5",
-          "originalTitle": "Packers QB Jordan Love on Facing Dolphins Coach Jeff Hafley - Yahoo Sports",
-          "title": "包装工队四分卫Jordan Love谈对阵海豚队教练Jeff Hafley - 雅虎体育",
           "kind": "新闻"
         },
         {
@@ -1359,15 +1429,6 @@
         {
           "date": "2026-12-15",
           "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRk1qRjFlTllMZWhVeURiUEQwX0R2ZngtWHJFMlAxR1loaHpwejZEX3dnektNZEU4R3ppY1pkbUN3NmpBVWczdnFQUDZxczZfb3dFdmtqQnFIMTR1eVlVeUZRM1hQdFotOE9kaXRaOGVVSFpJeTByLTVfdmtZRXdadmpWSzEzMDBKaDZkc01yVVlfZzRPZXBacFIxQTFOdnRlcms2LVd3?oc=5",
-          "originalTitle": "Jordan Skyers emerging as a two-way star for Norfolk State - Yahoo Sports",
-          "title": "乔丹·斯凯尔斯正成长为诺福克州立大学攻防俱佳的明星球员 - 雅虎体育",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-15",
-          "country": "JO",
           "source": "HOLA",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNejFfMXhKRFdjS1c3ejNvZDQ1Tng2Y2ZZQ2F2aExXRWJGV2xSdzQ2UFJsVUpqR3FsdDVRZTBBWFhXaGVfX3BWS3huMkF3ZS1Ia3VxRHl2SG9YVjZfM2pDM0I4eG1VanVaTUpJVGpCWC1tUnJ2amdOMXc3Znp2XzBuOUh5SDVtRjlKZDIta2RtXzBjX2JFblpVc1lvaDhMcDdfdjJKZjhiWElfekE?oc=5",
           "originalTitle": "Austin Butler breaks the internet with shirtless pics from the set of ‘Miami Vice ’85’ - HOLA",
@@ -1627,24 +1688,6 @@
         {
           "date": "2026-12-13",
           "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHpNTVhVVTlEeEpfWUxDOUloZWp1SnV3Q2JFeTlVTWpha2xYY05qNGt0X2IyVnJwUzF6ckxNd3h2NUQxZVF4NWlwcjJwckJLSlY0TlZlQW0xZW1MaUpsZGdpNXV0QVQ1ajgwSmZoSUtZRXBYRnVHcWgySGp4REJDc3ZQOA?oc=5",
-          "originalTitle": "Jordan Ross on slow start - Yahoo Sports",
-          "title": "乔丹·罗斯谈开局缓慢 - 雅虎体育",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-13",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQURxSWQxS0wyRHJzTDdhRk4zdEM5NVR6eGZSTWh4a2F3Z0JfcGRqSk84VWN2STd3clBLdkExa1RTVW5TeDZPdFU5WlBHZDE0OXFlWWhOVDltOEVSZHVKRlZsTHVHOFA1TGhlYXZZMWlYQThEbHpsSDhRY1RqWFVXVWZZeWhoRTQwQWc?oc=5",
-          "originalTitle": "Jordan Staal with a Goal vs. Boston Bruins - Yahoo Sports",
-          "title": "乔丹·斯塔尔在对阵波士顿棕熊队的比赛中攻入一球 - 雅虎体育",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-13",
-          "country": "JO",
           "source": "Telecompaper",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUW13b2dudUF6V3RxakJNRExRN2lkZG9OV2xsMkJJa05LNlpPeVBJQ1hyQXZpdmVCamJuWU1DUC1oZ21MNEJWZjhOVkdZcERJRnJPNW5mZ0xIU0E4OWVUVWFMY2wyWWFXdnlGWlVuU3FxOVdDaDBDYlhCQUZ1N2xOT1VYVU9MeVZ4bUZSeERYSFVQYWxwUS1XeDV2UEZ4UQ?oc=5",
           "originalTitle": "Lebanon TRA organises RIPC NCC meeting for Arab states - Telecompaper",
@@ -1711,15 +1754,6 @@
           "originalTitle": "During the French-Arab Economic Summit, Minister of Investment Highlights Investment Partnership Opportunities",
           "title": "约旦投资部长在法国—阿拉伯经济峰会上推介投资合作机会",
           "kind": "官方披露"
-        },
-        {
-          "date": "2026-12-11",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRk5BeURKZF9ZbFAzaG5DZE1KakZmYk1xOGpsT0kzZklScFdiWENyWjgyNzlSaUFUb1dacllfSUhTaU9HR3pjN0tzMUpaejdfSUZqS2VPOXNpVmpoZG9LbnRJN05LVl84a0NYRlZUalR6RTFza3l3cWRDVEpLam5WdUJ1RlhkV1pmSW5B?oc=5",
-          "originalTitle": "Jordan Love Gets His Chance With Greg Rousseau Out - Yahoo Sports",
-          "title": "乔丹·洛夫在格雷格·鲁索缺阵之际迎来机会 - 雅虎体育",
-          "kind": "新闻"
         },
         {
           "date": "2026-12-11",
@@ -4181,15 +4215,6 @@
         },
         {
           "date": "2026-11-01",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdnFla05QamJ2NDlEMEVoTlhHWWZFQUM2YVhTRUlZUHVqRzZMR1JEWFAtN2N4ay0yRlZQZ0ZPWFBPeWVGZm40ekk0RkdEaHh1M3pkOFhtMmZEOTFILWxOaklUZXNXVHRJU2xtRThXd1lSWEk0eWdPSjdjRnRrQ0JtN1BjTDZJQnhiSGc?oc=5",
-          "originalTitle": "\"There is nobody that ever competed better\" - Danny Ainge believes John Stockton was a better competitor than Michael Jordan - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-11-01",
           "country": "LB",
           "source": "Villa de la Orotava",
           "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbmhxb1AxdDhCSWl2Zjk5bGhsMzY4Tk1YeTBTeFAzbWpSQ3h3bmg2VUl6YUlXdjgtTUloWkxheER3aWh1RlJBVFpVcmhzV3F0am1LdWgzaERwVU9lcUZ4eVNWUE8zRXZsc3VjZmpzVlZRX0NWcHdqR0xBUjNRZlpUNi15TTlpeTcyaHMzQ1JseFQ4MzZ0RER0TDlQWW9tWnp1S1pjUW52SElJRjZmZDRlVkZFelNROU9WUGN5SUVjdjU5cmhFcU5KMmdmUExLZjVBRjU3SV9UZEJ6Q1JNNXNjQk12Z25UaVRRYUZMdHpsbUM2a2JiNnVvVFRuUWtnd2NjRWEzNV91dUdWT2RpVzctMTliUS1TRGF4QUJtQ2xlbmZPemN3Wl9R?oc=5",
@@ -4237,33 +4262,6 @@
           "originalTitle": "تهنئ هيأة الإعلام والاتصالات أبناء شعبنا من الصابئة المندائيين، بمناسبة حلول عيد الازدهار \"دهفا حنينا\"، متمنيةً لهم عيدا",
           "title": "",
           "kind": "社媒"
-        },
-        {
-          "date": "2026-10-31",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoRjJfYWpac1owY3I0bDhpemdJZzhvQ1JpSEpkbkZwb3ZIc1N2ZDlCNy10UHMySGxaSS1BNEtSc19JM3FETnRpd0p1d29McDcwb3JMR0dhY1pxcTJ4TGxQeExVRENPaVhoYnZuUTNLeE1BUQ?oc=5",
-          "originalTitle": "Jordan Walsh with the 2 Pt - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-31",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFQxSmZOWVE2Wm1WUU9waS1Rak5oUDJhNGdHZTdWMzhYRkJGWTNyYXJlMVgwT2l4aGhKR1NkQnNQbmZGTTI0elpoM1dOWUE5LTNkeVd4bmZPQjc4RVZsZC0yOURWMkptYVJ4eGhMYnBfQUhKVXpDbnlHeHM0TUszV3dn?oc=5",
-          "originalTitle": "Jordan Love Is Good Enough To Carry Packers - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-31",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaElYcFZjOUcwNkNELWdFQUtyREE0TFl2R29pcVZmMzNqYVNfY09oVkZ0QW5PWldjZzdIYjZpeG10QWdrcmR6LXY5Y3RYd2FwWWJUVWFNSXNMX1ZkT2Fqdnh4RW1MV1dtYmpJZ3VWbjZqaHh3Q1B0VXZlanlUWDVOOExfRE52bnF4Q3kzUlY2OFY?oc=5",
-          "originalTitle": "Hamlin talks expectations with Michael Jordan, clutch performances - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
         },
         {
           "date": "2026-10-31",
@@ -4651,15 +4649,6 @@
           "originalTitle": "Ministry of Digital Economy and Entrepreneurship Holds Solidarity Gathering to Condemn Terrorist Attack in Karak - www.jordannews.jo",
           "title": "",
           "kind": "新闻"
-        },
-        {
-          "date": "2026-10-26",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeV9Vc2txWUNSZXkzMkIyc214Q0dUNzZKcEJfdkR6cUdxaUx6dVN4YkdEZWN6aXNJODEyc1dWSTFYckJoeWN1N1ROaWZmVUh2ZlhnVVE2cTl2MDFvRndPeGJBR1hEQjFZOEFOZS1SNnFtNHAwQ3RMOUlZRzlyVlZVQV94bUdodw?oc=5",
-          "originalTitle": "Josh Jacobs Dropped Jordan Love's Would-Be Touchdown - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
         }
       ],
       "observations": [
@@ -4706,17 +4695,7 @@
       ]
     },
     "2026-10-25": {
-      "items": [
-        {
-          "date": "2026-10-25",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SZW95X3cyU29NXzlxeXV3UUpXQ2hJRFBnc2JTSmNRRVJwSkp6dG80MExVdFdZcWo4YkxrN19BcmJyMVNWZ0paYkhZeURPWGNqUkUyZUFHaUhqWmN5RmNKazJ6QW5samF5YzQ5RWgyNDF0THhGSldhM3BYSTg?oc=5",
-          "originalTitle": "Week 7 Stock Up, Stock Down: Jordan Mason's runway has cleared - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        }
-      ],
+      "items": [],
       "observations": [
         {
           "label": "IQD/USD",
@@ -4736,15 +4715,6 @@
           "source": "Iran International",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tRHJKNWVSbVpGTFNDNUNwYm5VZ1o3OU8xeTFURXA3X1doR3N3b1hJZEMtM3lVTEhvNWNRRno0NWlrMUJvdE8xRm1MZDhaM1ZfSXc?oc=5",
           "originalTitle": "Iranians vent anger over rising costs of slow, restricted internet - Iran International",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-24",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWswb2dWUzYxTXd4NDJDVFpibjNYYTNwVFg4ZEE1VEd3eXR1bm5QaFg2a2ZFSENJTWxHNlNjZVh5clJRZXZkMWFRNDZpV3dZWDBJOFVXMGJLUGdmUW9nMnRvbmp4anBCU1dQLTZmRVlIdFk5aW81R196Z3oxVVc4SHlLQTM0V2I1YzV3?oc=5",
-          "originalTitle": "David Falk recalled Michael Jordan screaming in his ear to cheat his way to victory: “I'm not talking to you” - Yahoo Sports",
           "title": "",
           "kind": "新闻"
         }
@@ -4855,27 +4825,9 @@
         {
           "date": "2026-10-22",
           "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVWhnN1VuMFJIa1o0MDZXMklTWEdHVjgtOTZZQm11ZGRVTkpnbG5BZlRFZUwwV3lNTk45RDQ3ZVBJZVJMajNUdmtuMXhzeHdxVzMxX0hYam1vb2xJQmZ1Wk9jTDI2OGlIZndra2NYdEJaUUtHTXhyTUh0QzFueEQ3ZFZJb3FKTENKVlE?oc=5",
-          "originalTitle": "Robert Saleh's STRONG Defense of Jordan Elliott Raises Questions - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-22",
-          "country": "JO",
           "source": "TechAfrica News",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ3FQUTNjQ2hybEQweDBDQ0NrMmQ2M0dHSldfOXl2eXA5ZHM5dl96RC1vaUtGbjhOcHVwRXJCXzA2cGlSYUdCWUhsb3czOWQ5b2NKUkRKN3VCbjNkd2F1MUZyRjJOTDhWQ1RQSGV0MjNQNEhGSk1KblJKajVpSFJESVNtNGhaSmlYemZBRW1zblJzdw?oc=5",
           "originalTitle": "Orange Jordan Holds Regional Startup Networking Meetups Across Jordan - TechAfrica News",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-22",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaERQVXJrZFVncFdDbUZzc0ZBZEZYVVNWSFlUeko1STNKUVVON1FlMllaQ05fVUc3Q1Y4Q251MzBMMDNWMmc4QmU3d054Q0h4SkJZMUJFZXBYNUpTWGV4WXhCTDJ1SEdoQUtieGF4VGNLQkZpeFJHTFVDQ3oyLWZZd2RNOVU0bTdFNVlOZzcybjFhVGM?oc=5",
-          "originalTitle": "Can the Lions slow down Jordan Love, Packers? - Yahoo Sports",
           "title": "",
           "kind": "新闻"
         },
@@ -5028,24 +4980,6 @@
         {
           "date": "2026-10-20",
           "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa1FkN2hpbWZYbUltN05UbnYyMHlSRWlOWllkSUtVdDhIMTF5Y1ZHNkt1X09sdzRQYUt3YlFaSXlpUURPOWx3Y2tzTFVvckhMS0xYZXFIZWhFc3NFd2pRdEpqbTE3eWpuS3dUVTNWSDRONE9wN3lxcnNQU19TSHBFV0RGU0txQ3ZjLVp5Mw?oc=5",
-          "originalTitle": "Jordan Tyson Could Practice Wednesday But Not Play Sunday - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-20",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN01nVW45SVlDZFcwQmV1bEdsNWRZYWZ3SFlFcjM4WnFuTnlCdlZLOVFrUTNUZUQxaWJfWEpIZHMyN1JHN09UM09TR1NYSDZJWGxqNmZ3dUdyUXhhZHFfNW05Nkctd1VDVUhlb2lXRmpuTFFLb0RaNkVVZ0JLaEZfTG1pMUxMamxJOFlYekd3?oc=5",
-          "originalTitle": "Jordan Love Is Finally Elevating Everyone Around Him - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-20",
-          "country": "JO",
           "source": "FinancialContent",
           "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQWmwxSE9pNXlDdmMydjI1Y015Rk9sWG1JcEdlVzJHdU1zY3RISURnY0RNUkFfdnJYWmdVeWlTdm5JMG5PRmxzXzIwTi16dFVKdVlpbTZQdDRHNW5STUNLeUhxVnlmWUlUNXFWN0RFSXpLc2R4T1E1NTVnSHJQNjFfZTZzenV2RUdOTi16YzhSUmExU1VieklYdDM0dlJ1NDN5ZThMdXQ2Q1gzYTN6SWFmU1FkLWxlWlB2WkFqZC1ZaFdkRVpDWkJPZTdVbC0wcHhDd1E0d3NpRlJYRGE1Und4aUMyMmVBOTg2UWs5Q2VuU3cxTzJlUG03ZFFPazZnNWxHYjhQZFpna0ZuVU5VNDVUV0l6Qm1yQzduRDI1MW53?oc=5",
           "originalTitle": "Resecurity to Exhibit at SOFEX 2026 in Jordan, Showcasing Advanced Software-Defined Warfare and Cyber Threat Intelligence Capabilities - FinancialContent",
@@ -5174,15 +5108,6 @@
           "originalTitle": "وكالة الاستخبارات تُطيح بشبكة لتزييـ.ـف اللوحات المرورية وتـ.ـزوير السنويات وتلقي القبض على افرادها",
           "title": "",
           "kind": "社媒"
-        },
-        {
-          "date": "2026-10-17",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSQXg4UmVfZmhyVWVLNGtJN2lENFFiYWxvdUNOWUxPNWtRSzd6d0s1SlZsOHVFVTFkYVZZSGNERHdOc195TEtiUDdLT0JDRXNKQXBPUHFTc05PdXdwVDBQbElwckZLSTM4R2c?oc=5",
-          "originalTitle": "Find the card: Jordan - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
         },
         {
           "date": "2026-10-17",
@@ -5342,15 +5267,6 @@
           "originalTitle": "وزير الاتصالات السيد مصطفى سند يدعو كافة المؤسسات الحكومية والوزارات للتقديم على خدمة الاتصالات الفضائية وذلك عقب أطلاق",
           "title": "",
           "kind": "社媒"
-        },
-        {
-          "date": "2026-10-15",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KRXFFREVIM3pWSEJacDNyWnVKcTNxUFNTS3lvZ1RGZWwzRkpFUG1YNjB2WUZXQnN2Q3ozVnFoUFlsNk1tU3ptWTNmQ0ZHVVFGT0diMGRuRWpsbTFJOEVET0NKYndZaWNaSVY1Q1I3TXgtNkw2bXZXdA?oc=5",
-          "originalTitle": "Packers QB Jordan Love on Facing Cowboys - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
         },
         {
           "date": "2026-10-15",
@@ -5619,15 +5535,6 @@
         {
           "date": "2026-10-12",
           "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTJMMHVTSEk4SWlVSU1xdGxfRGJ1OFJpN2FlWEEyVlIzZHJJdFZhdmF5bFFNVWNYU1lVZDZSejg4eUl1dl9NaDhUODFGYTREa1RtWjZNYnV6a0VadlRRQmZ3QUYzLVN1WFlUZG1HNXgyajZUMEFGM3NRN3dGdWNyQThHT2hkdHUzVl9wU3FJZHM?oc=5",
-          "originalTitle": "Captain Jordan Staal Sidelined With Potential Injury - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-12",
-          "country": "JO",
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUpPalRsSzVmNGNrbmVGWTFpdnduX3pTcnFsRDRWZ0FJWXF3WFJORjFRX2Jtb3dEbk8tVWNVSl83c1FmUm9SLS1LVXBrZUVReVBIV0wzNlNOajh5TVlwNzBGOUhzam42SVp1MXNDUjd3WXhIMEtFLXk5VGZWOUdEaC1DTTU3ZXNMdERSRTc5emF0YUZjV1lGVkRLLWptQ0k1d2Qw?oc=5",
           "originalTitle": "Regulatory Body: Mobile Subscriptions at 8.4 Million, 5G Services Grow 121.6% - The Jordan News Agency - وكالة الانباء الاردنية",
@@ -5879,15 +5786,6 @@
           "source": "Fierce Network",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSTJIdkVVanZERlBVWUJtVDZXSEh6OGJ3WVU5c2VBY25lTnNpSzhNdUpkZGhDMVlENDhwZWowek9zdG5wXzlwR2E3Q0ROTDZESTI2cnQzQnZCMEpNQnM1LUFya3BoOEZ3MkFzNml2LXdxVnV3RENZMnZCVTlVZEtIQXl3UVNLLWZlMFg0eGpZN1BJTEtwcS13T3d3?oc=5",
           "originalTitle": "Ooredoo's OFN bets on fiber in Iraq to carry Gulf traffic into Europe - Fierce Network",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-07",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTVdJekF3ZkhpOGZpUDlMVkVzOGZfbzNTZkZ0WUg5ZDhTUFJSR3AxR0VfVUpQRTFWa2taVFZRakZlOWRSZXN0MEo1WV92NmZ1aVpEVnlOaGp4aVB0d2VFazh5d0NJZ3FqUUZMYWlmR1psai03OWg3Tk5VTWJLaEpXcUhpUGtkNmxZ?oc=5",
-          "originalTitle": "Mikal Bridges, Jordan Clarkson talk Knicks' title defense preparations - Yahoo Sports",
           "title": "",
           "kind": "新闻"
         },
@@ -6202,42 +6100,6 @@
         },
         {
           "date": "2026-10-04",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fNTZIMkxBMDRmMVFXQUdDRXJWalF6Um54Zll3cVlkcERTNWRYWGpqWURLUURZbWNQMUcwZWtUYjZ2aUx1eHhjeHVmZzh6RHR1S1FaWTVBelpLajZZYkk5c1k5RzBlelAxZDMzbjlndmd4dXhMVzlhaXhEX2U?oc=5",
-          "originalTitle": "Jordan Love's best plays from 2-TD game vs. Buccaneers Week 4 - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-04",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0ZCZXFsaHptdmpQeWt1VVdaY0NtRkxmT2dpMzJ5SnRaSktWZmRwaFpXVUdxQUt2azN4Wm1fVjhtSWlERW1tZU95VDU4SklzUzJCRFBMNkMzOGdIZDdRTm8weEVPeHFvRTM5TjdtOXlfM0N1LTVxT2dzd1ZnMWFMcEY1TzhOdw?oc=5",
-          "originalTitle": "Is Jordan Addison primed for a big fantasy performance in Week 4? - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-04",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQlR6OVhMUXE1amJfN2FqTlpsWjFrVUlTS25ydDVpUTRjQzhoUlNwRDRxTjdnVGM0bzNvTlZ2dUItMmhjUmI1LWVmamM3TnQtOWhuWUl1RDduRC1oRTNxTFB4Y1htVS1NQmtUUkkybHpDbDdFRUVPU2pXV2NRWUhpWGFhT1hwUQ?oc=5",
-          "originalTitle": "Jordan Binnington with a Goalie Save vs. Colorado Avalanche - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-04",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFRSaWFhOVNRRXNzZWQ2ejd5ZlljeU84Mnd4VXdPTGR5bUtJaVdZS1ZuekJlLXNBakg4VzhzeVE0UWlQZjN3OGtNakpTdDM4QWJLYjZBdmE4WXFMa2lpMG4wVV9UYXgxNTVHdzZjMFh5NFZBUHdLZ1FqYk9Wak4tTHBvRGN4ekd6?oc=5",
-          "originalTitle": "Michael Jordan kept wearing the same UNC shirt for 15 years: \"We washed it separately\" - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-04",
           "country": "LB",
           "source": "وردنا",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0xnSXpLV1BPVWROdkZGWW1fZUNlSzV4Vzk1Z2tsVGRzb0J4RnJaR3JWRDVuTUlLZGpQU19DTEFXV3RxT2huREZXWHZ3UGYtckQwNGtjc0NBbUk3MU5kM0RlVGdOakxSZ3FxVDBCUVNvdERQOG1zZ2h4VFJ3QXJIQlJld25ZNWFvd2dvMkszTUF6SkI1dmlmeVJuaHJHMVN4UkwxclUzUQ?oc=5",
@@ -6356,15 +6218,6 @@
         {
           "date": "2026-10-02",
           "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT0pnMjVwckFfMTV4VjVsNXd1bEdzOTBpZ244aV9meHBuT3ZYaFkwZHhEY3RRb2JkeXZ4aVVUNzl2a3lHSXpjYnA4ZnlhWkxSQ2FSSU83Tm52dEdnanNJWkxXc09wWTFnRnNBZ2xjWG1NV3RET0p6SlBWTUtCT1p3Mw?oc=5",
-          "originalTitle": "Mike D’Antoni’s Devin Booker, Jordan Ott take will excite Suns fans - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-02",
-          "country": "JO",
           "source": "polygon.com",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX0JTUVFSWWE5V0wwR2k1b3dVeFlYRDI0TTQwamZTbmdHa1JvRWFOZGpsREY4ei1zemJCVFpTZUZYckx2bVJadGhoRmk3UW9Wc1l5a1NLd0lHQ2E1amNZTUM3S2xJaXI1V1NXT0lLeFl1Smo0dVlaZ2FLMVpRYlprQmFRRk9jSG9RYVM5WEgwMm00aVY5?oc=5",
           "originalTitle": "Evil Dead and Get Out Directors Will Bring Another Internet Horror Sensation to the Big Screen - polygon.com",
@@ -6417,15 +6270,6 @@
           "originalTitle": "IBM · 8-K",
           "title": "IBM：重大事项报告（表格 8-K）",
           "kind": "官方披露"
-        },
-        {
-          "date": "2026-10-01",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcG1mazNXQnNuaVJvX2VfSm9mUGhqUnktUjFva09sN1NZZnlyQmowV3BONnU4ckp5S3ZfSndpdFFIdDFwWXViQnNiU2JUMGdmNFdsSVFGb19lcVFjVjg5NjBld1d2dV82T2cwemNrTk5HVVBuNndHZHNtakFISm1jdw?oc=5",
-          "originalTitle": "Why things could get worse for Jordan Love in fantasy - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
         }
       ],
       "observations": [
@@ -6550,15 +6394,6 @@
         },
         {
           "date": "2026-09-29",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNENYNExsTFF5N2MtZHBuVEdBM1d1WGhjdm5tUmtJNzNtR2xxMkxrMkEzWUVCVE9FeEVzWVJESWtIOTVVQjlkZGFpSHNwM3FpX3kyLUlaaERMWlJ5NGlzLU1RLUpLRnp6UHRPNS1lR2RId2FaM3VWTl96dG41VExvcjZBS241OThHY3NoQndlWng?oc=5",
-          "originalTitle": "NFL analysts' confidence in Packers' Jordan Love is 'falling fast' - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-29",
           "country": "LB",
           "source": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmZVpYS1piUl83bUtjT3pISkl6Q1BEZFloTTV4cHR2Zm9yVEwwN0Uta1hVTHFfMEhYb0tSY0VQQjZHSzVic3ZVNUtSUGNsaWhrZzBF?oc=5",
@@ -6652,15 +6487,6 @@
         {
           "date": "2026-09-28",
           "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVktoWFZSbkZNNU9kLWxfdmNlbnk3dk84MDlrdGJ5Z0dhc0tJRjJFRE51OUVtZUhWZnVCSmdOcFlTYXpzRTZRVWs4VUhWdU45SlBuYV9oYzhGd1ZLVmJhSjNrY3FyVTJtaEt0N2lOc1gwekFTSkF0eTZVY3AxZ0dybko5SDdGaXRyX1dBTGlkLVlUMHRrN21sUk9xR0FSbFpyYm5lODd4aFMtdUI4aS1YcnVoZ3VYcHktZWc?oc=5",
-          "originalTitle": "Jordan Addison is the Vikings fantasy outlet outside of Justin Jefferson - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-28",
-          "country": "JO",
           "source": "Mitchell Now",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUWhKLTFGYzhjM0ZydERWMjlKQzRGcThpeDhiSTNPYXQtTGVMUDRYNTYzZkRSRlRsUHN2MVRCTldQZ0d5SEpXUzE1OU9CMk80M0ZmN3VzSHRkZGh4VjdHLV9uU01QSVR3ZzIyOFg0VDM5RHRxT1Y1VDhTVXJwTnV3MDBJQnc0TWtwMmZPZkIxeXBfRkRJN0tYU2dGeGFRUFFtdElLb1VBdlh0d2hWNjVuVUVBU3E3WU5hNzJDUmNIUmVSQzNtZi1B?oc=5",
           "originalTitle": "Mayor’s Update: Mitchell Cybersecurity Investigation Finds Small Number of Employees Affected - Mitchell Now",
@@ -6747,15 +6573,6 @@
         },
         {
           "date": "2026-09-26",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVmliMVNnN2JkS1dQelNXd05mN180WXktdkVyMVdFMjhQR05DZDVkMDQ3akxKaG9HVUtlSktMRnhnMGpMWVNTSzN3ZmdraHhVRTIzbnZDTDU2UElMckdHX3FzejJEQTJmcjVjZEtYWVI0bVMzRDhRTUxaTkpRcjVpcw?oc=5",
-          "originalTitle": "Jordan Walker's solo home run (29) - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-26",
           "country": "LB",
           "source": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tdl9uM3hEUXBuT053OTJOZmFxQTBRMk9oUXVFRHpieVFYQmhPTXVSZW5Vc1oxaE1GSEU0WGpsb2xrTU92RlkzRU5pMVlxcndJNlFN?oc=5",
@@ -6800,15 +6617,6 @@
           "source": "Broadband Breakfast",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRbTRFZWM1bFplQUhDYVViZmFFRGhOMXlxTlpQODNsU3J6MDZYN1dVZ25IaFlWbGFKUV9UYkJGaUFCRUJiamhEVEFVWFVUdkk1SDFwOWRTazMxNzdQdVdqbkV0OGJoUHRxLWNYRUlnd3R4THplbmNmUURB?oc=5",
           "originalTitle": "Time for New Telecom Act, Panelists Say - Broadband Breakfast",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-25",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VaTlQYlBWb01uci1jcXVMa1RMVE5GX3RHWWtyYThuV1k4V2xJcmlsWG4waktOZmxZdEZLMEszRkRrZHBzMmxrc05mY1FESU5ESlB1MjdCYWVCTW1BOUR6Y0FqQl9mSU5iekFKZVBEZGFMY2IxZk5mSTBBcVJKQQ?oc=5",
-          "originalTitle": "Jordan Love's Stat Line Hid Three Turnover-Worthy Plays - Yahoo Sports",
           "title": "",
           "kind": "新闻"
         }
@@ -7030,5 +6838,253 @@
         }
       ]
     }
+  },
+  "currentFocus": {
+    "issue": "2026-W52",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "asOf": "2026-12-22",
+    "highlights": [
+      {
+        "date": "2026-12-22",
+        "country": "LB",
+        "source": "黎巴嫩部长会议官网·通信部",
+        "url": "https://pcm.gov.lb/government-news/45225/",
+        "originalTitle": "وزارة الاتصالات | افتتاح مركز عمليات شبكة «ألفا» (NOC) المدعوم بالذكاء الاصطناعي",
+        "title": "Alfa 启用 AI 网络运营中心，通信部长提出明年启动5G扩展投资",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "运营商与网络",
+          "facts": "通信部长夏尔·哈吉出席 Alfa 人工智能网络运营中心启用仪式，强调从故障响应转向预测性维护。他表示计划在2027年启动5G投资并尽快推出扩展招标，5G将作为4G的延伸；暂无具体采购文件。",
+          "impact": "运营商对网络质量、拥塞管理和预测性维护的要求正在提高。可关注智能运维、网络自动化、IP承载以及无线容量扩容的实际技术要求。",
+          "outlook": "如扩容招标按部长表态推进，网络升级需求将更清晰；预算、覆盖城市和正式招标时间仍未确认。",
+          "watch": "跟踪通信部与 Alfa、touch 发布的正式招标、覆盖区域、预算批准及性能指标。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "运营商"
+      },
+      {
+        "date": "2026-12-21",
+        "country": "LB",
+        "source": "黎巴嫩部长会议官网·通信部",
+        "url": "https://pcm.gov.lb/government-news/45220/",
+        "originalTitle": "وزارة الاتصالات | توقيع اتفاقية بين لبنان وسوريا لتوفير تجوال بيانات بأسعار مخفّضة",
+        "title": "黎巴嫩 touch 与叙利亚 Syriatel 签署低价数据漫游合作协议",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "运营商与网络",
+          "facts": "在两国通信部门支持下，touch 与 Syriatel 签署合作协议，为在黎巴嫩的叙利亚用户提供价格较低的数据漫游套餐。官方消息未公布具体资费、流量或基础设施采购。",
+          "impact": "跨境漫游套餐可能带动计费、漫游结算、策略控制及数据网络保障需求，但签署业务协议不等于设备订单。",
+          "outlook": "若套餐正式推出并有实际用户增长，运营商可能需要优化跨境业务容量及计费流程。",
+          "watch": "跟踪正式套餐、商用日期、用户使用量及运营商后续网络投资计划。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "运营商"
+      },
+      {
+        "date": "2026-12-21",
+        "country": "LB",
+        "source": "SMEX 行业调查",
+        "url": "https://smex.org/lebanons-internet-map-how-are-expansion-priorities-set/",
+        "originalTitle": "Lebanon’s Internet Map… How Are Expansion Priorities Set?",
+        "title": "黎巴嫩固网与5G扩展优先级：SMEX 调查关注体验差异与覆盖公平性",
+        "kind": "新闻",
+        "analysis": {
+          "sector": "运营商与网络",
+          "facts": "SMEX 的调查指出不同区域5G用户体验不均；据其采访的通信部人士，首期覆盖考虑人口、需求和固网缺口，未来扩展仍取决于政府安排及投资。调查还强调光纤仍是网络基础。",
+          "impact": "若运营商后续扩容，用户实际体验、传输回程能力与站点供电可能比单一覆盖指标更重要。可以针对 Alfa、touch 与 Ogero 分别核对无线优化、光传输和数字能源需求，避免把全国覆盖规划等同已获资金。",
+          "outlook": "2027 年重点城市覆盖能否按计划扩展，有赖财政与实施条件。若新城市清单和部署计划公布，可评估 RAN、光纤与站点改造的组合空间；当前没有新增招标证据。",
+          "watch": "跟踪通信部和 TRA 官方部署地图、监管文件、运营商正式扩容与采购公告；区分现有捐赠站点和未来新采购。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "运营商"
+      },
+      {
+        "date": "2026-12-21",
+        "country": "JO",
+        "source": "Partex.AI 公司公告",
+        "url": "https://partex.ai/newsroom/partex-ai-acquires-altibbi",
+        "originalTitle": "Partex.AI acquires Altibbi, MENA's largest digital health platform",
+        "title": "德国生命科学AI企业 Partex.AI 收购约旦数字医疗平台 Altibbi",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "行业数字化",
+          "facts": "Partex.AI 发布收购 Altibbi 的公告，计划结合生命科学 AI 能力和 Altibbi 的阿语医疗咨询平台。公告未披露交易金额、算力采购规模或本地技术供应商。",
+          "impact": "阿语垂直医疗平台结合行业 AI，可能推动安全推理环境、医疗数据治理、访问控制与运营连续性需求。约旦医疗及云服务客户可关注其合规部署路径，不能据此认定平台将在约旦建设新数据中心。",
+          "outlook": "未来一至两个季度若产品发布、更大范围的医疗机构接入或本地基础设施扩容计划落地，相关云、网络与存储需求才更清晰；并购本身不等于ICT设备采购。",
+          "watch": "跟踪产品整合路线、数据托管地域、医院及保险机构合作和合规文件；具体验证是否有公开技术采购。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "ICT与行业"
+      },
+      {
+        "date": "2026-12-21",
+        "country": "IQ",
+        "source": "伊拉克通信部（NINA 转述）",
+        "url": "https://ninanews.com/website/News/Details?key=1332520",
+        "originalTitle": "وزير الاتصالات يطلق خدمة تفعيل نقاط تبادل الانترنت الـ(IXP)",
+        "title": "伊拉克通信部宣布启用互联网交换点（IXP）服务，推动境内流量本地化",
+        "kind": "新闻",
+        "analysis": {
+          "sector": "运营商与网络",
+          "facts": "伊拉克通信部长宣布启用 IXP 服务。通信部称其目的为促进国内数据交换、流量本地化和本地网络容量利用；未披露设备、预算或参与网络名单。",
+          "impact": "若更多运营商和 ISP 开展本地互联，城域交换、IP 承载、网络可观测性及 CDN、内容本地托管可能形成协同需求。可与运营商、ITPC 和数据中心客户讨论实际接入架构，而非直接推断有新增设备订单。",
+          "outlook": "未来一至三个月关注是否新增互联参与方、交换流量是否实际增长，以及接入规则是否公开；如保持现有规模，新增基础设施需求可能有限。此公告不证明伊拉克首次部署 IXP。",
+          "watch": "核对通信部后续技术公告、IXP 参与网络及公开流量统计；确认可采购范围和预算后再进入机会评估。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "运营商"
+      },
+      {
+        "date": "2026-12-21",
+        "country": "IQ",
+        "source": "伊拉克规划部",
+        "url": "https://mop.gov.iq/archives/41312",
+        "originalTitle": "وزارة التخطيط تعقدُ اجتماعاً مع السفارة البريطانية لبحث تعزيز التعاون المشترك بين الجانبين",
+        "title": "伊拉克规划部与英国使馆讨论国际融资项目合作",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "宏观与营商",
+          "facts": "规划部与英国使馆代表讨论通过国际融资机构支持伊拉克项目，包括英国出口信贷机构；双方探讨政府受益机构提出项目的纳入要求与后续协调。会议未公布项目清单或批准金额。",
+          "impact": "国际融资可能为政府基础设施项目提供资金路径，需关注受益部委的项目优先级和融资附带条件。",
+          "outlook": "若双方后续公布融资获批项目及执行时间，才能评估ICT配套空间。现阶段属于合作讨论。",
+          "watch": "核对后续政府项目清单、英国出口融资正式公告及采购方式。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "经济"
+      },
+      {
+        "date": "2026-12-21",
+        "country": "IQ",
+        "source": "伊拉克中央银行 CBI",
+        "url": "https://cbi.iq/news/view/3433",
+        "originalTitle": "المنصة الرقمية لكتب الكفاءة المالية وخطط التمويل",
+        "title": "伊拉克央行完成融资计划数字平台与安全电子文书系统的对接",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "金融与金融科技",
+          "facts": "伊拉克央行公告称，财务能力文书与融资计划数字平台已经完成与电子安全文书系统的集成。公告本身没有披露供应商、金额或银行端强制上线时间。",
+          "impact": "数字文书的可信流转对系统互联、身份认证、加密、审计留痕与业务连续性提出需求。对于银行ICT，应先了解央行接口和合规要求，再评估网络安全、存储与灾备等组合方案的适用性。",
+          "outlook": "如果后续监管文件要求商业银行接入，未来一至两个季度可能出现接口改造或安全验证需求；未见实施范围前不能将其视为已确认采购。",
+          "watch": "关注央行正式通函、接口标准、银行端实施时间与验收要求；与银行客户核对存量系统及合规缺口。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "经济"
+      },
+      {
+        "date": "2026-12-22",
+        "country": "IQ",
+        "source": "伊拉克司法部（NINA 转述）",
+        "url": "https://ninanews.com/website/News/Details?Key=1332630",
+        "originalTitle": "دائرة الكتاب العدول تعلن إطلاق نظام الباركود (QR) التلقائي ضمن المعاملات الصادرة من دوائرها المؤتمتة",
+        "title": "伊拉克司法部公证部门启用自动二维码，强化电子公证文书核验",
+        "kind": "新闻",
+        "analysis": {
+          "sector": "政务与监管",
+          "facts": "伊拉克司法部公证部门宣布，在已经实现电子自动化的公证办公室签发的业务文书中启用自动生成的 QR 码，便于验证文书真实性和完整性；未披露系统供应商或预算。",
+          "impact": "公证文书数字化与防伪验证是政务可信服务的具体应用。随着跨部门查询和文书电子化范围扩大，安全身份管理、政务云承载、数据备份和系统集成可能成为配套议题。",
+          "outlook": "未来一至两个季度重点观察应用是否扩展至更多公证办公室及其他司法业务。若出现统一验证接口或跨机关共享标准，再研判新增信息化需求。当前仅确认已自动化办公点启用该功能。",
+          "watch": "跟踪司法部后续覆盖范围、验证流程和技术标准；核对相关采购是否独立发布，不将功能上线等同新招标。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "政治"
+      },
+      {
+        "date": "2026-12-22",
+        "country": "GLOBAL",
+        "source": "中兴通讯",
+        "url": "https://www.zte.com.cn/global/about/news/zte-recognized-as-5g-a-leader-in-the-gartner-mq.html",
+        "originalTitle": "ZTE Recognized as 5G-A Leader in the Gartner® MQ™ 2026-12-22",
+        "title": "中兴披露获列 Gartner 2026 年运营商 5G-A 网络基础设施领导者",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "友商与全球科技",
+          "facts": "中兴在12月22日的英文新闻稿称，Gartner 12月7日发布的运营商5G-A网络基础设施评价将其列入领导者象限。报告涉及无线接入、核心网和服务等能力；此处依据中兴披露，并非独立验证排名。",
+          "impact": "该披露可能用于运营商售前竞争，应准备可验证的无线与核心网性能、演进路径和交付能力对比，避免用厂商宣传替代项目证据。",
+          "outlook": "若客户将该报告纳入供应商评估，竞争将更重视端到端方案及演进能力；目前没有三国项目授标信息。",
+          "watch": "关注三国运营商技术规范、供应商短名单和独立测评，而非将 Gartner 象限直接等同于市场份额。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "友商"
+      },
+      {
+        "date": "2026-12-22",
+        "country": "LB",
+        "source": "黎巴嫩总理办公室",
+        "url": "https://pcm.gov.lb/news/45272/",
+        "originalTitle": "الرئيس سلام يتلقى اتصالا من الرئيس الفرنسي إيمانويل ماكرون",
+        "title": "黎巴嫩总理与法国总统通话，提出社会项目和南部早期恢复需求",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "政务与监管",
+          "facts": "总理纳瓦夫·萨拉姆与法国总统马克龙通话，强调政府社会项目、南部早期恢复及公共安全支持是优先事项，并希望延续此前巴黎会议后续工作。公告未报告具体核准融资包。",
+          "impact": "重建及公共服务连续性可能影响当地政府和关键基础设施ICT投入节奏，需要分辨正式承诺、拨款和实际采购。",
+          "outlook": "若国际支持进一步形成拨款与项目执行清单，南部公共服务恢复可能逐步带动连接与基础设施需求。",
+          "watch": "关注政府及法国官方后续项目文件、拨款和范围；未核准项目不列为订单。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "政治"
+      },
+      {
+        "date": "2026-12-22",
+        "country": "LB",
+        "source": "黎巴嫩部长会议官网·工业部",
+        "url": "https://pcm.gov.lb/government-news/45257/",
+        "originalTitle": "وزارة الصناعة | خطة استجابة صناعية لأزمة النفايات: تحويل النفايات إلى مواد أولية للقطاعين الصناعي والزراعي",
+        "title": "黎巴嫩工业部提出循环经济及废弃物处理计划",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "行业数字化",
+          "facts": "工业部提出源头分类、地方政府参与、现有分拣设施恢复及可持续资金安排，并建议通过 WhatsApp 提供多语言分类与收集时间指引。该措施为工业部方案，尚未披露ICT采购。",
+          "impact": "若城市公共服务数字化落地，可能涉及居民通知、数据平台和设施运营管理，但应先确认地方执行主体和资金来源。",
+          "outlook": "只有在地方政府形成执行方案并安排预算后，才可能产生相关数字平台实施需求。",
+          "watch": "关注地方政府实施文件、现有设施改造计划及资金到位。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "经济"
+      },
+      {
+        "date": "2026-12-21",
+        "country": "IQ",
+        "source": "伊拉克中央银行 CBI",
+        "url": "https://cbi.iq/news/view/3432",
+        "originalTitle": "اختتام برنامج تدريبي لمكافحة غسل الأموال وتمويل الإرهاب",
+        "title": "伊拉克央行公布反洗钱及金融合规培训结业",
+        "kind": "官方披露",
+        "analysis": {
+          "sector": "金融与金融科技",
+          "facts": "央行银行研究中心12月21日发布消息，12月13至15日举办的培训覆盖银行和央行合规、审计、风控人员，涉及客户尽职调查、可疑交易识别、风险评估和报告流程。这是培训活动，不是新规则发布。",
+          "impact": "银行合规能力提升可能使风险控制、交易监测和数据治理受到更多关注；培训本身没有确认技术采购。",
+          "outlook": "如果央行后续出台更具体的合规技术要求，金融机构可能推进流程或系统完善。",
+          "watch": "核对央行正式通知、金融机构风险管理要求以及客户技术项目立项。",
+          "basis": "来源正文",
+          "origin": "编辑核验研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "经济"
+      }
+    ]
   }
 }

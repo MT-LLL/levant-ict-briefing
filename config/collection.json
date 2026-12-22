@@ -5,15 +5,72 @@
   "article_fetch_limit": 40,
   "article_max_chars": 1500,
   "news_queries": [
-    { "country": "iq", "q": "Iraq telecom OR 5G OR internet OR cybersecurity OR \"digital transformation\"" },
-    { "country": "iq", "q": "Iraq \"ministry of communications\" OR CMC OR ITPC" },
-    { "country": "jo", "q": "Jordan telecom OR 5G OR internet OR cybersecurity OR \"digital transformation\"" },
-    { "country": "jo", "q": "Jordan TRC OR \"ministry of digital economy\" OR MODEE" },
-    { "country": "lb", "q": "Lebanon telecom OR internet OR cybersecurity OR \"digital transformation\"" },
-    { "country": "lb", "q": "Lebanon Ogero OR Touch OR Alfa OR \"ministry of telecommunications\"" },
-    { "country": "iq", "q": "العراق اتصالات OR انترنت OR الجيل الخامس" },
-    { "country": "jo", "q": "الأردن اتصالات OR انترنت OR الجيل الخامس" },
-    { "country": "lb", "q": "لبنان اتصالات OR انترنت OR أوجيرو" }
+    {
+      "country": "iq",
+      "q": "Iraq telecom OR 5G OR internet OR cybersecurity OR \"digital transformation\""
+    },
+    {
+      "country": "iq",
+      "q": "Iraq \"ministry of communications\" OR CMC OR ITPC"
+    },
+    {
+      "country": "jo",
+      "q": "Jordan telecom OR 5G OR internet OR cybersecurity OR \"digital transformation\""
+    },
+    {
+      "country": "jo",
+      "q": "Jordan TRC OR \"ministry of digital economy\" OR MODEE"
+    },
+    {
+      "country": "lb",
+      "q": "Lebanon telecom OR internet OR cybersecurity OR \"digital transformation\""
+    },
+    {
+      "country": "lb",
+      "q": "Lebanon Ogero OR Touch OR Alfa OR \"ministry of telecommunications\""
+    },
+    {
+      "country": "iq",
+      "q": "العراق اتصالات OR انترنت OR الجيل الخامس"
+    },
+    {
+      "country": "jo",
+      "q": "الأردن اتصالات OR انترنت OR الجيل الخامس"
+    },
+    {
+      "country": "lb",
+      "q": "لبنان اتصالات OR انترنت OR أوجيرو"
+    },
+    {
+      "country": "iq",
+      "q": "Iraq (cabinet OR parliament OR budget OR economy OR investment OR oil OR trade OR fiscal OR central bank)",
+      "max_items": 8
+    },
+    {
+      "country": "iq",
+      "q": "العراق (الحكومة OR البرلمان OR الموازنة OR الاقتصاد OR الاستثمار OR التجارة OR النفط OR البنك المركزي)",
+      "max_items": 8
+    },
+    {
+      "country": "jo",
+      "q": "Jordan (cabinet OR parliament OR budget OR economy OR investment OR oil OR trade OR fiscal OR central bank)",
+      "max_items": 8
+    },
+    {
+      "country": "jo",
+      "q": "الأردن (الحكومة OR البرلمان OR الموازنة OR الاقتصاد OR الاستثمار OR التجارة OR النفط OR البنك المركزي)",
+      "max_items": 8
+    },
+    {
+      "country": "lb",
+      "q": "Lebanon (cabinet OR parliament OR budget OR economy OR investment OR oil OR trade OR fiscal OR central bank)",
+      "max_items": 8
+    },
+    {
+      "country": "lb",
+      "q": "لبنان (الحكومة OR البرلمان OR الموازنة OR الاقتصاد OR الاستثمار OR التجارة OR النفط OR البنك المركزي)",
+      "max_items": 8
+    }
   ],
   "telegram": {
     "enabled": true,

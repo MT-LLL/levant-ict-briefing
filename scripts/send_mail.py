@@ -80,6 +80,10 @@ def build_email_html(issue, online_url, has_preview, report):
         if a:
             labels={"facts":"新闻事实","impact":"对我们的启示","outlook":"趋势预判","watch":"跟踪建议"}
             details=f'<table {table} bgcolor="#f0f7fa" style="margin-top:7px;border-left:3px solid #278098;"><tr><td style="padding:9px 12px;{body}"><span style="{small_style}">{esc(a.get("sector"))} · {esc(a.get("origin"))} · 依据：{esc(a.get("basis"))}</span>'+''.join(f'<p style="margin:6px 0;"><b>{label}：</b>{esc(a.get(key))}</p>' for key,label in labels.items())+'</td></tr></table>'
+        if not a:
+            source_analysis=row.get("analysis") or {}
+            source_summary=row.get("summaryZh") or (source_analysis.get("facts") if source_analysis.get("basis")=="来源正文" else "")
+            if source_summary:details=f'<p style="margin:6px 0;">{esc(source_summary)}</p>'
         return f'<li style="margin:9px 0;{body}"><b>{esc(row.get("title", ""))}</b><br><span style="{small_style}">{metadata} · {link(row.get("url"), "原文")}</span>{details}</li>'
     def ul(items, empty="暂无经中文化的该日新闻；不代表没有事件。"):
         return f'<ul style="padding-left:22px;margin:9px 0 0;{body}">{items or f"<li>{esc(empty)}</li>"}</ul>'
@@ -89,14 +93,15 @@ def build_email_html(issue, online_url, has_preview, report):
         ident = f' id="{esc(section_id)}"' if section_id else ""
         return f'<tr><td style="padding:0 0 16px;"><table {table} bgcolor="#ffffff" style="border:1px solid #dfe8f3;border-radius:12px;"><tr><td{ident} style="padding:20px;{body}">{content}</td></tr></table></td></tr>'
     summary = ul("".join(f'<li style="margin:9px 0;">{esc(s)}</li>' for s in report["summary"]), "暂无本期总结。")
-    highlights = ul("".join(news(r,False) for r in report["highlights"]), "暂无关键动态。")
+    featured={r["url"] for r in report["highlights"]}
+    highlights = ul("".join(news(r) for r in report["highlights"]), "暂无关键动态。")
     nav = " &nbsp; ".join(f'<a href="{online}#day{i}" style="display:inline-block;background:#e5effa;padding:6px 12px;margin:4px;color:#185fa5;text-decoration:none;border-radius:8px;">{esc(d["date"][5:])}</a>' for i,d in enumerate(days))
     sections = section(heading("本期总结")+summary+'<div style="padding-top:18px;">'+heading("关键动态及来源",18,3)+highlights+'</div>'+f'<div style="padding-top:12px;">{nav}</div>')
     for i,d in enumerate(days):
         count = f'中文动态 {len(d["items"])} 条 · 待译 {d.get("pending",0)} 条'
         title = f'{d["date"]} · 周{weekdays[i]}'
         # Every item is included in the message body, not just three headlines.
-        sections += section(heading(title)+f'<p style="margin:0 0 12px;{body}">{count}</p>'+heading("新闻与信息",18,3)+ul("".join(news(row) for row in d["items"])), f"day{i}")
+        sections += section(heading(title)+f'<p style="margin:0 0 12px;{body}">{count}</p>'+heading("新闻与信息",18,3)+ul("".join(news(row,row.get("url") not in featured) for row in d["items"])), f"day{i}")
     # Outlook and other clients do not reliably support collapsible details.
     # Keep data below all news, with a direct link to the original folded appendix.
     sections += section(heading("日度数据附录",18,2)+f'<p style="margin:0;{body}">官方汇率、油气价格与巡检快照已统一放在原版周报底部，默认折叠。 <a href="{online}#daily-data" style="{link_style}">打开日度数据附录 →</a></p>')

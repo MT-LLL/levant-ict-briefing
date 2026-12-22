@@ -145,13 +145,46 @@ if __name__=="__main__":unittest.main()
 class AnalysisStarterTests(unittest.TestCase):
     def test_seed_has_all_three_markets_and_dated_source(self):
         seeds=json.loads((ROOT/"config/daily-editorial-seed.json").read_text())
-        self.assertEqual({r["country"] for r in seeds},{"IQ","JO","LB"})
+        self.assertEqual({r["country"] for r in seeds},{"IQ","JO","LB","GLOBAL"})
         doc={"days":{}}
         for r in seeds:
             self.assertTrue(w.safe_url(r["url"]))
             self.assertTrue(w.normalize(r["analysis"],"来源正文","编辑核验研判"))
             doc["days"].setdefault(r["date"],{"items":[]})["items"].append(r)
         rep=w.make_report(doc,date(2026,12,28))
-        self.assertEqual(rep["stats"]["news"],5)
+        self.assertEqual(rep["stats"]["news"],len(seeds))
         self.assertEqual(len(rep["days"]),7)
         self.assertTrue(any("重点趋势预判" in line for line in rep["summary"]))
+
+
+class FocusTests(unittest.TestCase):
+    def test_current_and_closed_week_remain_separate_and_rank_all_days(self):
+        from weekly_focus import current_focus
+        rows=[{**row("2026-12-21",f"运营商网络升级项目{i}"),"url":f"https://example.org/upgrade/{i}"} for i in range(17)]
+        days={"2026-12-20":{"items":[row("2026-12-20","旧一期新闻")]},"2026-12-21":{"items":rows},"2026-12-22":{"items":[{**row("2026-12-22","政府批准经济预算"),"url":"https://example.org/budget"}]},"2026-12-27":{"items":[row("2026-12-27","未来日期")]} }
+        focus=current_focus(days,date(2026,12,22))
+        self.assertEqual(focus["issue"],"2026-W52")
+        self.assertEqual(len(focus["highlights"]),12)
+        self.assertIn("政府批准经济预算",[r["title"] for r in focus["highlights"]])
+        self.assertTrue(all("2026-12-21"<=r["date"]<="2026-12-22" for r in focus["highlights"]))
+        final=w.make_report({"days":days},date(2026,12,28))
+        self.assertTrue(all("2026-12-21"<=r["date"]<="2026-12-27" for r in final["highlights"]))
+        self.assertEqual(len(final["highlights"]),12)
+        self.assertEqual(current_focus(days,date(2026,12,28))["highlights"],[])
+    def test_duplicate_titles_and_routine_not_selected(self):
+        from weekly_focus import ranked
+        a=row("2026-12-21","运营商网络升级")
+        b={**a,"url":"https://example.org/duplicate"}
+        c={**a,"title":"央行表彰退休人员","url":"https://example.org/routine"}
+        self.assertEqual(len(ranked([a,b,c])),1)
+
+    def test_available_body_translation_validated_and_scoped(self):
+        from editorial_analysis import translate_source_summaries
+        r=row("2026-12-22","政府推出银行改革方案")
+        r["originalTitle"]="Iraq government announced banking reform"
+        body="The government announced banking reform, including consultation with banks. It did not publish a budget or contract."
+        rows={r["date"]:{"items":[r]}}
+        with patch.dict("os.environ",{"LLM_API_KEY":"fake","LLM_BASE_URL":"https://api.moonshot.cn/v1"}):
+            translate_source_summaries(rows,date(2026,12,23),body_by_url={r["url"]:body},client=lambda p,*_:[{"id":p[0]["id"],"summaryZh":"政府与银行沟通改革方案，未发布预算金额或合同。"}])
+        self.assertIn("未发布预算",r["summaryZh"])
+        self.assertNotIn("analysis",r)

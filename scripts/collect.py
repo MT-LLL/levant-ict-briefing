@@ -16,9 +16,10 @@ import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from concurrent.futures import ThreadPoolExecutor
 from html import unescape
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 import feedparser
 import requests
@@ -38,7 +39,10 @@ def load_json(path):
 def google_news_rss(query, days, max_items):
     """Google News RSS 检索，返回标准化条目。"""
     url = f"https://news.google.com/rss/search?q={quote(query + f' when:{days}d')}&hl=en-US&gl=US&ceid=US:en"
-    feed = feedparser.parse(url)
+    response=requests.get(url,headers=UA,timeout=12)
+    response.raise_for_status()
+    feed = feedparser.parse(response.content)
+    if feed.bozo and not feed.entries:raise ValueError("invalid RSS payload")
     items = []
     for entry in feed.entries[:max_items]:
         published = None
@@ -167,20 +171,43 @@ def main():
 
     all_items, health = [], []
 
+    # Official Lebanon cabinet feed, retaining first-party article excerpts as
+    # model evidence (not re-publishing the Arabic body).
+    label="official:pcm.gov.lb"
+    try:
+        response=requests.get("https://pcm.gov.lb/feed/",headers=UA,timeout=12)
+        response.raise_for_status()
+        if urlsplit(response.url).hostname not in ("pcm.gov.lb","www.pcm.gov.lb"):raise ValueError("unexpected feed host")
+        feed=feedparser.parse(response.content)
+        official=[]
+        for entry in feed.entries[:40]:
+            if not getattr(entry,"published_parsed",None):continue
+            link=entry.get("link","")
+            if urlsplit(link).hostname not in ("pcm.gov.lb","www.pcm.gov.lb"):continue
+            title=unescape(entry.get("title","")).strip()
+            content=BeautifulSoup(entry.get("summary",""),"lxml").get_text(" ",strip=True)
+            published=datetime(*entry.published_parsed[:6],tzinfo=timezone.utc).isoformat()
+            if title:official.append({"platform":"Official","source":"黎巴嫩部长会议官网","country":"lb","title":title,"text":content[:1800],"url":link,"date":published})
+        if not feed.entries:raise ValueError("empty feed, not verified zero")
+        all_items.extend(official)
+        health.append({"source":label,"status":"ok","count":len(official)})
+    except Exception as e:
+        health.append({"source":label,"status":"error","error":str(e)})
+
     # 1) Google News RSS
-    for q in cfg.get("news_queries", []):
+    def collect_query(q):
         label = f"news:{q['country']}:{q['q'][:40]}"
         try:
-            items = google_news_rss(q["q"], days, max_items)
+            items = google_news_rss(q["q"], days, q.get("max_items",max_items))
             for it in items:
                 it["country"] = q["country"]
-            all_items.extend(items)
-            health.append({"source": label, "status": "ok", "count": len(items)})
-            print(f"[ok] {label} -> {len(items)} 条")
-        except Exception as e:  # noqa: BLE001
-            health.append({"source": label, "status": "error", "error": str(e)})
-            print(f"[fail] {label}: {e}", file=sys.stderr)
-        time.sleep(1)
+            return items,{"source":label,"status":"ok","count":len(items)}
+        except Exception as e:
+            return [],{"source":label,"status":"error","error":str(e)}
+    with ThreadPoolExecutor(max_workers=3) as executor:
+        for items, result in executor.map(collect_query,cfg.get("news_queries",[])):
+            all_items.extend(items);health.append(result)
+            print(f"[{result['status']}] {result['source']} → {len(items)} 条")
 
     # 2) Telegram 公开频道
     if cfg.get("telegram", {}).get("enabled", True):

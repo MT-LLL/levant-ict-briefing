@@ -44,7 +44,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div className="page-title">伊拉克代表处 ICT 周报</div>
           <div className="top-meta">李辉 00621351 · MSSD AI团队</div>
         </div>
-        <div className="top-actions"><span className="chip">{report.issue.replace("-", "—")}</span><span className="chip">简报日期 {report.generated}</span></div>
+        <div className="top-actions">{page==="briefings"?<span className="chip">本周滚动 · 每日更新</span>:<><span className="chip">{report.issue.replace("-", "—")}</span><span className="chip">简报日期 {report.generated}</span></>}</div>
       </div>
       <div className="topbar-nav">
         <Navigation/>
