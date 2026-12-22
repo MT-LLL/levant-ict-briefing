@@ -1,7 +1,217 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T17:37:24+03:00",
+  "updatedAt": "2026-12-22T15:35:33+03:00",
   "days": {
+    "2026-12-22": {
+      "items": [
+        {
+          "date": "2026-12-22",
+          "country": "GLOBAL",
+          "source": "中兴通讯",
+          "url": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/global/about/news/zte-recognized-as-5g-a-leader-in-the-gartner-mq.html",
+          "originalTitle": "ZTE Recognized as 5G-A Leader in the Gartner® MQ™ 2026-12-22",
+          "title": "中兴在Gartner® MQ™中被评为5G-A领导者",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3434",
+          "originalTitle": "البنك المركزي يحتفي بموظفيه المحالين إلى التقاعد تقديراً لمسيرتهم المهنية",
+          "title": "中央银行表彰退休员工，以肯定其职业生涯",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41324",
+          "originalTitle": "وزارة التخطيط تستضيفُ الجلسة السادسة لمجلس أمناء صندوق إعادة إعمار المناطق المُتضررة من العمليات الإرهابية",
+          "title": "规划部主办恐怖主义行动受影响地区重建基金理事会第六次会议",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41330",
+          "originalTitle": "وزارة التخطيط تتابع ميدانياً مشروع إنشاء مستشفى بسعة (100) سرير في ناحية بعشيقة بمحافظة نينوى",
+          "title": "规划部实地跟进尼尼微省巴希卡区一座（100张）床位医院建设项目",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "IQ",
+          "source": "IraqiNews",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTUw3T2doUmpYS1NCOVhXNkhGdXE2NHNrVlZvOFExOW5vWTlJME5pcTdabm1UNDNCQVBhdDNka0dxZ3E0VjdpbWJ5SFJZRUJ0bkdpbTAtdVpyQzVETjdna0Vld2MyRHliUGFBUUNLb2FZbmlKOGV1cnAzX3d6WEd2Vko3ZG5KM0pKZEhLd0lwV21jQ2VxaHdSX0M2ZjJLQQ?oc=5",
+          "originalTitle": "Iraq upgrades its internet infrastructure for faster connectivity - IraqiNews",
+          "title": "伊拉克升级互联网基础设施以实现更快的连接",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "IQ",
+          "source": "United Nations Development Programme",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOHJGTXdTYXhkc0VVTG9Kd3FaNFZvYk9adU93ODVOUVZpSGJFOW1vcmtxTFA1MkpKUDBNUmRLd05DeDU4c2laSU5EYS1uemhlMkZLb2xjN0p3b2UzQzF3TkhnSU9acllrcU1VQktudmRVTjZwamgtT3B4aWtUQWJjY3dGeHl0RXlVVDJ0ZmlHRE4wVk1uR3FwWEprQnVqZnZ4Z3d3Vk04Mk9rdUNtcUFNdnEwNE1qNE9YMWFaSkxKcUtZZFltZFNqRzc2TQ?oc=5",
+          "originalTitle": "Advancing human development in Libya through digital transformation and sustainability - United Nations Development Programme",
+          "title": "通过数字化转型和可持续发展推动利比亚的人类发展",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "JO",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWE5PRGNhTkVsU2xzbmM3LVNBNUtJU2VLNnpOcDhkMHl3R3Zxd1c2aXpyX3RxZ2ZoajZrNWJxemJvOXNrMzh4Zlg4aUtFc2F0ZG1CbzR4c3R0T25SWEs0TUNuck1XUmYzdWpESGlVM1Bfdlg3VmF5c2o1bVcyU1lEdVdmRnIxLUNLZE1fR09jSVVJZw?oc=5",
+          "originalTitle": "Jordan Davis gets candid about his connection with new Jaguars teammates - Yahoo Sports",
+          "title": "乔丹·戴维斯坦率谈及他与美洲虎队新队友的关系",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "JO",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUp6UVlIMWVOckoycTFNYU01VlBDRmE3TWdNRHJoQ2cyS3lTb1VlLVV4TWFwcDBHdzhRNDVRQnRLVVFHZVF1NG9ndGpUWW41d3E0U0FZRkIyYnZzcVZ3YnFtRmRtMDhSNXM2U1Y3U2wwb25XeWMxOWMyS0NNelZMcFhxbkFzMU1TMUZrRnJSM3BVM0MyeFpwa3FZTjJTd0JESXoxQnVIRkF6dXEtV2FRcC1HNDJWZw?oc=5",
+          "originalTitle": "AI-Enabled Cyberattacks Force Security Firms to Turn Away Clients - Bloomberg.com",
+          "title": "人工智能驱动的网络攻击迫使安全公司拒绝客户",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "JO",
+          "source": "Welcome to the United Nations",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdTA5bXlqM3VtZi1BQ183OEhPYzhURThXdTkyRHdWVkF4TGJmZUMzc0RJajVlV0FnNGdEVkVlclBORjNPaUpiRUpFWWxod28wcmJRWFRpOWUxLTZZNlhRaVplRXdIR1lKZ3NqWG14RU1UbEFwSFllNjdvZ2hiZnQ0dnI2RjJYZWZwaHdKN1pJNGsyNy05djR2RVk5ZWdRLVNhYURGb2UwM19tY1JaVGQyRmVUWDQ0c3lZcTVEZjhqNXRETDZFcnBwR1k0b2Y4bTQ?oc=5",
+          "originalTitle": "Strengthening Jordan’s capacities to counter nuclear and radiological terrorism and emerging technology threats - Welcome to the United Nations",
+          "title": "加强约旦应对核与放射性恐怖主义及新兴技术威胁的能力",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "LB",
+          "source": "The Defense Post",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WSEpPZ1U0cFplREhjMGM4RXg5U3M5R1hmT19qdEVrVFNUVERid2RZQmRTTDNiTTVtM0dHb3JLamhYWXZ5cThLdUFxMkh5aWszaUo3eXpVZUk3dVlxdjZ0dGpscFNuR04wSzJrTy1n?oc=5",
+          "originalTitle": "Germany, Three Other Allies in Talks to Join UK-Led Arms Buying Scheme: Report - The Defense Post",
+          "title": "据报道，德国与另外三个盟国正就加入英国主导的武器采购计划进行谈判",
+          "kind": "新闻"
+        }
+      ],
+      "checkedAt": "2026-12-22T12:33:28+00:00",
+      "metrics": [
+        {
+          "label": "布伦特",
+          "date": "2026-12-16",
+          "value": 85.39,
+          "unit": "美元/桶",
+          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
+          "status": "retained-newer"
+        },
+        {
+          "label": "亨利港天然气",
+          "date": "2026-12-15",
+          "value": 3.29,
+          "unit": "美元/MMBtu",
+          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
+          "status": "verified"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-18",
+          "value": 89500.0,
+          "unit": "每1美元兑本币",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "verified"
+        },
+        {
+          "label": "JOD/USD",
+          "date": "2026-12-21",
+          "value": 0.709,
+          "unit": "每1美元兑本币",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "verified"
+        },
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-21",
+          "value": 1520.0,
+          "unit": "每1美元兑本币",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
+          "status": "verified"
+        },
+        {
+          "label": "CNY/USD",
+          "date": "2026-12-21",
+          "value": 6.704212,
+          "unit": "每1美元兑本币",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "status": "verified"
+        }
+      ],
+      "checks": [
+        {
+          "label": "profile",
+          "status": "ok",
+          "note": "世界银行 16/16 项指标成功检查；每项保留观测年份，本土策略研判按原核验日期。"
+        },
+        {
+          "label": "macro-markets",
+          "status": "partial",
+          "note": "油气及汇率 5/6 个官方系列有效，未核实源使用保留值。"
+        },
+        {
+          "label": "ports",
+          "status": "unavailable",
+          "note": "本轮采集未完成，保留已发布资料。"
+        },
+        {
+          "label": "hormuz",
+          "status": "partial",
+          "note": "霍尔木兹船舶通行与航运公告独立采集；部分来源异常时保留原观测期。"
+        },
+        {
+          "label": "freight",
+          "status": "partial",
+          "note": "运价 1/2 个官方发布入口已检查，不复制授权点位。"
+        },
+        {
+          "label": "operator-financials",
+          "status": "partial",
+          "note": "运营商 2/5 个已接入披露目录正常，原财报期间不变。"
+        },
+        {
+          "label": "insights",
+          "status": "ok",
+          "note": "已完成本轮清单检查。"
+        },
+        {
+          "label": "people",
+          "status": "partial",
+          "note": "职务官方依据 9/17 可读；任免与在任日期仍以人工核验为准。"
+        },
+        {
+          "label": "sources",
+          "status": "partial",
+          "note": "账号归属本轮复证 32/47；Telegram 公开预览 7/7 可采集；其它平台仅列入口。"
+        },
+        {
+          "label": "customers",
+          "status": "partial",
+          "note": "官方信源 5/9 正常；60/61 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "competitors",
+          "status": "partial",
+          "note": "官方信源 1/6 正常；93/93 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "compliance",
+          "status": "partial",
+          "note": "官方信源 4/8 正常；32/32 条已有中文，已归类内容同步到子模块。"
+        }
+      ],
+      "newsCollectedAt": "2026-12-22T12:33:54.195003+00:00",
+      "newsSourcesOk": 17,
+      "newsSourcesTotal": 17
+    },
     "2026-12-21": {
       "items": [
         {
@@ -92,6 +302,24 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEZsTWRzRE40cDBTc0hlSVdZdDFPZFQ2d3JCSFZLYU5HM1dIT3NfdUg3NTEyck41d1JmZ0JzeC14czJrYnFPUVpFUzgyT1hpUGNBNGxNRlJaT0F5X0pmV1NydzF5amEzV2JMSUhnV1ZYYmxsYkxSQkxsLXEtRGhqU2NTNWdYaXFoNC1UU3RBNDEweDhUR1FWSXZMOVVoUFNhUXM0cDBxTXRXV2lTUmhvdG1pQUo?oc=5",
           "originalTitle": "Private Equity’s Woes Are Becoming a Cybersecurity Risk - Bloomberg.com",
           "title": "私募股权的困境正成为网络安全风险 - 彭博社",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "JO",
+          "source": "وكالة الانباء الاردنية",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORWgyVV9sVmlhZ0VmR2ktVVdmQXQ5MGJORjUxNnpOQ0tIbDFYLXhBcXFLZEdzNnY0VkRpWlJRV3IzcVZpaWdWNWxnT1FrREZFb0YyekFlZ2UwN21rN25IcmtnbkVtV3dpODJMSW9rRnNCRUttQlF0U2VmQ1VmSWlfT3FXT3h2cHlNc2JGb2dmcUQ0QWx5a0tzTTRnbGFxOTIxQTBoOFBqZi1ibUxTSXZPVU9SZzltdmJBenZEWEwyeVo5eXREbXl0OA?oc=5",
+          "originalTitle": "Orange Jordan Organizes Three Networking Meetups to Support Startups Across Kingdom - وكالة الانباء الاردنية",
+          "title": "Orange约旦组织三场交流见面会，支持约旦全国各地的初创企业",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "LB",
+          "source": "Naharnet",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUVCSG9PYU5EUUJxNmltdm5nV1Y1aDVMZFU5Qms3NHdNLWVpdElZQ01RWUZSdUZjQzFGSVd4UU4wVk05VEVfSGYtS1kxWmZKRlIwQkJ1bVZoQTBVckNUeEE1SU1WOHphY1VyVU9zSGxybi1naE9QLUpyLTNSak9CX041cTNnbDFSMUdBOTg1MVNXYmJCYmVCWWw3bGt2eGVlbDVjUXQxVUhUR2otY2V1T3pRSkhsZ2lhaEtldQ?oc=5",
+          "originalTitle": "Eisenkot heads to Florida to rebuild US support at high-stakes meeting with Trump - Naharnet",
+          "title": "艾森科特前往佛罗里达，将在与特朗普的高风险会晤中重建美国的支持",
           "kind": "新闻"
         }
       ],
@@ -213,6 +441,14 @@
       "newsSourcesTotal": 17,
       "observations": [
         {
+          "label": "IQD/USD",
+          "date": "2026-12-21",
+          "value": 1520.0,
+          "unit": "",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
+          "status": "官方历史观测"
+        },
+        {
           "label": "JOD/USD 低值",
           "date": "2026-12-21",
           "value": 708,
@@ -227,11 +463,28 @@
           "unit": "fils / USD",
           "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
           "status": "官方历史观测"
+        },
+        {
+          "label": "CNY/USD（ECB 交叉参考）",
+          "date": "2026-12-21",
+          "value": 6.704212,
+          "unit": "",
+          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+          "status": "官方历史观测"
         }
       ]
     },
     "2026-12-20": {
       "items": [
+        {
+          "date": "2026-12-20",
+          "country": "IQ",
+          "source": "伊拉克通信部",
+          "url": "https://moc.gov.iq/news/dhi-qar-communications-providing-24-schools-with-free-internet-in-al?lang=en",
+          "originalTitle": "Dhi Qar Communications: Providing 24 Schools with Free Internet in Al-Batha District",
+          "title": "济加尔通信局：为巴塔区24所学校提供免费互联网",
+          "kind": "官方披露"
+        },
         {
           "date": "2026-12-20",
           "country": "IQ",
@@ -289,10 +542,28 @@
         {
           "date": "2026-12-20",
           "country": "IQ",
+          "source": "ET Datacenters",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLXc4S3NXMVItdkplQXhLZGp2M25hdEc4Wm9ad2QyVVVnUXg5WWVtS1NJMnFtLXhHT1lSbUQ5YkJHQS1Ray15LUxBcmRXcklBZGxvZjFNUlV2OU9xRjhGNXhvQTQtdGVyejh3NG9KTFNIMVZVdy1sdG16VlM3amlKbVlsdDItbktNMGt0UU5nNlVuMWc1WlB0ZzM0TVN6OEQ1YnVxVFpCUThLYXZTWU1aVUJCY19BcFVLa0M2WHdCS1JoVXdSQmVUOHc1NUtQNWJlV29NLUtYNTExcFcwbTNaMm1uTE43RkJDanV2aFBn0gHzAUFVX3lxTFBRMG9QemNfNnMtdVJYWDg4TjJ3Y29UYVdjbWRicnZ6aWZqdy1HU3JJd0I0UmFzTmdUMDNuTE5ZSW9UcnJuUzZ6LVhXT0NoYXNReWk4OE1aLUtxQXZwRy0xQ0NwV19uY05aOHdRQ3VSMHlBSlItQm1PZWp1Z2ZPRVNtUFNOTGlBN3hYaVBScTB1anZ0dnZON3BUMDZFSmJRSGxkeUUweF9CTFltNE5peF9hM3NjS1NuLWJqcFpBa1JDcTk5alhoRWJfMmF5S1dnSGViZjNBSmJTMG9wcEhlczRkV2lza1pLZGlkbVBHak9obTlqcw?oc=5",
+          "originalTitle": "Converge plans fiber and data center expansion for AI workloads - ET Datacenters",
+          "title": "Converge计划扩展光纤和数据中心以承载人工智能工作负载",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-20",
+          "country": "IQ",
           "source": "US Muslims",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNnRWalg1VTZUMTBWNmRRSHpEUzgtNC1rUEtnTTlxREs0Z3EtYUIxaHBrR1ZkcGZNUC1GeWhKWnZKdGNqMnAtVktDVzhPYVhGR19lNk9yU3poQXNIcWh6ejFOMXUzR2RkVmtUNDBpTkNSaUV5dFljNHRxdzhzWE5lcWdvakIwYk9yVmFJNzJPS1drdTdrdlhBSGQtQzJ1SzR10gGwAUFVX3lxTFB2Ni1xVU9hcjlCak1ob3ViVkZ5X0V5a09mX242eHludXBCek91eWVXZEpHZi1SanRrVjNiRUxRQ240RHpPWnFSaEFfSkxRSUl2UzBNdFZxVjY4azBMNEZBVThwUTF3eDB5RkwtSXhCQ0ZSQUxHZmQ2bWJLNVMtMDRHb1l6NEY4ZHJlSERZeUVPV3pMNl95a1B5QkxlOHZSSGNMMVgtakdLNklZY0lCY3Ra?oc=5",
           "originalTitle": "Malaysian banks limit transactions amid cybersecurity threats - US Muslims",
           "title": "网络安全威胁之下，马来西亚各银行限制交易 - US Muslims",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-20",
+          "country": "JO",
+          "source": "وكالة الانباء الاردنية",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RQ3hnVmJyT1V4ZURKT19IakVxUUZ5b0ZIUmY0ZGhyVk84ZkdmWDBYRGNUMEJjVU5BcnZpX3IxVngtU0FaQ0RCRVVtQ1gzbjB0QUYwWHd0OUpSQnZVR3p1Z3Y4ZGdmSDU4M3c?oc=5",
+          "originalTitle": "Jordan climbs to sixth place on 2026 Arab Digital Economy Index - وكالة الانباء الاردنية",
+          "title": "约旦在2026年阿拉伯数字经济指数中升至第六位",
           "kind": "新闻"
         },
         {
@@ -458,6 +729,14 @@
       "newsSourcesOk": 17,
       "newsSourcesTotal": 17,
       "observations": [
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-20",
+          "value": 1520.0,
+          "unit": "",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
+          "status": "官方历史观测"
+        },
         {
           "label": "JOD/USD 低值",
           "date": "2026-12-20",
@@ -742,6 +1021,15 @@
           "date": "2026-12-17",
           "country": "JO",
           "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWhZZHVzTmdkeG1VU01uaEI1b1dsN01MNU1NbHRiMHdzNU1KVWZwOXpLcFpVcTR0X3BDazJkNUtleTlmRHVUVURFWlk2eE1PWGtEeFRWLU5ObklXMk9ZOTJDMDBzcklPOVlFcEhBQldNSWhVbVlZWnlCZnJDNDFmOXBYQQ?oc=5",
+          "originalTitle": "Packers QB Jordan Love on Adjusting Without Tucker Kraft - Yahoo Sports",
+          "title": "包装工队四分卫乔丹·洛夫谈在缺少塔克·克拉夫特情况下的调整",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-17",
+          "country": "JO",
+          "source": "Yahoo Sports",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXJtYzBDc0tDeE01REdSeWtmcGtaaVplRVVoUjhaSkhBWmxzNGtXUFE1NW9SQ1VkTVRieGQ3ZlBPN1l6YWZwRUpxNFFfRTF5ZkFjVjdaMzZ2TjRwcDREeF9yTEstQWJMRS1feTY1bm9JUTRVQ2VOcko2VlhJaXlGbmNKUQ?oc=5",
           "originalTitle": "Packers QB Jordan Love on Facing Dolphins Coach Jeff Hafley - Yahoo Sports",
           "title": "包装工队四分卫Jordan Love谈对阵海豚队教练Jeff Hafley - 雅虎体育",
@@ -799,7 +1087,7 @@
           "date": "2026-12-17",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1006,7 +1294,7 @@
           "date": "2026-12-16",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1066,6 +1354,15 @@
         {
           "date": "2026-12-15",
           "country": "IQ",
+          "source": "Middle East Monitor",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNakp1X0ZJSDVGTGZUTkZ2WlkxQ25nX1phZ3QxLW5hNmpEYW8wQ3lQX2VLdDYxaGNaNWlMWFNPa3JySmVwenVxUTlWbXBiMDRSYjVLNG1IdF9od1pWY0JEZU91bzNWNy1SdzJISmo4eWZLclRRZXZKMHFWVWVsaF9fU1FUUmxYUVFQQm9hckVEY2ZMNGxlRmVxVnNERGhZREtfYjNEcFRoMWc4NE90Q2N30gG0AUFVX3lxTE5SWUZsSmI3bE9FcUhua09fX0RIVW9Na2ExS1FKQjR2dTJtTlBYOTlDUUlSNEZkYkMzVFRra1hVMC1DQUhNMUtBLXVHN0JLYUlCbmU2OXBWaFFDdnA5NVV4N0N1RVlVOHJXb0FxV2lTbkVrYzJsbnNpNXN2cHJON2lsd0lJQW5mbXMwNlhYU1Z0VkJ2WXhLWmpYR181a3hCRWFuekVncGVqXzBtMmp5OEloSFNGMg?oc=5",
+          "originalTitle": "Syria grants SpaceX license to provide Starlink satellite internet - Middle East Monitor",
+          "title": "叙利亚向SpaceX发放提供Starlink卫星互联网服务的许可 - 中东观察",
+          "kind": "新闻"
+        },
+        {
+          "date": "2026-12-15",
+          "country": "IQ",
           "source": "Submarine Networks",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd3A2M2FwYjIxNFhwYnlfT0VWTkVTVW9yN0pYY2pNbkhkcDEzbHpzX21kd0t4bGl1ZEZXSm95Sml1Mld1bjVfSGNnN0thWFVhVjEwM2ozTzFiY1NxdWxETVc3UDNyV3AtOVc4blNUei1FNy1JeVV0RE1hMjlhWV8wMnkwRDZpN29hazhzZ3hXTHE4eDNEeFJVek1nLU5sbTNMVVZNb3VBUTUybjRMYWtz?oc=5",
           "originalTitle": "Etisalat Acquires a 25% stake in Iraqi iQ Group for US$85 million - Submarine Networks",
@@ -1107,6 +1404,15 @@
           "originalTitle": "\"Software Beirut\" Undercuts Lebanon's Bid for Digital Sovereignty - Harvard Kennedy School",
           "title": "“软件贝鲁特”削弱黎巴嫩争取数字主权的努力 - 哈佛肯尼迪学院",
           "kind": "新闻"
+        },
+        {
+          "date": "2026-12-15",
+          "country": "LB",
+          "source": "Forbes Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGJ4WkRGTUZFU0IybGJJcWdUWEg4VEVKdlBtLTNaN3hlRG1wYzhvRUM2WVI0U01JRjVDSHhMcXFmaGZUeHNNT3R1bTBBS2tRejlDSEEweC1Ba0F6WFNMVjRUQVV1YzFoOTczVFh5enV2SjZXY3NIdGUtZEtDaVE5akJ3VE5qcWlBN1ItbmZIc1hjQW1EQ2tQR2NTd2hYd3VrcFJMYnVGMy1fSU03WDBXb3RRcW5aWklnQUxRRE1oaVNEQQ?oc=5",
+          "originalTitle": "Syria Opens Telecommunications Market To SpaceX’s Starlink Satellite Internet - Forbes Middle East",
+          "title": "叙利亚向SpaceX的Starlink卫星互联网开放电信市场 - 福布斯中东",
+          "kind": "新闻"
         }
       ],
       "observations": [
@@ -1131,7 +1437,7 @@
           "date": "2026-12-15",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1274,7 +1580,7 @@
           "date": "2026-12-14",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1374,7 +1680,7 @@
           "date": "2026-12-13",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1653,7 +1959,7 @@
           "date": "2026-12-09",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1797,7 +2103,7 @@
           "date": "2026-12-08",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1911,7 +2217,7 @@
           "date": "2026-12-07",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1969,7 +2275,7 @@
           "date": "2026-12-06",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -2058,7 +2364,7 @@
           "date": "2026-12-03",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2113,7 +2419,7 @@
           "date": "2026-12-02",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2168,7 +2474,7 @@
           "date": "2026-12-01",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2241,7 +2547,7 @@
           "date": "2026-11-30",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2298,7 +2604,7 @@
           "date": "2026-11-29",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -2366,7 +2672,7 @@
           "date": "2026-11-26",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2411,7 +2717,7 @@
           "date": "2026-11-25",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2484,7 +2790,7 @@
           "date": "2026-11-24",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2539,7 +2845,7 @@
           "date": "2026-11-23",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2560,7 +2866,7 @@
           "date": "2026-11-22",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -2636,7 +2942,7 @@
           "date": "2026-11-19",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2681,7 +2987,7 @@
           "date": "2026-11-18",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2726,7 +3032,7 @@
           "date": "2026-11-17",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2871,7 +3177,7 @@
           "date": "2026-11-16",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2973,7 +3279,7 @@
           "date": "2026-11-15",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -3162,7 +3468,7 @@
           "date": "2026-11-12",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3217,7 +3523,7 @@
           "date": "2026-11-11",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3255,7 +3561,7 @@
           "source": "@iraqcmc",
           "url": "https://t.me/iraqcmc/11148",
           "originalTitle": "رئيس الجهاز التنفيذي لهيأة الإعلام يبحث مع وزير الشباب والرياضة مشاريع مشتركة لتطوير مهارات الشباب الرقمية",
-          "title": "",
+          "title": "媒体管理局执行主席与青年和体育部长探讨培养青年数字技能的联合项目",
           "kind": "社媒"
         },
         {
@@ -3264,7 +3570,7 @@
           "source": "@iraqcmc",
           "url": "https://t.me/iraqcmc/11155",
           "originalTitle": "هيأة الإعلام والاتصالات تعلن كسب طعن قضائي بشأن عقد التسوية مع شركة كورك تيليكوم",
-          "title": "",
+          "title": "通信和媒体管理局宣布在与Korek电信公司和解合同相关的司法诉讼中胜诉",
           "kind": "社媒"
         },
         {
@@ -3273,7 +3579,7 @@
           "source": "@mociraq2023",
           "url": "https://t.me/mociraq2023/1755",
           "originalTitle": "العراق يوقع مع قطر عقد لمد كيبل ضوئي (بري وبحري) عبر أراضيه، يربط سنغافورة بايطاليا عن طريق شبكة أوريدو القطرية.",
-          "title": "",
+          "title": "伊拉克与卡塔尔签署合同，经其领土铺设（陆上和海底）光缆，通过卡塔尔Ooredoo网络连接新加坡与意大利。",
           "kind": "社媒"
         },
         {
@@ -3282,7 +3588,7 @@
           "source": "TelecomTV",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVlyR1E2a1B3a1hpUDgzaWR0dEpER2hiTF9aUnI0ZUR2LXE1V1RLWUJwODdITExDc2twaUtReWhCLTg0d2EyZ0w1dmtERnplbmVMd05sNktnQXl3bE9xQVZ4ZXNkLWhSbmdHVjFTMUFLX29RYUR0VFljR2FYTS1SWnpsbXRUMGxUeXpZNUhNT0VJZnhzUjJ3ekNTX043c3Z5VUtIRC01Ql9ZWE5lejRQWkxxWGNrNjdkS3F1cVppWU5PeHFaQXNjTlZhRFY4cmFm0gHWAUFVX3lxTE1TbHZBVGNNS240MlAwT3R0UnU3TlBLU01rbi1SYV9QWnRFR2lNS1BQeVNZWVAyUXliOEZyNi1kVHBWQU00QWVoNjhkR0xFcGp6bndlNXpfOVNzZHB1djJLQW5zWWFhRnVnbFZGTUZfS0poekRjR0V3VS1EOVFXckZQM2FDdXZqcjl1elk5R3d5NDl2RmpvMmluMmRxOUZGZWktcHFPMDQ5dkdZZ2JRZGZJcklDZzhxZnpiVHo4LTFEVlY0SDNybDVVODVwakFVTnpXekN5Rmc?oc=5",
           "originalTitle": "Orange Jordan uses decoupled BSS for tailored, real-time digital services - TelecomTV",
-          "title": "",
+          "title": "约旦Orange采用解耦BSS提供定制化实时数字服务 - TelecomTV",
           "kind": "新闻"
         },
         {
@@ -3291,7 +3597,7 @@
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQclBrVHBVS0ZtRG1MbUo1UndVdm9WU2Z4VGlUSk02Nl85SktocFhmU1JwaHhPQzVfSWNNOW1UTU5YYmN2YllsVmF2VGpza29NVXotU19mdFFBTU1KdDM2Sm1mUUVxRHVYbmE1UkFFWFNPZTBpbmtubkRlVDdDUnhBVkdfZGZTTVRSSjdEOWR6NERpb0Vyd2pyYUxCTG8?oc=5",
           "originalTitle": "Princess Sumaya Highlights Cybersecurity’s Role in National Security - The Jordan News Agency - وكالة الانباء الاردنية",
-          "title": "",
+          "title": "苏玛雅公主强调网络安全对国家安全的作用 - 约旦通讯社",
           "kind": "新闻"
         },
         {
@@ -3300,7 +3606,7 @@
           "source": "Daily Beirut",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3Q0YzViREZQd24xU1pFdWFwenRmbmR5M2xaVW1xaTlGa3NTSGJhalUtS0pnWlIzdkRnWjlfTm5RZkI3d0lGUWpMTzlQYXNia2pVYXhaZ1EtbTdVblNLM1JwVm9WbkE5ajMtMEV1cHZKQWs1aTMzay1rUUJ6TDI0M0x2RG1GUmpoeTVlbkdfd2tIVDRYc1hPV0FpQkU?oc=5",
           "originalTitle": "Lebanon: 3-Month Deadline for Illegal Internet - Daily Beirut",
-          "title": "",
+          "title": "黎巴嫩：非法互联网面临3个月期限 - 每日贝鲁特",
           "kind": "新闻"
         }
       ],
@@ -3326,7 +3632,7 @@
           "date": "2026-11-10",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3373,7 +3679,7 @@
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORTVnbDVINDRmZGp6UVR1M1prMW95RVJ1QTV6M01lS25CaC1Hd0RqeU1ONTBjUm1xdE02UG95ZlFQTklYeE4wQ00yd1Awek9EUndZT1pkbmt6Q0ZYNms1ZXMyWTZSY21GQWdleUtCVHhVSXkxendRSjl3UTRsVmVsbkJ3RnhYa3JRdG41Q0ktZFBwSk1tWVpqbm9fQXVsb3hoMXRGWG9HYmEyY1pYVnZDZmZ1RmZteG5wVm1YQUtsbw?oc=5",
           "originalTitle": "Cabinet Clears Amended Cybersecurity Law, Approves Smart Campus, Air Traffic Financing Packages - وكالة الانباء الاردنية",
-          "title": "",
+          "title": "内阁批准修订后的网络安全法，并通过智慧校园和空中交通融资方案 - 约旦通讯社",
           "kind": "新闻"
         }
       ],
@@ -3399,7 +3705,7 @@
           "date": "2026-11-09",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3428,7 +3734,7 @@
           "source": "@mociraq2023",
           "url": "https://t.me/mociraq2023/1748",
           "originalTitle": "وزير الاتصالات السيد مصطفى سند يشارك في فعاليات المؤتمر العالمي للجوال (MWC26 Doha) المتخصص بقطاع الاتصالات والاتصال الر",
-          "title": "",
+          "title": "通信部长穆斯塔法·桑德先生参加专注于电信和数字通信领域的世界移动通信大会（MWC26多哈）活动",
           "kind": "社媒"
         },
         {
@@ -3437,7 +3743,7 @@
           "source": "MTV Lebanon",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLN3VmYS1DU2hIQTVlVjVLendyMG1FTjNrQ3AzTnhDOE5kcl9USE4waWFKeUlpZFl5SDkxLW9wcTVKQTBrbDQ1NVlZa3B6RjA?oc=5",
           "originalTitle": "Jaber highlights role of digital transformation in rebuilding state institutions - MTV Lebanon",
-          "title": "",
+          "title": "贾比尔强调数字化转型在重建国家机构中的作用 - 黎巴嫩MTV",
           "kind": "新闻"
         }
       ],
@@ -3447,7 +3753,7 @@
           "date": "2026-11-08",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -3460,7 +3766,7 @@
           "source": "IraqiNews",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS2RnWDcyc29OUjNpTUVOV3R4OXlxZzhCZ1V5NGc4M0k0WEhnRWdvTTFlS2JoZ0w1UDN2dTdxd3UxTzE3WmVRTEk1bnUwRGVUSDE5Uzd5R2VmV3VxRDE1UF9PRjdFdHVNVHZsdDNaX3VfTGFpV1NlTmNPUW5EamhpRDhxcWpSQ2VVNEww?oc=5",
           "originalTitle": "Cyberattack shuts down internet fan fiction library - IraqiNews",
-          "title": "",
+          "title": "网络攻击导致互联网同人小说库关闭 - IraqiNews",
           "kind": "新闻"
         }
       ]
@@ -3563,7 +3869,7 @@
           "date": "2026-11-05",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3636,7 +3942,7 @@
           "date": "2026-11-04",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3718,7 +4024,7 @@
           "date": "2026-11-03",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3845,7 +4151,7 @@
           "date": "2026-11-02",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3929,7 +4235,7 @@
           "date": "2026-11-01",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -4109,7 +4415,7 @@
           "date": "2026-10-29",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4218,7 +4524,7 @@
           "date": "2026-10-28",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4309,7 +4615,7 @@
           "date": "2026-10-27",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4400,7 +4706,7 @@
           "date": "2026-10-26",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4439,7 +4745,7 @@
           "date": "2026-10-25",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -4627,7 +4933,7 @@
           "date": "2026-10-22",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4709,7 +5015,7 @@
           "date": "2026-10-21",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4791,7 +5097,7 @@
           "date": "2026-10-20",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4846,7 +5152,7 @@
           "date": "2026-10-19",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4875,7 +5181,7 @@
           "date": "2026-10-18",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -5109,7 +5415,7 @@
           "date": "2026-10-15",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5209,7 +5515,7 @@
           "date": "2026-10-14",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5282,7 +5588,7 @@
           "date": "2026-10-13",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5382,7 +5688,7 @@
           "date": "2026-10-12",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5421,7 +5727,7 @@
           "date": "2026-10-11",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -5548,7 +5854,7 @@
           "date": "2026-10-08",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5648,7 +5954,7 @@
           "date": "2026-10-07",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5739,7 +6045,7 @@
           "date": "2026-10-06",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5866,7 +6172,7 @@
           "date": "2026-10-05",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5977,7 +6283,7 @@
           "date": "2026-10-04",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -6314,7 +6620,7 @@
           "date": "2026-09-29",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6406,7 +6712,7 @@
           "date": "2026-09-28",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6445,7 +6751,7 @@
           "date": "2026-09-27",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         }
       ]
@@ -6643,7 +6949,7 @@
           "date": "2026-09-24",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6725,7 +7031,7 @@
           "date": "2026-09-23",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179793398151819.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6740,97 +7046,6 @@
           "label": "CNY/USD（ECB 交叉参考）",
           "date": "2026-09-23",
           "value": 6.707388,
-          "unit": "",
-          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "status": "官方历史观测"
-        }
-      ]
-    },
-    "2026-09-22": {
-      "items": [
-        {
-          "date": "2026-09-22",
-          "country": "IQ",
-          "source": "@iraqcmc",
-          "url": "https://t.me/iraqcmc/11002",
-          "originalTitle": "هيأة الإعلام والاتصالات: إطلاق أول دفعة من أجهزة ستارلنك خلال أيام بعد استكمال متطلبات الإدخال الكمركي والضريبي",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-09-22",
-          "country": "IQ",
-          "source": "@mociraq2023",
-          "url": "https://t.me/mociraq2023/1715",
-          "originalTitle": "رعى وزير الاتصالات السيد مصطفى سند توقيع مذكرة تفاهم وتعاون مشترك بين الشركة العامة للاتصالات والمعلوماتية ومركز الخدمة",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-09-22",
-          "country": "JO",
-          "source": "Ammon News",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwYWQ4VnJnNkpwNTJQLU44ZkFPU1NZc0lfdTBXbGRHTzd4dFVTQ2FYNUpCRFVfTGFvdHRlTHB3UE11NDdDZXZycjVONDNBRVk?oc=5",
-          "originalTitle": "3.25 million digital identities activated through Sanad app - Ammon News",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-22",
-          "country": "JO",
-          "source": "IMDb",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUUW1aNERLZ1R3MHBuZ2dRaVJFN0xyRExKbU00MU1wR2hjYUR0RHFSTnRZUFVqeUhlVndxVENveGxUVkVzUmpqd2JmUldyWUhFeUxlNVVHRE5HWGk1cnhzRzRR?oc=5",
-          "originalTitle": "James Gunn Snaps Back at ‘Lanterns’ Critics, and His Hal Jordan Death Tease Just Blew up the Internet - IMDb",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-22",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15NzM0ZG5SQ1ZxQ3ozUDdudUVXM0RGV3pCdHlFTERUa0VIc2JTX1RyclQyS3NMck1BNUgyWmUzSEo3U05HU3pOVHpzRm04b1dmQURGa3dCSnRuUGxSa2dwa2xHMTQ3WXBLOWFOMUxmRHRsNGo5Qkpra2lpWGhjRGs?oc=5",
-          "originalTitle": "Packers QB Jordan Love on Next-Play, Next-Man-Up Mentaltiy - Yahoo Sports",
-          "title": "",
-          "kind": "新闻"
-        }
-      ],
-      "observations": [
-        {
-          "label": "布伦特",
-          "date": "2026-09-22",
-          "value": 114.89,
-          "unit": "美元/桶",
-          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "亨利港天然气",
-          "date": "2026-09-22",
-          "value": 2.9,
-          "unit": "美元/MMBtu",
-          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "IQD/USD",
-          "date": "2026-09-22",
-          "value": 1320.0,
-          "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179776251825125.xlsx",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "LBP/USD",
-          "date": "2026-09-22",
-          "value": 89500.0,
-          "unit": "",
-          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "CNY/USD（ECB 交叉参考）",
-          "date": "2026-09-22",
-          "value": 6.700079,
           "unit": "",
           "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
           "status": "官方历史观测"

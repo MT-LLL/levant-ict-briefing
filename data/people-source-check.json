@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-21T12:51:23+00:00",
+  "checkedAt": "2026-12-22T12:33:09+00:00",
   "status": "partial",
   "checked": 17,
   "total": 17,
-  "reachable": 8,
+  "reachable": 9,
   "skipped": 0,
   "invalidEvidenceRows": 0,
   "roleSnapshotCheckedOn": "2026-12-19",
@@ -47,8 +47,8 @@
     },
     {
       "url": "https://www.pm.gov.jo/AR/CustomPages/Government",
-      "http": null,
-      "status": "network_error"
+      "http": 200,
+      "status": "reachable"
     },
     {
       "url": "https://pcm.gov.lb/government/first-government-nawaf-salam/",
