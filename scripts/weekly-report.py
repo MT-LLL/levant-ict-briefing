@@ -10,6 +10,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
+from editorial_analysis import reject, enrich, normalize
 
 ROOT = Path(__file__).resolve().parents[1]
 BAGHDAD = ZoneInfo("Asia/Baghdad")
@@ -58,12 +59,13 @@ def safe_url(value):
 def clean(s):return " ".join(str(s or "").split())
 def is_zh(s):return bool(re.search(r"[\u3400-\u9fff]",s or "")) and not re.search(r"[\u0600-\u06ff\ufffd]",s or "")
 
-def candidates(as_of):
+def candidates(as_of, body_by_url=None):
     newest={}
     def add(day,country,source,url,title,zh,kind):
         pub=publication_date(day); country=MARKETS.get(str(country or "").upper(),MARKETS.get(country))
         if not pub or not as_of-timedelta(days=90)<=pub<=as_of or not country or not safe_url(url) or not clean(title):return
         row={"date":pub.isoformat(),"country":country,"source":clean(source),"url":url,"originalTitle":clean(title),"title":clean(zh) if is_zh(zh) else "","kind":kind}
+        if reject(row):return
         previous=newest.get(url)
         if not previous or (not previous["title"] and row["title"]):newest[url]=row
     insight=read(ROOT/"public/data/insights-refresh.json",{}) or {}
@@ -83,6 +85,12 @@ def candidates(as_of):
             title=clean(row.get("title"))
             if not KEY.search(title) or re.search(r"Lebanon County|Lebanon, (?:PA|NH|TN)|Lebanon High School|Jordan (?:Brand|Sneakers)|NBA|football",title,re.I):continue
             add(row.get("date"),row.get("country"),row.get("source"),row.get("url"),title,row.get("title_zh") or (title if is_zh(title) else ""),"社媒" if row.get("platform")=="Telegram" else "新闻")
+            if body_by_url is not None and row.get("url") in newest and row.get("text"):body_by_url[row["url"]]=clean(row["text"])[:1800]
+    for seed in read(ROOT/"config/daily-editorial-seed.json",[]) or []:
+        pub=publication_date(seed.get("date"))
+        if pub and as_of-timedelta(days=90)<=pub<=as_of and safe_url(seed.get("url")) and is_zh(seed.get("title")):
+            a=normalize(seed.get("analysis"),"来源正文","编辑核验研判")
+            if a:newest[seed["url"]]={**seed,"analysis":a}
     return newest
 
 def translate(rows,offline=False):
@@ -144,14 +152,17 @@ def update_daily(as_of,offline=False,record_snapshot=True):
     previous=read(LEDGER,{"schema":1,"days":{}})
     days={k:v for k,v in previous.get("days",{}).items() if k>= (as_of-timedelta(days=90)).isoformat()}
     all_old={r["url"]:r for v in days.values() for r in v.get("items",[])}
-    new=candidates(as_of)
+    body_by_url={}
+    new=candidates(as_of,body_by_url)
     for url,r in new.items():
-        if not r["title"] and all_old.get(url,{}).get("title"):r["title"]=all_old[url]["title"]
+        old=all_old.get(url,{})
+        if not r["title"] and old.get("title"):r["title"]=old["title"]
+        if not r.get("analysis") and old.get("analysis") and all(r.get(k)==old.get(k) for k in ("date","title","originalTitle")):r["analysis"]=old["analysis"]
     all_old.update(new)
     translate(list(all_old.values()),offline)
     for v in days.values():v["items"]=[]
     for r in all_old.values():
-        if r["date"]<(as_of-timedelta(days=90)).isoformat() or r["date"]>as_of.isoformat():continue
+        if reject(r) or r["date"]<(as_of-timedelta(days=90)).isoformat() or r["date"]>as_of.isoformat():continue
         days.setdefault(r["date"],{"items":[]})["items"].append(r)
     for v in days.values():v["items"].sort(key=lambda r:(r["kind"]!="官方披露",r["country"],r["url"]))
     if record_snapshot:
@@ -164,12 +175,13 @@ def update_daily(as_of,offline=False,record_snapshot=True):
             days.setdefault(as_of.isoformat(),{"items":[]}).update({"checkedAt":checked,"metrics":daily_metrics(),
               "checks":[{"label":k,"status":v.get("status"),"note":v.get("note")} for k,v in sources.items()],
               "newsCollectedAt":raw.get("collectedAt"),"newsSourcesOk":sum(h.get("status")=="ok" for h in health),"newsSourcesTotal":len(health)})
+    enrich(days,as_of,offline,body_by_url)
     observed_metrics(days,as_of)
     doc={"schema":1,"updatedAt":datetime.now(BAGHDAD).isoformat(timespec="seconds"),"days":dict(sorted(days.items(),reverse=True))}
     write(LEDGER,doc);return doc
 
 def visible(day):
-    return [r for r in day.get("items",[]) if is_zh(r.get("title"))]
+    return [r for r in day.get("items",[]) if is_zh(r.get("title")) and not reject(r)]
 
 def make_report(doc,as_of):
     start,end,issue=closed_week(as_of)
@@ -178,7 +190,7 @@ def make_report(doc,as_of):
         day=(start+timedelta(days=n)).isoformat();d=doc.get("days",{}).get(day,{})
         rows=visible(d)
         blocks.append({"date":day,"checkedAt":d.get("checkedAt"),"metrics":d.get("metrics",[]),"observations":d.get("observations",[]),"checks":d.get("checks",[]),
-          "items":rows,"pending":len(d.get("items",[]))-len(rows),"newsCollectedAt":d.get("newsCollectedAt")})
+          "items":rows,"pending":sum(not is_zh(r.get("title")) for r in d.get("items",[]) if not reject(r)),"newsCollectedAt":d.get("newsCollectedAt")})
     allrows=[r for d in blocks for r in d["items"]]
     # URLs deduplicated in daily ledger; weekly analysis is limited to dated, translated evidence.
     if not allrows:raise SystemExit("No verified Chinese material from the completed week; no edition or email generated.")
@@ -188,9 +200,10 @@ def make_report(doc,as_of):
     highlights=[]
     for country in CN:
         rows=[r for r in allrows if r["country"]==country]
-        rows.sort(key=lambda r:(not bool(KEY.search(r["title"])),r["kind"]!="官方披露",-date.fromisoformat(r["date"]).toordinal()))
+        rows.sort(key=lambda r:(not bool(r.get("analysis")),not bool(KEY.search(r["title"])),r["kind"]!="官方披露",-date.fromisoformat(r["date"]).toordinal()))
         highlights.extend(rows[:2])
         if rows:summary.append(CN[country]+"："+ "；".join(r["title"] for r in rows[:2])+"。")
+        if rows and rows[0].get("analysis"):summary.append(CN[country]+" · 重点趋势预判："+rows[0]["analysis"]["outlook"])
     countries={}
     for k in ("IQ","JO","LB"):
         sections=[]
@@ -205,7 +218,13 @@ def make_report(doc,as_of):
 def render(report):
     e=lambda s:html.escape(str(s or ""),quote=True)
     def link(row):return f'<a href="{e(row["url"])}" target="_blank" rel="noopener noreferrer">原文</a>'
-    def news(r):return f'<li><b>{e(r["title"])}</b><small>{e(CN.get(r["country"],r["country"]))} · {e(r["source"])} · {e(r["kind"])} · {link(r)}</small></li>'
+    def news(r,include_analysis=True):
+        a=r.get("analysis") if include_analysis else None
+        details=""
+        if a:
+            labels={"facts":"新闻事实","impact":"对我们的启示","outlook":"趋势预判","watch":"跟踪建议"}
+            details=f'<div class="analysis"><small>{e(a["sector"])} · {e(a["origin"])} · 证据：{e(a["basis"])}</small>'+''.join(f'<p><b>{label}：</b>{e(a.get(key))}</p>' for key,label in labels.items())+'</div>'
+        return f'<li><b>{e(r["title"])}</b><small>{e(CN.get(r["country"],r["country"]))} · {e(r["source"])} · {e(r["kind"])} · {link(r)}</small>{details}</li>'
     days=""
     data_days=""
     for n,d in enumerate(report["days"]):
@@ -215,7 +234,7 @@ def render(report):
         days+=f'<section id="day{n}"><h2>{e(d["date"])} · 周{"一二三四五六日"[n]}</h2><p>中文动态 {len(d["items"])} 条 · 待译 {d["pending"]} 条</p><h3>新闻与信息</h3><ul>{"".join(news(r) for r in d["items"]) or "<li>暂无经中文化的该日新闻；不代表没有事件。</li>"}</ul></section>'
         data_days+=f'<section><h3>{e(d["date"])} · 周{"一二三四五六日"[n]}</h3><p>巡检：{e(d["checkedAt"] or "无当日巡检记录（不代表无新闻）")}</p><h4>当天观测值（后来发布的官方历史数据也可补录）</h4><ul>{obs or "<li>暂无当天官方观测值。</li>"}</ul><h4>当日网站巡检快照</h4><ul>{ms or "<li>没有本日留存的数据快照。</li>"}</ul><details><summary>各信源检查结果</summary><ul>{check or "<li>没有记录。</li>"}</ul></details></section>'
     nav="".join(f'<a href="#day{n}">{e(d["date"][5:])}</a>' for n,d in enumerate(report["days"]))
-    return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>黎凡特 ICT 周报 · {e(report["issue"])}</title><style>body{{font:15px/1.65 Arial,"Microsoft YaHei",sans-serif;background:#f4f7fb;color:#15324d;margin:0}}main{{max-width:980px;margin:auto;padding:20px}}header{{background:#123c65;color:white;border-radius:12px;padding:24px}}section{{background:white;border:1px solid #dfe8f3;border-radius:12px;padding:20px;margin:16px 0}}h1,h2,h3,h4{{line-height:1.25}}summary{{cursor:pointer;font-weight:700}}.data-appendix section{{background:#f8fafc;padding:14px}}a{{color:#185fa5}}nav a{{display:inline-block;background:#e5effa;border-radius:8px;padding:6px 12px;margin:4px}}li{{margin:9px 0}}small{{display:block;color:#567086}}footer{{color:#567086}}@media(max-width:600px){{main{{padding:9px}}section,header{{padding:14px}}}}</style></head><body><main><header><h1>黎凡特 ICT 周报 · {e(report["issue"])}</h1><p>{e(report["period"])} · 发布日期 {e(report["generated"])}</p><p>伊拉克 · 约旦 · 黎巴嫩</p></header><section><h2>本期总结</h2><ul>{"".join("<li>"+e(s)+"</li>" for s in report["summary"])}</ul><h3>关键动态及来源</h3><ul>{"".join(news(r) for r in report["highlights"])}</ul><nav aria-label="七天明细">{nav}</nav></section>{days}<section class="data-appendix"><details id="daily-data"><summary>展开日度数据附录：官方汇率、油气价格与巡检快照</summary><p>按七天日期查看当日观测及采集快照。</p>{data_days}</details></section><footer>动态数据按当时留存快照展示，观测日期与检查时间独立。新闻链接指向原始发布入口；未译内容不显示。</footer></main></body></html>'''
+    return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>黎凡特 ICT 周报 · {e(report["issue"])}</title><style>body{{font:15px/1.65 Arial,"Microsoft YaHei",sans-serif;background:#f4f7fb;color:#15324d;margin:0}}main{{max-width:980px;margin:auto;padding:20px}}header{{background:#123c65;color:white;border-radius:12px;padding:24px}}section{{background:white;border:1px solid #dfe8f3;border-radius:12px;padding:20px;margin:16px 0}}h1,h2,h3,h4{{line-height:1.25}}summary{{cursor:pointer;font-weight:700}}.data-appendix section{{background:#f8fafc;padding:14px}}a{{color:#185fa5}}nav a{{display:inline-block;background:#e5effa;border-radius:8px;padding:6px 12px;margin:4px}}li{{margin:9px 0}}.analysis{{border-left:3px solid #278089;background:#f2f8fa;padding:10px 14px;margin:9px 0}}.analysis p{{margin:5px 0}}small{{display:block;color:#567086}}footer{{color:#567086}}@media(max-width:600px){{main{{padding:9px}}section,header{{padding:14px}}}}</style></head><body><main><header><h1>黎凡特 ICT 周报 · {e(report["issue"])}</h1><p>{e(report["period"])} · 发布日期 {e(report["generated"])}</p><p>伊拉克 · 约旦 · 黎巴嫩</p></header><section><h2>本期总结</h2><ul>{"".join("<li>"+e(s)+"</li>" for s in report["summary"])}</ul><h3>关键动态及来源</h3><ul>{"".join(news(r,False) for r in report["highlights"])}</ul><nav aria-label="七天明细">{nav}</nav></section>{days}<section class="data-appendix"><details id="daily-data"><summary>展开日度数据附录：官方汇率、油气价格与巡检快照</summary><p>按七天日期查看当日观测及采集快照。</p>{data_days}</details></section><footer>动态数据按当时留存快照展示，观测日期与检查时间独立。新闻链接指向原始发布入口；未译内容不显示。</footer></main></body></html>'''
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("mode",choices=["daily","weekly","preview"]);p.add_argument("--offline",action="store_true");a=p.parse_args()

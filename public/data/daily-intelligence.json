@@ -43,38 +43,21 @@
         {
           "date": "2026-12-22",
           "country": "IQ",
-          "source": "IraqiNews",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTUw3T2doUmpYS1NCOVhXNkhGdXE2NHNrVlZvOFExOW5vWTlJME5pcTdabm1UNDNCQVBhdDNka0dxZ3E0VjdpbWJ5SFJZRUJ0bkdpbTAtdVpyQzVETjdna0Vld2MyRHliUGFBUUNLb2FZbmlKOGV1cnAzX3d6WEd2Vko3ZG5KM0pKZEhLd0lwV21jQ2VxaHdSX0M2ZjJLQQ?oc=5",
-          "originalTitle": "Iraq upgrades its internet infrastructure for faster connectivity - IraqiNews",
-          "title": "伊拉克升级互联网基础设施以实现更快的连接",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-22",
-          "country": "IQ",
-          "source": "United Nations Development Programme",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOHJGTXdTYXhkc0VVTG9Kd3FaNFZvYk9adU93ODVOUVZpSGJFOW1vcmtxTFA1MkpKUDBNUmRLd05DeDU4c2laSU5EYS1uemhlMkZLb2xjN0p3b2UzQzF3TkhnSU9acllrcU1VQktudmRVTjZwamgtT3B4aWtUQWJjY3dGeHl0RXlVVDJ0ZmlHRE4wVk1uR3FwWEprQnVqZnZ4Z3d3Vk04Mk9rdUNtcUFNdnEwNE1qNE9YMWFaSkxKcUtZZFltZFNqRzc2TQ?oc=5",
-          "originalTitle": "Advancing human development in Libya through digital transformation and sustainability - United Nations Development Programme",
-          "title": "通过数字化转型和可持续发展推动利比亚的人类发展",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-22",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWE5PRGNhTkVsU2xzbmM3LVNBNUtJU2VLNnpOcDhkMHl3R3Zxd1c2aXpyX3RxZ2ZoajZrNWJxemJvOXNrMzh4Zlg4aUtFc2F0ZG1CbzR4c3R0T25SWEs0TUNuck1XUmYzdWpESGlVM1Bfdlg3VmF5c2o1bVcyU1lEdVdmRnIxLUNLZE1fR09jSVVJZw?oc=5",
-          "originalTitle": "Jordan Davis gets candid about his connection with new Jaguars teammates - Yahoo Sports",
-          "title": "乔丹·戴维斯坦率谈及他与美洲虎队新队友的关系",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-22",
-          "country": "JO",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUp6UVlIMWVOckoycTFNYU01VlBDRmE3TWdNRHJoQ2cyS3lTb1VlLVV4TWFwcDBHdzhRNDVRQnRLVVFHZVF1NG9ndGpUWW41d3E0U0FZRkIyYnZzcVZ3YnFtRmRtMDhSNXM2U1Y3U2wwb25XeWMxOWMyS0NNelZMcFhxbkFzMU1TMUZrRnJSM3BVM0MyeFpwa3FZTjJTd0JESXoxQnVIRkF6dXEtV2FRcC1HNDJWZw?oc=5",
-          "originalTitle": "AI-Enabled Cyberattacks Force Security Firms to Turn Away Clients - Bloomberg.com",
-          "title": "人工智能驱动的网络攻击迫使安全公司拒绝客户",
-          "kind": "新闻"
+          "source": "伊拉克司法部（NINA 转述）",
+          "url": "https://ninanews.com/website/News/Details?Key=1332630",
+          "originalTitle": "دائرة الكتاب العدول تعلن إطلاق نظام الباركود (QR) التلقائي ضمن المعاملات الصادرة من دوائرها المؤتمتة",
+          "title": "伊拉克司法部公证部门启用自动二维码，强化电子公证文书核验",
+          "kind": "新闻",
+          "analysis": {
+            "sector": "政务与监管",
+            "facts": "伊拉克司法部公证部门宣布，在已经实现电子自动化的公证办公室签发的业务文书中启用自动生成的 QR 码，便于验证文书真实性和完整性；未披露系统供应商或预算。",
+            "impact": "公证文书数字化与防伪验证是政务可信服务的具体应用。随着跨部门查询和文书电子化范围扩大，安全身份管理、政务云承载、数据备份和系统集成可能成为配套议题。",
+            "outlook": "未来一至两个季度重点观察应用是否扩展至更多公证办公室及其他司法业务。若出现统一验证接口或跨机关共享标准，再研判新增信息化需求。当前仅确认已自动化办公点启用该功能。",
+            "watch": "跟踪司法部后续覆盖范围、验证流程和技术标准；核对相关采购是否独立发布，不将功能上线等同新招标。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-22",
@@ -83,15 +66,6 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdTA5bXlqM3VtZi1BQ183OEhPYzhURThXdTkyRHdWVkF4TGJmZUMzc0RJajVlV0FnNGdEVkVlclBORjNPaUpiRUpFWWxod28wcmJRWFRpOWUxLTZZNlhRaVplRXdIR1lKZ3NqWG14RU1UbEFwSFllNjdvZ2hiZnQ0dnI2RjJYZWZwaHdKN1pJNGsyNy05djR2RVk5ZWdRLVNhYURGb2UwM19tY1JaVGQyRmVUWDQ0c3lZcTVEZjhqNXRETDZFcnBwR1k0b2Y4bTQ?oc=5",
           "originalTitle": "Strengthening Jordan’s capacities to counter nuclear and radiological terrorism and emerging technology threats - Welcome to the United Nations",
           "title": "加强约旦应对核与放射性恐怖主义及新兴技术威胁的能力",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-22",
-          "country": "LB",
-          "source": "The Defense Post",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WSEpPZ1U0cFplREhjMGM4RXg5U3M5R1hmT19qdEVrVFNUVERid2RZQmRTTDNiTTVtM0dHb3JLamhYWXZ5cThLdUFxMkh5aWszaUo3eXpVZUk3dVlxdjZ0dGpscFNuR04wSzJrTy1n?oc=5",
-          "originalTitle": "Germany, Three Other Allies in Talks to Join UK-Led Arms Buying Scheme: Report - The Defense Post",
-          "title": "据报道，德国与另外三个盟国正就加入英国主导的武器采购计划进行谈判",
           "kind": "新闻"
         }
       ],
@@ -238,8 +212,18 @@
           "source": "伊拉克中央银行 CBI",
           "url": "https://cbi.iq/news/view/3433",
           "originalTitle": "المنصة الرقمية لكتب الكفاءة المالية وخطط التمويل",
-          "title": "财务效率文件与融资计划的数字平台",
-          "kind": "官方披露"
+          "title": "伊拉克央行完成融资计划数字平台与安全电子文书系统的对接",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "金融与金融科技",
+            "facts": "伊拉克央行公告称，财务能力文书与融资计划数字平台已经完成与电子安全文书系统的集成。公告本身没有披露供应商、金额或银行端强制上线时间。",
+            "impact": "数字文书的可信流转对系统互联、身份认证、加密、审计留痕与业务连续性提出需求。对于银行ICT，应先了解央行接口和合规要求，再评估网络安全、存储与灾备等组合方案的适用性。",
+            "outlook": "如果后续监管文件要求商业银行接入，未来一至两个季度可能出现接口改造或安全验证需求；未见实施范围前不能将其视为已确认采购。",
+            "watch": "关注央行正式通函、接口标准、银行端实施时间与验收要求；与银行客户核对存量系统及合规缺口。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-21",
@@ -252,12 +236,41 @@
         },
         {
           "date": "2026-12-21",
+          "country": "JO",
+          "source": "Partex.AI 公司公告",
+          "url": "https://partex.ai/newsroom/partex-ai-acquires-altibbi",
+          "originalTitle": "Partex.AI acquires Altibbi, MENA's largest digital health platform",
+          "title": "德国生命科学AI企业 Partex.AI 收购约旦数字医疗平台 Altibbi",
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "行业数字化",
+            "facts": "Partex.AI 发布收购 Altibbi 的公告，计划结合生命科学 AI 能力和 Altibbi 的阿语医疗咨询平台。公告未披露交易金额、算力采购规模或本地技术供应商。",
+            "impact": "阿语垂直医疗平台结合行业 AI，可能推动安全推理环境、医疗数据治理、访问控制与运营连续性需求。约旦医疗及云服务客户可关注其合规部署路径，不能据此认定平台将在约旦建设新数据中心。",
+            "outlook": "未来一至两个季度若产品发布、更大范围的医疗机构接入或本地基础设施扩容计划落地，相关云、网络与存储需求才更清晰；并购本身不等于ICT设备采购。",
+            "watch": "跟踪产品整合路线、数据托管地域、医院及保险机构合作和合规文件；具体验证是否有公开技术采购。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-21",
           "country": "IQ",
-          "source": "IraqiNews",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbklvbEFlTEtlazVCSkthSFJiX094ekZ2YnE4TDdzMmRvRXNDVWUtMWFtZW8yeWtEbVFaTVRoX04yR18tb3AwNUV0bEZiQURuT3J0NnpyQXo0TWhoRlBWdmJ1djlXY1RlZEFkZUpjYV81TkEtQXBPYm11cE1Ud1pBVlJYVXpaRTFfLUUw?oc=5",
-          "originalTitle": "AI-powered hacking kits supercharge cyber criminals - IraqiNews",
-          "title": "AI驱动的黑客工具包极大助长了网络犯罪分子 - IraqiNews",
-          "kind": "新闻"
+          "source": "伊拉克通信部（NINA 转述）",
+          "url": "https://ninanews.com/website/News/Details?key=1332520",
+          "originalTitle": "وزير الاتصالات يطلق خدمة تفعيل نقاط تبادل الانترنت الـ(IXP)",
+          "title": "伊拉克通信部宣布启用互联网交换点（IXP）服务，推动境内流量本地化",
+          "kind": "新闻",
+          "analysis": {
+            "sector": "运营商与网络",
+            "facts": "伊拉克通信部长宣布启用 IXP 服务。通信部称其目的为促进国内数据交换、流量本地化和本地网络容量利用；未披露设备、预算或参与网络名单。",
+            "impact": "若更多运营商和 ISP 开展本地互联，城域交换、IP 承载、网络可观测性及 CDN、内容本地托管可能形成协同需求。可与运营商、ITPC 和数据中心客户讨论实际接入架构，而非直接推断有新增设备订单。",
+            "outlook": "未来一至三个月关注是否新增互联参与方、交换流量是否实际增长，以及接入规则是否公开；如保持现有规模，新增基础设施需求可能有限。此公告不证明伊拉克首次部署 IXP。",
+            "watch": "核对通信部后续技术公告、IXP 参与网络及公开流量统计；确认可采购范围和预算后再进入机会评估。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-21",
@@ -270,57 +283,22 @@
         },
         {
           "date": "2026-12-21",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOFpvMGdmOHFjMk1lR245b2lMSFQ1MnlHMWFES1FCeGx3dnlBbW1zXzJua2JLU0FIMXBidTJLLWR0bDhaT25tdU95WnNwYmxKamlfZW5wSE9FLTg3UGZBdGppSi0zcUF1TXZuNWl5OWRfT3libUhNZk9qZ1I1Tl85TWQxV05Zdw?oc=5",
-          "originalTitle": "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7 - Yahoo Sports",
-          "title": "乔丹·洛夫贡献3次达阵，包装工队28-7击败海豚队 - 雅虎体育",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-21",
-          "country": "JO",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcGFvcmlJdlhYUmluWFBsbll0cTRkN1loS3Qya1N6OVRRSzllN0RLaEVxZk43Rkh5c0FwQnNlbllBWUhsSk5lY3d4MmhrQ01rdlpJeEMwMGgtcjdRblBjUUh0aEZ1ZUUzLWN2YUo5dnFDbjlxYWVMc09QY2JHZXpXcU9lNFFLVU10ZjQ4VDdMSF91SC1JLVE?oc=5",
-          "originalTitle": "Lions vs Vikings Anytime Touchdown Props: Jameson Williams, Jordan Addison - Yahoo Sports",
-          "title": "雄狮队对阵维京人队随时达阵投注：詹姆森·威廉姆斯、乔丹·艾迪生 - 雅虎体育",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-21",
-          "country": "JO",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0preTA3bkNlcHZSWExIcFU3Njc4RU4xVHpHTjgxYlc2akVmVnQyWENudXczZlg0c3FkR0JhOUtEZjV2T0tNX29MRm44WkpCdjZ1aHBzTTN6LVNqeHQtTnk1UFNKVC1DbmZQSjFHdlNDalloaXdjWGR4ZXRuN1MyZXFRSE5mMnlJQkpjdzIwWVd1dExaM2NUSHdfV2RJYjhyanZINGtJZ24tQjc5dUZr?oc=5",
-          "originalTitle": "Private Equity’s Zombie Crisis Is Coming for Cyber Security - Bloomberg.com",
-          "title": "私募股权的僵尸危机正在逼近网络安全领域 - 彭博社",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-21",
-          "country": "JO",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEZsTWRzRE40cDBTc0hlSVdZdDFPZFQ2d3JCSFZLYU5HM1dIT3NfdUg3NTEyck41d1JmZ0JzeC14czJrYnFPUVpFUzgyT1hpUGNBNGxNRlJaT0F5X0pmV1NydzF5amEzV2JMSUhnV1ZYYmxsYkxSQkxsLXEtRGhqU2NTNWdYaXFoNC1UU3RBNDEweDhUR1FWSXZMOVVoUFNhUXM0cDBxTXRXV2lTUmhvdG1pQUo?oc=5",
-          "originalTitle": "Private Equity’s Woes Are Becoming a Cybersecurity Risk - Bloomberg.com",
-          "title": "私募股权的困境正成为网络安全风险 - 彭博社",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-21",
-          "country": "JO",
-          "source": "وكالة الانباء الاردنية",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORWgyVV9sVmlhZ0VmR2ktVVdmQXQ5MGJORjUxNnpOQ0tIbDFYLXhBcXFLZEdzNnY0VkRpWlJRV3IzcVZpaWdWNWxnT1FrREZFb0YyekFlZ2UwN21rN25IcmtnbkVtV3dpODJMSW9rRnNCRUttQlF0U2VmQ1VmSWlfT3FXT3h2cHlNc2JGb2dmcUQ0QWx5a0tzTTRnbGFxOTIxQTBoOFBqZi1ibUxTSXZPVU9SZzltdmJBenZEWEwyeVo5eXREbXl0OA?oc=5",
-          "originalTitle": "Orange Jordan Organizes Three Networking Meetups to Support Startups Across Kingdom - وكالة الانباء الاردنية",
-          "title": "Orange约旦组织三场交流见面会，支持约旦全国各地的初创企业",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-12-21",
           "country": "LB",
-          "source": "Naharnet",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUVCSG9PYU5EUUJxNmltdm5nV1Y1aDVMZFU5Qms3NHdNLWVpdElZQ01RWUZSdUZjQzFGSVd4UU4wVk05VEVfSGYtS1kxWmZKRlIwQkJ1bVZoQTBVckNUeEE1SU1WOHphY1VyVU9zSGxybi1naE9QLUpyLTNSak9CX041cTNnbDFSMUdBOTg1MVNXYmJCYmVCWWw3bGt2eGVlbDVjUXQxVUhUR2otY2V1T3pRSkhsZ2lhaEtldQ?oc=5",
-          "originalTitle": "Eisenkot heads to Florida to rebuild US support at high-stakes meeting with Trump - Naharnet",
-          "title": "艾森科特前往佛罗里达，将在与特朗普的高风险会晤中重建美国的支持",
-          "kind": "新闻"
+          "source": "SMEX 行业调查",
+          "url": "https://smex.org/lebanons-internet-map-how-are-expansion-priorities-set/",
+          "originalTitle": "Lebanon’s Internet Map… How Are Expansion Priorities Set?",
+          "title": "黎巴嫩固网与5G扩展优先级：SMEX 调查关注体验差异与覆盖公平性",
+          "kind": "新闻",
+          "analysis": {
+            "sector": "运营商与网络",
+            "facts": "SMEX 的调查指出不同区域5G用户体验不均；据其采访的通信部人士，首期覆盖考虑人口、需求和固网缺口，未来扩展仍取决于政府安排及投资。调查还强调光纤仍是网络基础。",
+            "impact": "若运营商后续扩容，用户实际体验、传输回程能力与站点供电可能比单一覆盖指标更重要。可以针对 Alfa、touch 与 Ogero 分别核对无线优化、光传输和数字能源需求，避免把全国覆盖规划等同已获资金。",
+            "outlook": "2027 年重点城市覆盖能否按计划扩展，有赖财政与实施条件。若新城市清单和部署计划公布，可评估 RAN、光纤与站点改造的组合空间；当前没有新增招标证据。",
+            "watch": "跟踪通信部和 TRA 官方部署地图、监管文件、运营商正式扩容与采购公告；区分现有捐赠站点和未来新采购。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          }
         }
       ],
       "checkedAt": "2026-12-21T12:52:50+00:00",

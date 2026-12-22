@@ -87,4 +87,71 @@ class WeeklyTests(unittest.TestCase):
             p=Path(t)/"legacy/weekly";p.mkdir(parents=True)
             (p/"2026-W51.json").write_text(json.dumps({"issue":"2026-W51","days":[{"date":"2026-12-14"}]*7}))
             with self.assertRaises(SystemExit):mail.edition("2026-W51")
+
+
+class EditorialTests(unittest.TestCase):
+    def test_reject_retained_wrong_geography_without_losing_legitimate_jordan(self):
+        from editorial_analysis import reject
+        bad=row("2026-12-21","乔丹完成达阵")
+        bad.update(country="JO",source="Yahoo Sports",originalTitle="Jordan Love accounts for 3 TDs")
+        good=row("2026-12-21","约旦运营商宣布网络升级")
+        good.update(country="JO",source="运营商",originalTitle="Jordan telecom network upgrade",url="https://example.gov/jo")
+        self.assertTrue(reject(bad));self.assertFalse(reject(good))
+        report=w.make_report({"days":{"2026-12-21":{"items":[bad,good]}}},date(2026,12,28))
+        self.assertEqual(report["stats"]["news"],1)
+        self.assertEqual(report["days"][0]["pending"],0)
+        self.assertIn("约旦运营商",w.render(report))
+        self.assertNotIn("乔丹完成达阵",w.render(report))
+
+    def test_model_enrichment_is_bounded_validated_and_cached(self):
+        from editorial_analysis import enrich
+        r=row("2026-12-22","伊拉克通信网络升级")
+        r["originalTitle"]="Iraq telecom upgrade"
+        data={"2026-12-22":{"items":[r]}}
+        a={"sector":"运营商与网络","facts":"消息只披露了通信网络升级，尚无更多详情。","impact":"运营商有可能评估光传输与网络优化需求。","outlook":"后续如果公布范围，才可评估项目资金与实施时间。","watch":"核对客户信息、正式招标公告与技术要求。"}
+        calls=[]
+        def fake(payload,*args):
+            calls.append(payload)
+            return [{"id":[],**a},{"id":payload[0]["id"],**a}]
+        with patch.dict("os.environ",{"LLM_API_KEY":"fake","LLM_BASE_URL":"https://api.moonshot.cn/v1"}):
+            enrich(data,date(2026,12,22),client=fake,fetch=lambda r:"")
+            enrich(data,date(2026,12,22),client=fake,fetch=lambda r:"")
+        self.assertEqual(len(calls),1)
+        self.assertEqual(r["analysis"]["basis"],"标题")
+        self.assertEqual(r["analysis"]["confidence"],"有限（仅标题）")
+        # Verified original links, separate analysis labels, no changed mail cadence.
+        rep=w.make_report({"days":data},date(2026,12,28));web=w.render(rep);email=mail.build_email_html(rep["issue"],"https://example.org/issue",False,rep)
+        for out in (web,email):
+            self.assertIn("对我们的启示",out)
+            self.assertIn("趋势预判",out)
+            self.assertIn("https://example.gov/news",out)
+            self.assertEqual(out.count(a["impact"]),1)
+            self.assertIn("跟踪建议",out)
+
+    def test_unverified_numbers_and_api_failure_leave_raw_news(self):
+        from editorial_analysis import enrich
+        r=row("2026-12-22","伊拉克通信网络升级");r["originalTitle"]="Iraq telecom upgrade"
+        data={"2026-12-22":{"items":[r]}}
+        a={"sector":"运营商与网络","facts":"通信网络升级将投资500万美元。","impact":"运营商有可能评估光传输与网络优化需求。","outlook":"后续如果公布范围，才可评估项目资金与实施时间。","watch":"核对客户信息、正式招标公告与技术要求。"}
+        with patch.dict("os.environ",{"LLM_API_KEY":"fake","LLM_BASE_URL":"https://api.moonshot.cn/v1"}):
+            enrich(data,date(2026,12,22),client=lambda p,*args:[{"id":p[0]["id"],**a}],fetch=lambda r:"")
+            self.assertNotIn("analysis",r)
+            enrich(data,date(2026,12,22),client=lambda *args:(_ for _ in ()).throw(RuntimeError()),fetch=lambda r:"")
+        self.assertEqual(r["title"],"伊拉克通信网络升级")
+        self.assertNotIn("analysis",r)
+
 if __name__=="__main__":unittest.main()
+
+class AnalysisStarterTests(unittest.TestCase):
+    def test_seed_has_all_three_markets_and_dated_source(self):
+        seeds=json.loads((ROOT/"config/daily-editorial-seed.json").read_text())
+        self.assertEqual({r["country"] for r in seeds},{"IQ","JO","LB"})
+        doc={"days":{}}
+        for r in seeds:
+            self.assertTrue(w.safe_url(r["url"]))
+            self.assertTrue(w.normalize(r["analysis"],"来源正文","编辑核验研判"))
+            doc["days"].setdefault(r["date"],{"items":[]})["items"].append(r)
+        rep=w.make_report(doc,date(2026,12,28))
+        self.assertEqual(rep["stats"]["news"],5)
+        self.assertEqual(len(rep["days"]),7)
+        self.assertTrue(any("重点趋势预判" in line for line in rep["summary"]))
