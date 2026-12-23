@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "reviewedAt": "2026-12-19",
-  "snapshotAt": "2026-12-22T12:33:02.193Z",
+  "snapshotAt": "2026-12-23T12:08:20.141Z",
   "sources": {
     "zain": {
       "label": "Zain Group",
@@ -39,7 +39,7 @@
   "checks": {
     "zain": {
       "status": "unavailable",
-      "checkedAt": "2026-12-22T12:33:02.193Z",
+      "checkedAt": "2026-12-23T12:08:20.141Z",
       "latest": {
         "label": "2026 Q3 投资者报告",
         "url": "https://d30ezutk4plts9.cloudfront.net/media/documents/Zain_IR_deck__-_Q3_2026.pdf"
@@ -47,7 +47,7 @@
     },
     "ooredoo": {
       "status": "unavailable",
-      "checkedAt": "2026-12-22T12:33:02.193Z",
+      "checkedAt": "2026-12-23T12:08:20.141Z",
       "latest": {
         "label": "2026 9M 业绩简报",
         "url": "https://www.ooredoo.com/wp-content/uploads/2026/11/ORDS_Presentation_-9M-2026_FINAL.pdf"
@@ -55,7 +55,7 @@
     },
     "orange": {
       "status": "reviewed",
-      "checkedAt": "2026-12-22T12:33:02.193Z",
+      "checkedAt": "2026-12-23T12:08:20.141Z",
       "latest": {
         "label": "2026 Q3 经审阅财报",
         "url": "https://orange.jo/sites/default/files/financial-statements-reports/Jordan%20Telecommunications%20Company%20-%20September%202026%20-%20Final%20Copy.pdf"
@@ -63,7 +63,7 @@
     },
     "beyon": {
       "status": "reviewed",
-      "checkedAt": "2026-12-22T12:33:02.193Z",
+      "checkedAt": "2026-12-23T12:08:20.141Z",
       "latest": {
         "label": "2026 Q3 交易所财报 · 约旦分部",
         "url": "https://bahrainbourse.com/NewAttachments/04112026074526/04112026074526_File1.pdf#page=17"
@@ -71,7 +71,7 @@
     },
     "asiacell": {
       "status": "unavailable",
-      "checkedAt": "2026-12-22T12:33:02.193Z",
+      "checkedAt": "2026-12-23T12:08:20.141Z",
       "latest": {
         "label": "2026 Q3 公司财报（阿语）",
         "url": "https://www.asiacell.com/resources/pdf/Q3-2026-ar.pdf#page=2"

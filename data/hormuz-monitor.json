@@ -1,7 +1,7 @@
 {
   "meta": {
-    "snapshotAt": "2026-12-20T19:55:45.611Z",
-    "portwatchAsOf": "2026-12-13",
+    "snapshotAt": "2026-12-23T12:08:19.791Z",
+    "portwatchAsOf": "2026-12-20",
     "publisher": "International Monetary Fund, PortWatch"
   },
   "daily": [
@@ -3274,10 +3274,45 @@
       "date": "2026-12-13",
       "total": 1,
       "tanker": 0
+    },
+    {
+      "date": "2026-12-14",
+      "total": 5,
+      "tanker": 1
+    },
+    {
+      "date": "2026-12-15",
+      "total": 1,
+      "tanker": 0
+    },
+    {
+      "date": "2026-12-16",
+      "total": 2,
+      "tanker": 0
+    },
+    {
+      "date": "2026-12-17",
+      "total": 7,
+      "tanker": 1
+    },
+    {
+      "date": "2026-12-18",
+      "total": 2,
+      "tanker": 0
+    },
+    {
+      "date": "2026-12-19",
+      "total": 6,
+      "tanker": 2
+    },
+    {
+      "date": "2026-12-20",
+      "total": 3,
+      "tanker": 0
     }
   ],
   "advisories": {
-    "checkedAt": "2026-12-22T12:33:02.008Z",
+    "checkedAt": "2026-12-23T12:08:19.861Z",
     "notices": [
       {
         "id": "2026-011",

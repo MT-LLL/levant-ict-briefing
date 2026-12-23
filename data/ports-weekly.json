@@ -1,8 +1,8 @@
 {
   "meta": {
     "publisher": "国际货币基金组织（IMF）PortWatch",
-    "extractedAt": "2026-12-20T19:55:47.319Z",
-    "latestDailyDate": "2026-12-11",
+    "extractedAt": "2026-12-23T12:08:23.205Z",
+    "latestDailyDate": "2026-12-18",
     "startDate": "2024-01-01",
     "weekDefinition": "周一至周日；周度值为官方日度值求和",
     "yoyDefinition": "与 52 周前（364 天前）的同星期窗口比较，仅比较完整周",
@@ -22,7 +22,7 @@
       "nameEn": "Al Basrah",
       "name": "巴士拉港",
       "locode": "IQ BSR",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -1710,9 +1710,20 @@
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
+          "days": 7,
+          "complete": true,
+          "portcalls": 0,
+          "container": 0,
+          "tanker": 0,
+          "imports": 0,
+          "exports": 0
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
           "days": 5,
           "complete": false,
-          "portcalls": 0,
+          "portcalls": 1,
           "container": 0,
           "tanker": 0,
           "imports": 0,
@@ -1726,7 +1737,7 @@
       "nameEn": "Basrah Oil Terminal",
       "name": "巴士拉油码头",
       "locode": "—",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -3414,9 +3425,20 @@
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
+          "days": 7,
+          "complete": true,
+          "portcalls": 1,
+          "container": 0,
+          "tanker": 0,
+          "imports": 0,
+          "exports": 0
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
           "days": 5,
           "complete": false,
-          "portcalls": 1,
+          "portcalls": 0,
           "container": 0,
           "tanker": 0,
           "imports": 0,
@@ -3430,7 +3452,7 @@
       "nameEn": "Umm Qasr",
       "name": "乌姆盖斯尔港",
       "locode": "IQ UQR",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -3440,8 +3462,8 @@
           "portcalls": 49,
           "container": 16,
           "tanker": 22,
-          "imports": 336312,
-          "exports": 248150
+          "imports": 336285,
+          "exports": 248148
         },
         {
           "weekStart": "2024-01-08",
@@ -3451,8 +3473,8 @@
           "portcalls": 48,
           "container": 14,
           "tanker": 26,
-          "imports": 201758,
-          "exports": 250562
+          "imports": 201749,
+          "exports": 250561
         },
         {
           "weekStart": "2024-01-15",
@@ -3462,8 +3484,8 @@
           "portcalls": 44,
           "container": 10,
           "tanker": 27,
-          "imports": 133260,
-          "exports": 276566
+          "imports": 133231,
+          "exports": 276564
         },
         {
           "weekStart": "2024-01-22",
@@ -3473,8 +3495,8 @@
           "portcalls": 62,
           "container": 18,
           "tanker": 34,
-          "imports": 353964,
-          "exports": 396656
+          "imports": 353916,
+          "exports": 396741
         },
         {
           "weekStart": "2024-01-29",
@@ -3484,8 +3506,8 @@
           "portcalls": 50,
           "container": 14,
           "tanker": 26,
-          "imports": 254435,
-          "exports": 244749
+          "imports": 254410,
+          "exports": 244765
         },
         {
           "weekStart": "2024-02-05",
@@ -3495,8 +3517,8 @@
           "portcalls": 53,
           "container": 13,
           "tanker": 35,
-          "imports": 232941,
-          "exports": 468954
+          "imports": 232911,
+          "exports": 468968
         },
         {
           "weekStart": "2024-02-12",
@@ -3506,8 +3528,8 @@
           "portcalls": 49,
           "container": 12,
           "tanker": 28,
-          "imports": 410816,
-          "exports": 260455
+          "imports": 410777,
+          "exports": 260506
         },
         {
           "weekStart": "2024-02-19",
@@ -3517,8 +3539,8 @@
           "portcalls": 55,
           "container": 14,
           "tanker": 29,
-          "imports": 234777,
-          "exports": 237005
+          "imports": 234746,
+          "exports": 237026
         },
         {
           "weekStart": "2024-02-26",
@@ -3528,8 +3550,8 @@
           "portcalls": 66,
           "container": 14,
           "tanker": 42,
-          "imports": 308981,
-          "exports": 469555
+          "imports": 308941,
+          "exports": 469658
         },
         {
           "weekStart": "2024-03-04",
@@ -3539,8 +3561,8 @@
           "portcalls": 59,
           "container": 12,
           "tanker": 35,
-          "imports": 280439,
-          "exports": 441659
+          "imports": 280415,
+          "exports": 441674
         },
         {
           "weekStart": "2024-03-11",
@@ -3550,8 +3572,8 @@
           "portcalls": 52,
           "container": 9,
           "tanker": 33,
-          "imports": 357697,
-          "exports": 420935
+          "imports": 357664,
+          "exports": 420975
         },
         {
           "weekStart": "2024-03-18",
@@ -3561,8 +3583,8 @@
           "portcalls": 53,
           "container": 9,
           "tanker": 36,
-          "imports": 219722,
-          "exports": 492088
+          "imports": 219690,
+          "exports": 492092
         },
         {
           "weekStart": "2024-03-25",
@@ -3572,8 +3594,8 @@
           "portcalls": 64,
           "container": 11,
           "tanker": 40,
-          "imports": 316645,
-          "exports": 421293
+          "imports": 316603,
+          "exports": 421339
         },
         {
           "weekStart": "2024-04-01",
@@ -3583,8 +3605,8 @@
           "portcalls": 70,
           "container": 14,
           "tanker": 43,
-          "imports": 256087,
-          "exports": 484729
+          "imports": 256079,
+          "exports": 484713
         },
         {
           "weekStart": "2024-04-08",
@@ -3594,8 +3616,8 @@
           "portcalls": 58,
           "container": 9,
           "tanker": 38,
-          "imports": 290904,
-          "exports": 401684
+          "imports": 290876,
+          "exports": 401725
         },
         {
           "weekStart": "2024-04-15",
@@ -3605,8 +3627,8 @@
           "portcalls": 52,
           "container": 8,
           "tanker": 37,
-          "imports": 180601,
-          "exports": 468508
+          "imports": 180586,
+          "exports": 468528
         },
         {
           "weekStart": "2024-04-22",
@@ -3616,8 +3638,8 @@
           "portcalls": 62,
           "container": 12,
           "tanker": 41,
-          "imports": 272494,
-          "exports": 500716
+          "imports": 272459,
+          "exports": 500794
         },
         {
           "weekStart": "2024-04-29",
@@ -3627,8 +3649,8 @@
           "portcalls": 62,
           "container": 11,
           "tanker": 41,
-          "imports": 317062,
-          "exports": 346206
+          "imports": 317059,
+          "exports": 346212
         },
         {
           "weekStart": "2024-05-06",
@@ -3638,8 +3660,8 @@
           "portcalls": 63,
           "container": 12,
           "tanker": 38,
-          "imports": 320690,
-          "exports": 449044
+          "imports": 320655,
+          "exports": 449082
         },
         {
           "weekStart": "2024-05-13",
@@ -3649,8 +3671,8 @@
           "portcalls": 65,
           "container": 10,
           "tanker": 42,
-          "imports": 286844,
-          "exports": 462004
+          "imports": 286797,
+          "exports": 462060
         },
         {
           "weekStart": "2024-05-20",
@@ -3660,8 +3682,8 @@
           "portcalls": 67,
           "container": 12,
           "tanker": 45,
-          "imports": 434682,
-          "exports": 489787
+          "imports": 434617,
+          "exports": 489777
         },
         {
           "weekStart": "2024-05-27",
@@ -3671,8 +3693,8 @@
           "portcalls": 75,
           "container": 11,
           "tanker": 48,
-          "imports": 323936,
-          "exports": 682089
+          "imports": 323879,
+          "exports": 682195
         },
         {
           "weekStart": "2024-06-03",
@@ -3682,8 +3704,8 @@
           "portcalls": 70,
           "container": 9,
           "tanker": 51,
-          "imports": 334434,
-          "exports": 472525
+          "imports": 334377,
+          "exports": 472602
         },
         {
           "weekStart": "2024-06-10",
@@ -3693,8 +3715,8 @@
           "portcalls": 71,
           "container": 11,
           "tanker": 52,
-          "imports": 297608,
-          "exports": 545821
+          "imports": 297562,
+          "exports": 545852
         },
         {
           "weekStart": "2024-06-17",
@@ -3704,8 +3726,8 @@
           "portcalls": 63,
           "container": 12,
           "tanker": 42,
-          "imports": 281023,
-          "exports": 488138
+          "imports": 281004,
+          "exports": 488179
         },
         {
           "weekStart": "2024-06-24",
@@ -3715,8 +3737,8 @@
           "portcalls": 66,
           "container": 13,
           "tanker": 43,
-          "imports": 265951,
-          "exports": 497302
+          "imports": 265906,
+          "exports": 497340
         },
         {
           "weekStart": "2024-07-01",
@@ -3726,8 +3748,8 @@
           "portcalls": 71,
           "container": 12,
           "tanker": 48,
-          "imports": 298477,
-          "exports": 550940
+          "imports": 298435,
+          "exports": 551025
         },
         {
           "weekStart": "2024-07-08",
@@ -3737,8 +3759,8 @@
           "portcalls": 65,
           "container": 10,
           "tanker": 44,
-          "imports": 306750,
-          "exports": 547776
+          "imports": 306718,
+          "exports": 547796
         },
         {
           "weekStart": "2024-07-15",
@@ -3748,8 +3770,8 @@
           "portcalls": 62,
           "container": 10,
           "tanker": 40,
-          "imports": 213414,
-          "exports": 506481
+          "imports": 213379,
+          "exports": 506572
         },
         {
           "weekStart": "2024-07-22",
@@ -3759,8 +3781,8 @@
           "portcalls": 56,
           "container": 10,
           "tanker": 35,
-          "imports": 309626,
-          "exports": 389400
+          "imports": 309609,
+          "exports": 389383
         },
         {
           "weekStart": "2024-07-29",
@@ -3770,8 +3792,8 @@
           "portcalls": 60,
           "container": 9,
           "tanker": 41,
-          "imports": 254206,
-          "exports": 465714
+          "imports": 254165,
+          "exports": 465734
         },
         {
           "weekStart": "2024-08-05",
@@ -3781,7 +3803,7 @@
           "portcalls": 65,
           "container": 10,
           "tanker": 43,
-          "imports": 311294,
+          "imports": 311256,
           "exports": 504958
         },
         {
@@ -3792,8 +3814,8 @@
           "portcalls": 64,
           "container": 10,
           "tanker": 44,
-          "imports": 277554,
-          "exports": 406554
+          "imports": 277519,
+          "exports": 406624
         },
         {
           "weekStart": "2024-08-19",
@@ -3803,8 +3825,8 @@
           "portcalls": 73,
           "container": 10,
           "tanker": 52,
-          "imports": 279364,
-          "exports": 764557
+          "imports": 279325,
+          "exports": 764611
         },
         {
           "weekStart": "2024-08-26",
@@ -3814,8 +3836,8 @@
           "portcalls": 67,
           "container": 13,
           "tanker": 42,
-          "imports": 354132,
-          "exports": 470663
+          "imports": 354112,
+          "exports": 470682
         },
         {
           "weekStart": "2024-09-02",
@@ -3825,8 +3847,8 @@
           "portcalls": 78,
           "container": 14,
           "tanker": 45,
-          "imports": 437986,
-          "exports": 587808
+          "imports": 437928,
+          "exports": 587884
         },
         {
           "weekStart": "2024-09-09",
@@ -3836,8 +3858,8 @@
           "portcalls": 57,
           "container": 9,
           "tanker": 41,
-          "imports": 205705,
-          "exports": 479227
+          "imports": 205685,
+          "exports": 479243
         },
         {
           "weekStart": "2024-09-16",
@@ -3847,8 +3869,8 @@
           "portcalls": 50,
           "container": 6,
           "tanker": 34,
-          "imports": 270616,
-          "exports": 539319
+          "imports": 270595,
+          "exports": 539350
         },
         {
           "weekStart": "2024-09-23",
@@ -3858,8 +3880,8 @@
           "portcalls": 74,
           "container": 12,
           "tanker": 43,
-          "imports": 532095,
-          "exports": 634150
+          "imports": 532071,
+          "exports": 634179
         },
         {
           "weekStart": "2024-09-30",
@@ -3869,8 +3891,8 @@
           "portcalls": 60,
           "container": 12,
           "tanker": 33,
-          "imports": 366898,
-          "exports": 301500
+          "imports": 366859,
+          "exports": 301564
         },
         {
           "weekStart": "2024-10-07",
@@ -3880,8 +3902,8 @@
           "portcalls": 70,
           "container": 11,
           "tanker": 48,
-          "imports": 347473,
-          "exports": 508819
+          "imports": 347428,
+          "exports": 508830
         },
         {
           "weekStart": "2024-10-14",
@@ -3891,8 +3913,8 @@
           "portcalls": 70,
           "container": 16,
           "tanker": 35,
-          "imports": 339301,
-          "exports": 446540
+          "imports": 339260,
+          "exports": 446556
         },
         {
           "weekStart": "2024-10-21",
@@ -3902,8 +3924,8 @@
           "portcalls": 58,
           "container": 9,
           "tanker": 37,
-          "imports": 367960,
-          "exports": 385233
+          "imports": 367931,
+          "exports": 385255
         },
         {
           "weekStart": "2024-10-28",
@@ -3913,8 +3935,8 @@
           "portcalls": 64,
           "container": 10,
           "tanker": 40,
-          "imports": 191261,
-          "exports": 381950
+          "imports": 191219,
+          "exports": 381984
         },
         {
           "weekStart": "2024-11-04",
@@ -3924,8 +3946,8 @@
           "portcalls": 49,
           "container": 13,
           "tanker": 24,
-          "imports": 346101,
-          "exports": 247335
+          "imports": 346083,
+          "exports": 247336
         },
         {
           "weekStart": "2024-11-11",
@@ -3935,8 +3957,8 @@
           "portcalls": 74,
           "container": 14,
           "tanker": 45,
-          "imports": 237005,
-          "exports": 620670
+          "imports": 236975,
+          "exports": 620666
         },
         {
           "weekStart": "2024-11-18",
@@ -3946,8 +3968,8 @@
           "portcalls": 61,
           "container": 12,
           "tanker": 36,
-          "imports": 379424,
-          "exports": 371212
+          "imports": 379393,
+          "exports": 371254
         },
         {
           "weekStart": "2024-11-25",
@@ -3957,8 +3979,8 @@
           "portcalls": 52,
           "container": 14,
           "tanker": 27,
-          "imports": 245963,
-          "exports": 256533
+          "imports": 245924,
+          "exports": 256618
         },
         {
           "weekStart": "2024-12-02",
@@ -3968,8 +3990,8 @@
           "portcalls": 61,
           "container": 12,
           "tanker": 36,
-          "imports": 266919,
-          "exports": 453319
+          "imports": 266880,
+          "exports": 453382
         },
         {
           "weekStart": "2024-12-09",
@@ -3979,8 +4001,8 @@
           "portcalls": 68,
           "container": 14,
           "tanker": 41,
-          "imports": 374280,
-          "exports": 379465
+          "imports": 374218,
+          "exports": 379480
         },
         {
           "weekStart": "2024-12-16",
@@ -3990,8 +4012,8 @@
           "portcalls": 66,
           "container": 14,
           "tanker": 40,
-          "imports": 238319,
-          "exports": 502358
+          "imports": 238275,
+          "exports": 502423
         },
         {
           "weekStart": "2024-12-23",
@@ -4001,8 +4023,8 @@
           "portcalls": 61,
           "container": 13,
           "tanker": 32,
-          "imports": 376220,
-          "exports": 435712
+          "imports": 376197,
+          "exports": 435731
         },
         {
           "weekStart": "2024-12-30",
@@ -4012,8 +4034,8 @@
           "portcalls": 57,
           "container": 11,
           "tanker": 30,
-          "imports": 390597,
-          "exports": 280923
+          "imports": 390573,
+          "exports": 280940
         },
         {
           "weekStart": "2025-01-06",
@@ -4023,8 +4045,8 @@
           "portcalls": 67,
           "container": 13,
           "tanker": 39,
-          "imports": 431400,
-          "exports": 403883
+          "imports": 431354,
+          "exports": 403947
         },
         {
           "weekStart": "2025-01-13",
@@ -4034,8 +4056,8 @@
           "portcalls": 61,
           "container": 14,
           "tanker": 35,
-          "imports": 297743,
-          "exports": 442179
+          "imports": 297717,
+          "exports": 442225
         },
         {
           "weekStart": "2025-01-20",
@@ -4045,8 +4067,8 @@
           "portcalls": 60,
           "container": 16,
           "tanker": 32,
-          "imports": 349979,
-          "exports": 355030
+          "imports": 349949,
+          "exports": 355070
         },
         {
           "weekStart": "2025-01-27",
@@ -4056,8 +4078,8 @@
           "portcalls": 59,
           "container": 13,
           "tanker": 37,
-          "imports": 352714,
-          "exports": 471496
+          "imports": 352677,
+          "exports": 471510
         },
         {
           "weekStart": "2025-02-03",
@@ -4067,8 +4089,8 @@
           "portcalls": 63,
           "container": 17,
           "tanker": 32,
-          "imports": 400902,
-          "exports": 350437
+          "imports": 400849,
+          "exports": 350490
         },
         {
           "weekStart": "2025-02-10",
@@ -4078,8 +4100,8 @@
           "portcalls": 31,
           "container": 8,
           "tanker": 15,
-          "imports": 141632,
-          "exports": 235180
+          "imports": 141604,
+          "exports": 235202
         },
         {
           "weekStart": "2025-02-17",
@@ -4089,8 +4111,8 @@
           "portcalls": 62,
           "container": 10,
           "tanker": 37,
-          "imports": 421687,
-          "exports": 385420
+          "imports": 421655,
+          "exports": 385461
         },
         {
           "weekStart": "2025-02-24",
@@ -4100,8 +4122,8 @@
           "portcalls": 58,
           "container": 17,
           "tanker": 29,
-          "imports": 438711,
-          "exports": 297426
+          "imports": 438679,
+          "exports": 297424
         },
         {
           "weekStart": "2025-03-03",
@@ -4111,8 +4133,8 @@
           "portcalls": 58,
           "container": 11,
           "tanker": 31,
-          "imports": 386803,
-          "exports": 246909
+          "imports": 386774,
+          "exports": 246965
         },
         {
           "weekStart": "2025-03-10",
@@ -4122,8 +4144,8 @@
           "portcalls": 73,
           "container": 14,
           "tanker": 42,
-          "imports": 493742,
-          "exports": 600645
+          "imports": 493718,
+          "exports": 600657
         },
         {
           "weekStart": "2025-03-17",
@@ -4133,7 +4155,7 @@
           "portcalls": 61,
           "container": 10,
           "tanker": 36,
-          "imports": 281763,
+          "imports": 281751,
           "exports": 416942
         },
         {
@@ -4144,8 +4166,8 @@
           "portcalls": 64,
           "container": 14,
           "tanker": 39,
-          "imports": 240808,
-          "exports": 534137
+          "imports": 240789,
+          "exports": 534175
         },
         {
           "weekStart": "2025-03-31",
@@ -4155,8 +4177,8 @@
           "portcalls": 65,
           "container": 16,
           "tanker": 34,
-          "imports": 423239,
-          "exports": 310761
+          "imports": 423223,
+          "exports": 310783
         },
         {
           "weekStart": "2025-04-07",
@@ -4166,8 +4188,8 @@
           "portcalls": 66,
           "container": 13,
           "tanker": 41,
-          "imports": 298510,
-          "exports": 474284
+          "imports": 298471,
+          "exports": 474294
         },
         {
           "weekStart": "2025-04-14",
@@ -4177,8 +4199,8 @@
           "portcalls": 66,
           "container": 15,
           "tanker": 40,
-          "imports": 316690,
-          "exports": 398088
+          "imports": 316671,
+          "exports": 398080
         },
         {
           "weekStart": "2025-04-21",
@@ -4188,8 +4210,8 @@
           "portcalls": 55,
           "container": 12,
           "tanker": 27,
-          "imports": 442537,
-          "exports": 272735
+          "imports": 442517,
+          "exports": 272765
         },
         {
           "weekStart": "2025-04-28",
@@ -4199,8 +4221,8 @@
           "portcalls": 67,
           "container": 13,
           "tanker": 36,
-          "imports": 373935,
-          "exports": 557434
+          "imports": 373914,
+          "exports": 557498
         },
         {
           "weekStart": "2025-05-05",
@@ -4210,8 +4232,8 @@
           "portcalls": 67,
           "container": 16,
           "tanker": 38,
-          "imports": 300668,
-          "exports": 385315
+          "imports": 300636,
+          "exports": 385039
         },
         {
           "weekStart": "2025-05-12",
@@ -4221,8 +4243,8 @@
           "portcalls": 58,
           "container": 13,
           "tanker": 33,
-          "imports": 214671,
-          "exports": 396714
+          "imports": 214638,
+          "exports": 396732
         },
         {
           "weekStart": "2025-05-19",
@@ -4232,8 +4254,8 @@
           "portcalls": 69,
           "container": 16,
           "tanker": 41,
-          "imports": 395493,
-          "exports": 467630
+          "imports": 395468,
+          "exports": 467688
         },
         {
           "weekStart": "2025-05-26",
@@ -4243,8 +4265,8 @@
           "portcalls": 68,
           "container": 17,
           "tanker": 35,
-          "imports": 386417,
-          "exports": 337281
+          "imports": 386390,
+          "exports": 337272
         },
         {
           "weekStart": "2025-06-02",
@@ -4254,8 +4276,8 @@
           "portcalls": 60,
           "container": 8,
           "tanker": 41,
-          "imports": 296110,
-          "exports": 323012
+          "imports": 296100,
+          "exports": 323009
         },
         {
           "weekStart": "2025-06-09",
@@ -4265,8 +4287,8 @@
           "portcalls": 51,
           "container": 11,
           "tanker": 29,
-          "imports": 301860,
-          "exports": 333484
+          "imports": 301834,
+          "exports": 333521
         },
         {
           "weekStart": "2025-06-16",
@@ -4276,8 +4298,8 @@
           "portcalls": 62,
           "container": 14,
           "tanker": 41,
-          "imports": 308203,
-          "exports": 396435
+          "imports": 308192,
+          "exports": 396451
         },
         {
           "weekStart": "2025-06-23",
@@ -4287,8 +4309,8 @@
           "portcalls": 59,
           "container": 12,
           "tanker": 37,
-          "imports": 280678,
-          "exports": 392897
+          "imports": 280623,
+          "exports": 392917
         },
         {
           "weekStart": "2025-06-30",
@@ -4298,8 +4320,8 @@
           "portcalls": 57,
           "container": 15,
           "tanker": 31,
-          "imports": 212027,
-          "exports": 284684
+          "imports": 211993,
+          "exports": 284715
         },
         {
           "weekStart": "2025-07-07",
@@ -4309,8 +4331,8 @@
           "portcalls": 66,
           "container": 19,
           "tanker": 35,
-          "imports": 293850,
-          "exports": 374327
+          "imports": 293799,
+          "exports": 374116
         },
         {
           "weekStart": "2025-07-14",
@@ -4320,8 +4342,8 @@
           "portcalls": 58,
           "container": 12,
           "tanker": 35,
-          "imports": 315500,
-          "exports": 295471
+          "imports": 315456,
+          "exports": 295218
         },
         {
           "weekStart": "2025-07-21",
@@ -4331,8 +4353,8 @@
           "portcalls": 63,
           "container": 15,
           "tanker": 34,
-          "imports": 290901,
-          "exports": 337836
+          "imports": 290879,
+          "exports": 337875
         },
         {
           "weekStart": "2025-07-28",
@@ -4342,8 +4364,8 @@
           "portcalls": 53,
           "container": 14,
           "tanker": 28,
-          "imports": 266491,
-          "exports": 122997
+          "imports": 266479,
+          "exports": 123019
         },
         {
           "weekStart": "2025-08-04",
@@ -4353,8 +4375,8 @@
           "portcalls": 75,
           "container": 16,
           "tanker": 42,
-          "imports": 388240,
-          "exports": 486687
+          "imports": 388214,
+          "exports": 486701
         },
         {
           "weekStart": "2025-08-11",
@@ -4364,8 +4386,8 @@
           "portcalls": 65,
           "container": 18,
           "tanker": 36,
-          "imports": 362610,
-          "exports": 298594
+          "imports": 362578,
+          "exports": 298317
         },
         {
           "weekStart": "2025-08-18",
@@ -4375,8 +4397,8 @@
           "portcalls": 64,
           "container": 14,
           "tanker": 34,
-          "imports": 443634,
-          "exports": 515026
+          "imports": 443608,
+          "exports": 514751
         },
         {
           "weekStart": "2025-08-25",
@@ -4386,8 +4408,8 @@
           "portcalls": 62,
           "container": 12,
           "tanker": 40,
-          "imports": 169649,
-          "exports": 535153
+          "imports": 169626,
+          "exports": 535174
         },
         {
           "weekStart": "2025-09-01",
@@ -4397,8 +4419,8 @@
           "portcalls": 59,
           "container": 11,
           "tanker": 36,
-          "imports": 371763,
-          "exports": 286302
+          "imports": 371750,
+          "exports": 286338
         },
         {
           "weekStart": "2025-09-08",
@@ -4408,8 +4430,8 @@
           "portcalls": 53,
           "container": 14,
           "tanker": 26,
-          "imports": 351859,
-          "exports": 344106
+          "imports": 351829,
+          "exports": 343832
         },
         {
           "weekStart": "2025-09-15",
@@ -4419,8 +4441,8 @@
           "portcalls": 65,
           "container": 13,
           "tanker": 34,
-          "imports": 353170,
-          "exports": 377268
+          "imports": 353124,
+          "exports": 377337
         },
         {
           "weekStart": "2025-09-22",
@@ -4430,8 +4452,8 @@
           "portcalls": 70,
           "container": 16,
           "tanker": 41,
-          "imports": 459535,
-          "exports": 400312
+          "imports": 459452,
+          "exports": 400099
         },
         {
           "weekStart": "2025-09-29",
@@ -4441,8 +4463,8 @@
           "portcalls": 70,
           "container": 13,
           "tanker": 42,
-          "imports": 416805,
-          "exports": 436241
+          "imports": 416778,
+          "exports": 435966
         },
         {
           "weekStart": "2025-10-06",
@@ -4452,8 +4474,8 @@
           "portcalls": 58,
           "container": 15,
           "tanker": 34,
-          "imports": 249178,
-          "exports": 403294
+          "imports": 249149,
+          "exports": 403329
         },
         {
           "weekStart": "2025-10-13",
@@ -4463,8 +4485,8 @@
           "portcalls": 65,
           "container": 11,
           "tanker": 33,
-          "imports": 346146,
-          "exports": 469526
+          "imports": 346136,
+          "exports": 469528
         },
         {
           "weekStart": "2025-10-20",
@@ -4474,8 +4496,8 @@
           "portcalls": 63,
           "container": 15,
           "tanker": 31,
-          "imports": 371114,
-          "exports": 419333
+          "imports": 371076,
+          "exports": 419082
         },
         {
           "weekStart": "2025-10-27",
@@ -4485,8 +4507,8 @@
           "portcalls": 58,
           "container": 13,
           "tanker": 36,
-          "imports": 250863,
-          "exports": 419585
+          "imports": 250836,
+          "exports": 419331
         },
         {
           "weekStart": "2025-11-03",
@@ -4496,8 +4518,8 @@
           "portcalls": 64,
           "container": 13,
           "tanker": 36,
-          "imports": 309032,
-          "exports": 480394
+          "imports": 308954,
+          "exports": 479599
         },
         {
           "weekStart": "2025-11-10",
@@ -4507,8 +4529,8 @@
           "portcalls": 59,
           "container": 13,
           "tanker": 34,
-          "imports": 215734,
-          "exports": 501120
+          "imports": 215692,
+          "exports": 501177
         },
         {
           "weekStart": "2025-11-17",
@@ -4518,8 +4540,8 @@
           "portcalls": 61,
           "container": 13,
           "tanker": 36,
-          "imports": 366771,
-          "exports": 419143
+          "imports": 366735,
+          "exports": 418933
         },
         {
           "weekStart": "2025-11-24",
@@ -4529,8 +4551,8 @@
           "portcalls": 54,
           "container": 11,
           "tanker": 30,
-          "imports": 260818,
-          "exports": 357014
+          "imports": 260769,
+          "exports": 356759
         },
         {
           "weekStart": "2025-12-01",
@@ -4540,8 +4562,8 @@
           "portcalls": 65,
           "container": 13,
           "tanker": 40,
-          "imports": 154313,
-          "exports": 481103
+          "imports": 154296,
+          "exports": 481119
         },
         {
           "weekStart": "2025-12-08",
@@ -4551,8 +4573,8 @@
           "portcalls": 49,
           "container": 9,
           "tanker": 29,
-          "imports": 217346,
-          "exports": 337700
+          "imports": 217332,
+          "exports": 337763
         },
         {
           "weekStart": "2025-12-15",
@@ -4562,8 +4584,8 @@
           "portcalls": 52,
           "container": 12,
           "tanker": 28,
-          "imports": 260598,
-          "exports": 321584
+          "imports": 260563,
+          "exports": 321331
         },
         {
           "weekStart": "2025-12-22",
@@ -4573,8 +4595,8 @@
           "portcalls": 56,
           "container": 11,
           "tanker": 30,
-          "imports": 391613,
-          "exports": 427600
+          "imports": 391554,
+          "exports": 427099
         },
         {
           "weekStart": "2025-12-29",
@@ -4584,8 +4606,8 @@
           "portcalls": 53,
           "container": 16,
           "tanker": 19,
-          "imports": 342283,
-          "exports": 202181
+          "imports": 342247,
+          "exports": 202203
         },
         {
           "weekStart": "2026-01-05",
@@ -4595,8 +4617,8 @@
           "portcalls": 60,
           "container": 11,
           "tanker": 33,
-          "imports": 233711,
-          "exports": 313696
+          "imports": 233687,
+          "exports": 313699
         },
         {
           "weekStart": "2026-01-12",
@@ -4606,8 +4628,8 @@
           "portcalls": 51,
           "container": 12,
           "tanker": 29,
-          "imports": 248594,
-          "exports": 535917
+          "imports": 248556,
+          "exports": 535664
         },
         {
           "weekStart": "2026-01-19",
@@ -4617,8 +4639,8 @@
           "portcalls": 52,
           "container": 14,
           "tanker": 27,
-          "imports": 248536,
-          "exports": 282060
+          "imports": 248511,
+          "exports": 282079
         },
         {
           "weekStart": "2026-01-26",
@@ -4628,8 +4650,8 @@
           "portcalls": 51,
           "container": 9,
           "tanker": 26,
-          "imports": 207040,
-          "exports": 293075
+          "imports": 207018,
+          "exports": 293095
         },
         {
           "weekStart": "2026-02-02",
@@ -4639,8 +4661,8 @@
           "portcalls": 52,
           "container": 9,
           "tanker": 24,
-          "imports": 260595,
-          "exports": 338472
+          "imports": 260574,
+          "exports": 338199
         },
         {
           "weekStart": "2026-02-09",
@@ -4650,8 +4672,8 @@
           "portcalls": 62,
           "container": 14,
           "tanker": 31,
-          "imports": 372529,
-          "exports": 372794
+          "imports": 372500,
+          "exports": 372758
         },
         {
           "weekStart": "2026-02-16",
@@ -4661,8 +4683,8 @@
           "portcalls": 65,
           "container": 11,
           "tanker": 39,
-          "imports": 323804,
-          "exports": 490833
+          "imports": 323771,
+          "exports": 490624
         },
         {
           "weekStart": "2026-02-23",
@@ -4672,8 +4694,8 @@
           "portcalls": 49,
           "container": 12,
           "tanker": 24,
-          "imports": 333817,
-          "exports": 349164
+          "imports": 333792,
+          "exports": 349231
         },
         {
           "weekStart": "2026-03-02",
@@ -4683,8 +4705,8 @@
           "portcalls": 34,
           "container": 9,
           "tanker": 19,
-          "imports": 190425,
-          "exports": 254931
+          "imports": 190402,
+          "exports": 254953
         },
         {
           "weekStart": "2026-03-09",
@@ -4694,8 +4716,8 @@
           "portcalls": 29,
           "container": 3,
           "tanker": 15,
-          "imports": 201785,
-          "exports": 294700
+          "imports": 201767,
+          "exports": 294701
         },
         {
           "weekStart": "2026-03-16",
@@ -4705,8 +4727,8 @@
           "portcalls": 23,
           "container": 5,
           "tanker": 10,
-          "imports": 225032,
-          "exports": 70011
+          "imports": 225018,
+          "exports": 70014
         },
         {
           "weekStart": "2026-03-23",
@@ -4716,8 +4738,8 @@
           "portcalls": 14,
           "container": 2,
           "tanker": 9,
-          "imports": 60816,
-          "exports": 123741
+          "imports": 60800,
+          "exports": 123760
         },
         {
           "weekStart": "2026-03-30",
@@ -4727,8 +4749,8 @@
           "portcalls": 26,
           "container": 8,
           "tanker": 11,
-          "imports": 131714,
-          "exports": 112135
+          "imports": 131692,
+          "exports": 112132
         },
         {
           "weekStart": "2026-04-06",
@@ -4738,8 +4760,8 @@
           "portcalls": 25,
           "container": 7,
           "tanker": 12,
-          "imports": 66485,
-          "exports": 160497
+          "imports": 66443,
+          "exports": 160248
         },
         {
           "weekStart": "2026-04-13",
@@ -4749,8 +4771,8 @@
           "portcalls": 26,
           "container": 7,
           "tanker": 7,
-          "imports": 107064,
-          "exports": 117254
+          "imports": 107050,
+          "exports": 117260
         },
         {
           "weekStart": "2026-04-20",
@@ -4760,8 +4782,8 @@
           "portcalls": 27,
           "container": 7,
           "tanker": 9,
-          "imports": 77311,
-          "exports": 147031
+          "imports": 77305,
+          "exports": 147002
         },
         {
           "weekStart": "2026-04-27",
@@ -4771,8 +4793,8 @@
           "portcalls": 25,
           "container": 6,
           "tanker": 9,
-          "imports": 30029,
-          "exports": 125671
+          "imports": 30018,
+          "exports": 125665
         },
         {
           "weekStart": "2026-05-04",
@@ -4782,8 +4804,8 @@
           "portcalls": 25,
           "container": 5,
           "tanker": 8,
-          "imports": 46333,
-          "exports": 132069
+          "imports": 46336,
+          "exports": 132005
         },
         {
           "weekStart": "2026-05-11",
@@ -4793,8 +4815,8 @@
           "portcalls": 21,
           "container": 4,
           "tanker": 10,
-          "imports": 45504,
-          "exports": 34197
+          "imports": 45495,
+          "exports": 34201
         },
         {
           "weekStart": "2026-05-18",
@@ -4804,8 +4826,8 @@
           "portcalls": 21,
           "container": 3,
           "tanker": 8,
-          "imports": 49638,
-          "exports": 59906
+          "imports": 49629,
+          "exports": 59911
         },
         {
           "weekStart": "2026-05-25",
@@ -4815,8 +4837,8 @@
           "portcalls": 23,
           "container": 6,
           "tanker": 5,
-          "imports": 73325,
-          "exports": 76587
+          "imports": 73319,
+          "exports": 76588
         },
         {
           "weekStart": "2026-06-01",
@@ -4826,8 +4848,8 @@
           "portcalls": 29,
           "container": 6,
           "tanker": 10,
-          "imports": 83668,
-          "exports": 150487
+          "imports": 83653,
+          "exports": 150491
         },
         {
           "weekStart": "2026-06-08",
@@ -4837,8 +4859,8 @@
           "portcalls": 26,
           "container": 3,
           "tanker": 8,
-          "imports": 52752,
-          "exports": 93027
+          "imports": 52708,
+          "exports": 92774
         },
         {
           "weekStart": "2026-06-15",
@@ -4848,8 +4870,8 @@
           "portcalls": 26,
           "container": 9,
           "tanker": 6,
-          "imports": 85434,
-          "exports": 55519
+          "imports": 85403,
+          "exports": 55530
         },
         {
           "weekStart": "2026-06-22",
@@ -4859,8 +4881,8 @@
           "portcalls": 23,
           "container": 5,
           "tanker": 9,
-          "imports": 48163,
-          "exports": 110074
+          "imports": 48127,
+          "exports": 109817
         },
         {
           "weekStart": "2026-06-29",
@@ -4870,8 +4892,8 @@
           "portcalls": 28,
           "container": 6,
           "tanker": 12,
-          "imports": 95416,
-          "exports": 95324
+          "imports": 95374,
+          "exports": 95066
         },
         {
           "weekStart": "2026-07-06",
@@ -4881,8 +4903,8 @@
           "portcalls": 32,
           "container": 8,
           "tanker": 11,
-          "imports": 115903,
-          "exports": 150031
+          "imports": 115870,
+          "exports": 150047
         },
         {
           "weekStart": "2026-07-13",
@@ -4892,8 +4914,8 @@
           "portcalls": 17,
           "container": 2,
           "tanker": 7,
-          "imports": 24235,
-          "exports": 102156
+          "imports": 24230,
+          "exports": 102177
         },
         {
           "weekStart": "2026-07-20",
@@ -4903,8 +4925,8 @@
           "portcalls": 25,
           "container": 10,
           "tanker": 10,
-          "imports": 84604,
-          "exports": 91300
+          "imports": 84567,
+          "exports": 91043
         },
         {
           "weekStart": "2026-07-27",
@@ -4914,8 +4936,8 @@
           "portcalls": 20,
           "container": 1,
           "tanker": 9,
-          "imports": 18092,
-          "exports": 193103
+          "imports": 18058,
+          "exports": 192560
         },
         {
           "weekStart": "2026-08-03",
@@ -4925,8 +4947,8 @@
           "portcalls": 20,
           "container": 5,
           "tanker": 9,
-          "imports": 180563,
-          "exports": 66486
+          "imports": 180556,
+          "exports": 66508
         },
         {
           "weekStart": "2026-08-10",
@@ -4936,8 +4958,8 @@
           "portcalls": 27,
           "container": 7,
           "tanker": 10,
-          "imports": 94675,
-          "exports": 158299
+          "imports": 94672,
+          "exports": 158267
         },
         {
           "weekStart": "2026-08-17",
@@ -4947,8 +4969,8 @@
           "portcalls": 21,
           "container": 9,
           "tanker": 5,
-          "imports": 158922,
-          "exports": 11285
+          "imports": 158917,
+          "exports": 11288
         },
         {
           "weekStart": "2026-08-24",
@@ -4958,8 +4980,8 @@
           "portcalls": 22,
           "container": 5,
           "tanker": 8,
-          "imports": 112669,
-          "exports": 142845
+          "imports": 112665,
+          "exports": 142847
         },
         {
           "weekStart": "2026-08-31",
@@ -4969,8 +4991,8 @@
           "portcalls": 24,
           "container": 7,
           "tanker": 8,
-          "imports": 67870,
-          "exports": 121500
+          "imports": 67854,
+          "exports": 121509
         },
         {
           "weekStart": "2026-09-07",
@@ -4980,8 +5002,8 @@
           "portcalls": 31,
           "container": 8,
           "tanker": 15,
-          "imports": 87073,
-          "exports": 100763
+          "imports": 87041,
+          "exports": 100491
         },
         {
           "weekStart": "2026-09-14",
@@ -4991,8 +5013,8 @@
           "portcalls": 25,
           "container": 5,
           "tanker": 11,
-          "imports": 118362,
-          "exports": 143612
+          "imports": 118328,
+          "exports": 143642
         },
         {
           "weekStart": "2026-09-21",
@@ -5002,8 +5024,8 @@
           "portcalls": 32,
           "container": 11,
           "tanker": 12,
-          "imports": 227651,
-          "exports": 160330
+          "imports": 227614,
+          "exports": 160078
         },
         {
           "weekStart": "2026-09-28",
@@ -5013,8 +5035,8 @@
           "portcalls": 25,
           "container": 4,
           "tanker": 11,
-          "imports": 241389,
-          "exports": 121324
+          "imports": 241362,
+          "exports": 121355
         },
         {
           "weekStart": "2026-10-05",
@@ -5024,8 +5046,8 @@
           "portcalls": 32,
           "container": 5,
           "tanker": 15,
-          "imports": 160148,
-          "exports": 172933
+          "imports": 160126,
+          "exports": 172930
         },
         {
           "weekStart": "2026-10-12",
@@ -5035,8 +5057,8 @@
           "portcalls": 25,
           "container": 6,
           "tanker": 10,
-          "imports": 134767,
-          "exports": 246569
+          "imports": 134701,
+          "exports": 246068
         },
         {
           "weekStart": "2026-10-19",
@@ -5046,7 +5068,7 @@
           "portcalls": 29,
           "container": 4,
           "tanker": 12,
-          "imports": 233290,
+          "imports": 233261,
           "exports": 86314
         },
         {
@@ -5057,8 +5079,8 @@
           "portcalls": 26,
           "container": 5,
           "tanker": 9,
-          "imports": 103824,
-          "exports": 107742
+          "imports": 103787,
+          "exports": 107459
         },
         {
           "weekStart": "2026-11-02",
@@ -5068,8 +5090,8 @@
           "portcalls": 24,
           "container": 4,
           "tanker": 11,
-          "imports": 112077,
-          "exports": 70255
+          "imports": 112074,
+          "exports": 70218
         },
         {
           "weekStart": "2026-11-09",
@@ -5079,8 +5101,8 @@
           "portcalls": 22,
           "container": 6,
           "tanker": 7,
-          "imports": 89549,
-          "exports": 81577
+          "imports": 89525,
+          "exports": 81578
         },
         {
           "weekStart": "2026-11-16",
@@ -5090,8 +5112,8 @@
           "portcalls": 19,
           "container": 4,
           "tanker": 4,
-          "imports": 85332,
-          "exports": 36107
+          "imports": 85317,
+          "exports": 36116
         },
         {
           "weekStart": "2026-11-23",
@@ -5101,8 +5123,8 @@
           "portcalls": 32,
           "container": 5,
           "tanker": 14,
-          "imports": 140657,
-          "exports": 125302
+          "imports": 137188,
+          "exports": 154776
         },
         {
           "weekStart": "2026-11-30",
@@ -5112,19 +5134,30 @@
           "portcalls": 24,
           "container": 4,
           "tanker": 5,
-          "imports": 36198,
-          "exports": 40873
+          "imports": 30805,
+          "exports": 28687
         },
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
+          "days": 7,
+          "complete": true,
+          "portcalls": 16,
+          "container": 6,
+          "tanker": 2,
+          "imports": 68958,
+          "exports": 15598
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
           "days": 5,
           "complete": false,
-          "portcalls": 11,
-          "container": 4,
-          "tanker": 2,
-          "imports": 73786,
-          "exports": 18400
+          "portcalls": 17,
+          "container": 2,
+          "tanker": 8,
+          "imports": 71292,
+          "exports": 120164
         }
       ]
     },
@@ -5134,7 +5167,7 @@
       "nameEn": "Aqaba",
       "name": "亚喀巴港",
       "locode": "JO AQB",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -5144,8 +5177,8 @@
           "portcalls": 13,
           "container": 3,
           "tanker": 3,
-          "imports": 49098,
-          "exports": 143020
+          "imports": 49093,
+          "exports": 143010
         },
         {
           "weekStart": "2024-01-08",
@@ -5155,8 +5188,8 @@
           "portcalls": 14,
           "container": 4,
           "tanker": 2,
-          "imports": 89049,
-          "exports": 34993
+          "imports": 89064,
+          "exports": 35024
         },
         {
           "weekStart": "2024-01-15",
@@ -5166,8 +5199,8 @@
           "portcalls": 15,
           "container": 3,
           "tanker": 4,
-          "imports": 117321,
-          "exports": 185109
+          "imports": 117368,
+          "exports": 185160
         },
         {
           "weekStart": "2024-01-22",
@@ -5177,8 +5210,8 @@
           "portcalls": 9,
           "container": 1,
           "tanker": 1,
-          "imports": 94163,
-          "exports": 128499
+          "imports": 94173,
+          "exports": 128521
         },
         {
           "weekStart": "2024-01-29",
@@ -5188,8 +5221,8 @@
           "portcalls": 13,
           "container": 2,
           "tanker": 3,
-          "imports": 156383,
-          "exports": 56727
+          "imports": 156536,
+          "exports": 57821
         },
         {
           "weekStart": "2024-02-05",
@@ -5210,8 +5243,8 @@
           "portcalls": 15,
           "container": 5,
           "tanker": 1,
-          "imports": 69996,
-          "exports": 149126
+          "imports": 70017,
+          "exports": 149147
         },
         {
           "weekStart": "2024-02-19",
@@ -5221,8 +5254,8 @@
           "portcalls": 10,
           "container": 1,
           "tanker": 1,
-          "imports": 66302,
-          "exports": 81488
+          "imports": 66297,
+          "exports": 81478
         },
         {
           "weekStart": "2024-02-26",
@@ -5232,8 +5265,8 @@
           "portcalls": 12,
           "container": 2,
           "tanker": 1,
-          "imports": 128371,
-          "exports": 91084
+          "imports": 128412,
+          "exports": 91145
         },
         {
           "weekStart": "2024-03-04",
@@ -5243,8 +5276,8 @@
           "portcalls": 21,
           "container": 2,
           "tanker": 5,
-          "imports": 305919,
-          "exports": 88252
+          "imports": 305952,
+          "exports": 88327
         },
         {
           "weekStart": "2024-03-11",
@@ -5254,8 +5287,8 @@
           "portcalls": 22,
           "container": 8,
           "tanker": 4,
-          "imports": 118856,
-          "exports": 236391
+          "imports": 118846,
+          "exports": 236371
         },
         {
           "weekStart": "2024-03-18",
@@ -5265,8 +5298,8 @@
           "portcalls": 18,
           "container": 4,
           "tanker": 3,
-          "imports": 143051,
-          "exports": 125327
+          "imports": 143081,
+          "exports": 125391
         },
         {
           "weekStart": "2024-03-25",
@@ -5276,7 +5309,7 @@
           "portcalls": 27,
           "container": 5,
           "tanker": 7,
-          "imports": 300232,
+          "imports": 300210,
           "exports": 107637
         },
         {
@@ -5287,8 +5320,8 @@
           "portcalls": 15,
           "container": 1,
           "tanker": 4,
-          "imports": 261314,
-          "exports": 134447
+          "imports": 261632,
+          "exports": 136678
         },
         {
           "weekStart": "2024-04-08",
@@ -5298,8 +5331,8 @@
           "portcalls": 22,
           "container": 1,
           "tanker": 8,
-          "imports": 284304,
-          "exports": 314902
+          "imports": 284354,
+          "exports": 315009
         },
         {
           "weekStart": "2024-04-15",
@@ -5309,8 +5342,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 0,
-          "imports": 70830,
-          "exports": 46368
+          "imports": 70849,
+          "exports": 46411
         },
         {
           "weekStart": "2024-04-22",
@@ -5320,8 +5353,8 @@
           "portcalls": 5,
           "container": 1,
           "tanker": 1,
-          "imports": 6129,
-          "exports": 5470
+          "imports": 6124,
+          "exports": 5460
         },
         {
           "weekStart": "2024-04-29",
@@ -5342,8 +5375,8 @@
           "portcalls": 8,
           "container": 1,
           "tanker": 0,
-          "imports": 107966,
-          "exports": 97424
+          "imports": 107961,
+          "exports": 97414
         },
         {
           "weekStart": "2024-05-13",
@@ -5353,8 +5386,8 @@
           "portcalls": 8,
           "container": 1,
           "tanker": 1,
-          "imports": 59912,
-          "exports": 118556
+          "imports": 59922,
+          "exports": 118577
         },
         {
           "weekStart": "2024-05-20",
@@ -5364,8 +5397,8 @@
           "portcalls": 20,
           "container": 7,
           "tanker": 3,
-          "imports": 125494,
-          "exports": 191608
+          "imports": 125530,
+          "exports": 191661
         },
         {
           "weekStart": "2024-05-27",
@@ -5375,8 +5408,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 0,
-          "imports": 78404,
-          "exports": 59989
+          "imports": 78419,
+          "exports": 60021
         },
         {
           "weekStart": "2024-06-03",
@@ -5397,8 +5430,8 @@
           "portcalls": 15,
           "container": 3,
           "tanker": 1,
-          "imports": 142081,
-          "exports": 177219
+          "imports": 142085,
+          "exports": 177231
         },
         {
           "weekStart": "2024-06-17",
@@ -5408,8 +5441,8 @@
           "portcalls": 8,
           "container": 0,
           "tanker": 1,
-          "imports": 67968,
-          "exports": 141994
+          "imports": 67978,
+          "exports": 142015
         },
         {
           "weekStart": "2024-06-24",
@@ -5419,8 +5452,8 @@
           "portcalls": 14,
           "container": 3,
           "tanker": 2,
-          "imports": 159395,
-          "exports": 144520
+          "imports": 159589,
+          "exports": 145720
         },
         {
           "weekStart": "2024-07-01",
@@ -5441,8 +5474,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 2,
-          "imports": 122674,
-          "exports": 49053
+          "imports": 122679,
+          "exports": 49064
         },
         {
           "weekStart": "2024-07-15",
@@ -5453,7 +5486,7 @@
           "container": 2,
           "tanker": 0,
           "imports": 65272,
-          "exports": 60164
+          "exports": 60166
         },
         {
           "weekStart": "2024-07-22",
@@ -5463,8 +5496,8 @@
           "portcalls": 13,
           "container": 1,
           "tanker": 1,
-          "imports": 79606,
-          "exports": 71156
+          "imports": 79605,
+          "exports": 71158
         },
         {
           "weekStart": "2024-07-29",
@@ -5474,8 +5507,8 @@
           "portcalls": 12,
           "container": 2,
           "tanker": 1,
-          "imports": 142038,
-          "exports": 66744
+          "imports": 142084,
+          "exports": 66838
         },
         {
           "weekStart": "2024-08-05",
@@ -5485,8 +5518,8 @@
           "portcalls": 8,
           "container": 0,
           "tanker": 0,
-          "imports": 43783,
-          "exports": 128065
+          "imports": 43798,
+          "exports": 128096
         },
         {
           "weekStart": "2024-08-12",
@@ -5496,8 +5529,8 @@
           "portcalls": 8,
           "container": 0,
           "tanker": 1,
-          "imports": 107220,
-          "exports": 79268
+          "imports": 107250,
+          "exports": 79331
         },
         {
           "weekStart": "2024-08-19",
@@ -5507,8 +5540,8 @@
           "portcalls": 13,
           "container": 2,
           "tanker": 0,
-          "imports": 139529,
-          "exports": 114188
+          "imports": 139534,
+          "exports": 114199
         },
         {
           "weekStart": "2024-08-26",
@@ -5518,8 +5551,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 1,
-          "imports": 136046,
-          "exports": 50291
+          "imports": 136056,
+          "exports": 50312
         },
         {
           "weekStart": "2024-09-02",
@@ -5529,8 +5562,8 @@
           "portcalls": 14,
           "container": 3,
           "tanker": 2,
-          "imports": 183606,
-          "exports": 166627
+          "imports": 183636,
+          "exports": 166669
         },
         {
           "weekStart": "2024-09-09",
@@ -5540,8 +5573,8 @@
           "portcalls": 17,
           "container": 5,
           "tanker": 2,
-          "imports": 117649,
-          "exports": 183076
+          "imports": 117679,
+          "exports": 183139
         },
         {
           "weekStart": "2024-09-16",
@@ -5551,8 +5584,8 @@
           "portcalls": 13,
           "container": 1,
           "tanker": 1,
-          "imports": 179038,
-          "exports": 168853
+          "imports": 179079,
+          "exports": 168915
         },
         {
           "weekStart": "2024-09-23",
@@ -5562,8 +5595,8 @@
           "portcalls": 8,
           "container": 1,
           "tanker": 1,
-          "imports": 38124,
-          "exports": 36267
+          "imports": 38109,
+          "exports": 36238
         },
         {
           "weekStart": "2024-09-30",
@@ -5573,8 +5606,8 @@
           "portcalls": 9,
           "container": 4,
           "tanker": 0,
-          "imports": 130237,
-          "exports": 25736
+          "imports": 130252,
+          "exports": 25768
         },
         {
           "weekStart": "2024-10-07",
@@ -5584,8 +5617,8 @@
           "portcalls": 7,
           "container": 2,
           "tanker": 0,
-          "imports": 119468,
-          "exports": 71227
+          "imports": 119478,
+          "exports": 71249
         },
         {
           "weekStart": "2024-10-14",
@@ -5595,8 +5628,8 @@
           "portcalls": 14,
           "container": 1,
           "tanker": 2,
-          "imports": 165934,
-          "exports": 171863
+          "imports": 165950,
+          "exports": 171874
         },
         {
           "weekStart": "2024-10-21",
@@ -5606,8 +5639,8 @@
           "portcalls": 15,
           "container": 3,
           "tanker": 3,
-          "imports": 141638,
-          "exports": 80357
+          "imports": 141689,
+          "exports": 80441
         },
         {
           "weekStart": "2024-10-28",
@@ -5617,8 +5650,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 1,
-          "imports": 97709,
-          "exports": 53059
+          "imports": 97704,
+          "exports": 53049
         },
         {
           "weekStart": "2024-11-04",
@@ -5628,8 +5661,8 @@
           "portcalls": 6,
           "container": 1,
           "tanker": 0,
-          "imports": 70540,
-          "exports": 48103
+          "imports": 70570,
+          "exports": 48165
         },
         {
           "weekStart": "2024-11-11",
@@ -5639,8 +5672,8 @@
           "portcalls": 23,
           "container": 2,
           "tanker": 5,
-          "imports": 261534,
-          "exports": 345790
+          "imports": 261605,
+          "exports": 345915
         },
         {
           "weekStart": "2024-11-18",
@@ -5650,8 +5683,8 @@
           "portcalls": 9,
           "container": 2,
           "tanker": 0,
-          "imports": 136239,
-          "exports": 93444
+          "imports": 136254,
+          "exports": 93476
         },
         {
           "weekStart": "2024-11-25",
@@ -5661,8 +5694,8 @@
           "portcalls": 16,
           "container": 3,
           "tanker": 2,
-          "imports": 90330,
-          "exports": 212554
+          "imports": 90372,
+          "exports": 212652
         },
         {
           "weekStart": "2024-12-02",
@@ -5672,8 +5705,8 @@
           "portcalls": 21,
           "container": 9,
           "tanker": 3,
-          "imports": 137496,
-          "exports": 264338
+          "imports": 137502,
+          "exports": 264327
         },
         {
           "weekStart": "2024-12-09",
@@ -5683,8 +5716,8 @@
           "portcalls": 31,
           "container": 10,
           "tanker": 6,
-          "imports": 296088,
-          "exports": 153932
+          "imports": 296095,
+          "exports": 153973
         },
         {
           "weekStart": "2024-12-16",
@@ -5694,8 +5727,8 @@
           "portcalls": 25,
           "container": 8,
           "tanker": 4,
-          "imports": 237120,
-          "exports": 98631
+          "imports": 237161,
+          "exports": 98694
         },
         {
           "weekStart": "2024-12-23",
@@ -5705,8 +5738,8 @@
           "portcalls": 17,
           "container": 4,
           "tanker": 2,
-          "imports": 182622,
-          "exports": 166866
+          "imports": 182667,
+          "exports": 166960
         },
         {
           "weekStart": "2024-12-30",
@@ -5716,8 +5749,8 @@
           "portcalls": 19,
           "container": 7,
           "tanker": 4,
-          "imports": 149579,
-          "exports": 134164
+          "imports": 149732,
+          "exports": 135258
         },
         {
           "weekStart": "2025-01-06",
@@ -5727,8 +5760,8 @@
           "portcalls": 33,
           "container": 11,
           "tanker": 6,
-          "imports": 269002,
-          "exports": 191333
+          "imports": 269006,
+          "exports": 191384
         },
         {
           "weekStart": "2025-01-13",
@@ -5738,8 +5771,8 @@
           "portcalls": 25,
           "container": 14,
           "tanker": 2,
-          "imports": 234799,
-          "exports": 231362
+          "imports": 234820,
+          "exports": 231383
         },
         {
           "weekStart": "2025-01-20",
@@ -5749,8 +5782,8 @@
           "portcalls": 18,
           "container": 7,
           "tanker": 2,
-          "imports": 206831,
-          "exports": 47661
+          "imports": 206872,
+          "exports": 47724
         },
         {
           "weekStart": "2025-01-27",
@@ -5760,8 +5793,8 @@
           "portcalls": 28,
           "container": 14,
           "tanker": 4,
-          "imports": 190203,
-          "exports": 220262
+          "imports": 190191,
+          "exports": 220239
         },
         {
           "weekStart": "2025-02-03",
@@ -5771,8 +5804,8 @@
           "portcalls": 23,
           "container": 10,
           "tanker": 5,
-          "imports": 323756,
-          "exports": 237333
+          "imports": 323782,
+          "exports": 237364
         },
         {
           "weekStart": "2025-02-10",
@@ -5782,8 +5815,8 @@
           "portcalls": 31,
           "container": 15,
           "tanker": 3,
-          "imports": 238865,
-          "exports": 230230
+          "imports": 238880,
+          "exports": 230261
         },
         {
           "weekStart": "2025-02-17",
@@ -5793,8 +5826,8 @@
           "portcalls": 22,
           "container": 11,
           "tanker": 3,
-          "imports": 462277,
-          "exports": 125009
+          "imports": 462302,
+          "exports": 125062
         },
         {
           "weekStart": "2025-02-24",
@@ -5815,8 +5848,8 @@
           "portcalls": 17,
           "container": 11,
           "tanker": 2,
-          "imports": 137357,
-          "exports": 22409
+          "imports": 137360,
+          "exports": 22402
         },
         {
           "weekStart": "2025-03-10",
@@ -5826,8 +5859,8 @@
           "portcalls": 25,
           "container": 11,
           "tanker": 3,
-          "imports": 330201,
-          "exports": 107011
+          "imports": 330208,
+          "exports": 107036
         },
         {
           "weekStart": "2025-03-17",
@@ -5837,8 +5870,8 @@
           "portcalls": 23,
           "container": 8,
           "tanker": 4,
-          "imports": 178990,
-          "exports": 186495
+          "imports": 179014,
+          "exports": 186543
         },
         {
           "weekStart": "2025-03-24",
@@ -5848,8 +5881,8 @@
           "portcalls": 27,
           "container": 9,
           "tanker": 5,
-          "imports": 210458,
-          "exports": 287904
+          "imports": 210545,
+          "exports": 289019
         },
         {
           "weekStart": "2025-03-31",
@@ -5859,8 +5892,8 @@
           "portcalls": 23,
           "container": 10,
           "tanker": 2,
-          "imports": 280574,
-          "exports": 104670
+          "imports": 280599,
+          "exports": 104700
         },
         {
           "weekStart": "2025-04-07",
@@ -5870,8 +5903,8 @@
           "portcalls": 13,
           "container": 4,
           "tanker": 3,
-          "imports": 127001,
-          "exports": 132677
+          "imports": 127011,
+          "exports": 132698
         },
         {
           "weekStart": "2025-04-14",
@@ -5881,8 +5914,8 @@
           "portcalls": 15,
           "container": 3,
           "tanker": 3,
-          "imports": 168269,
-          "exports": 94880
+          "imports": 168439,
+          "exports": 96044
         },
         {
           "weekStart": "2025-04-21",
@@ -5892,7 +5925,7 @@
           "portcalls": 17,
           "container": 6,
           "tanker": 4,
-          "imports": 158976,
+          "imports": 158963,
           "exports": 55870
         },
         {
@@ -5903,8 +5936,8 @@
           "portcalls": 25,
           "container": 8,
           "tanker": 5,
-          "imports": 335174,
-          "exports": 234887
+          "imports": 335250,
+          "exports": 235000
         },
         {
           "weekStart": "2025-05-05",
@@ -5914,8 +5947,8 @@
           "portcalls": 15,
           "container": 5,
           "tanker": 3,
-          "imports": 85862,
-          "exports": 44180
+          "imports": 85888,
+          "exports": 44210
         },
         {
           "weekStart": "2025-05-12",
@@ -5925,8 +5958,8 @@
           "portcalls": 25,
           "container": 5,
           "tanker": 6,
-          "imports": 241622,
-          "exports": 269276
+          "imports": 241543,
+          "exports": 269317
         },
         {
           "weekStart": "2025-05-19",
@@ -5936,8 +5969,8 @@
           "portcalls": 17,
           "container": 4,
           "tanker": 2,
-          "imports": 74807,
-          "exports": 207161
+          "imports": 74817,
+          "exports": 207183
         },
         {
           "weekStart": "2025-05-26",
@@ -5947,8 +5980,8 @@
           "portcalls": 19,
           "container": 7,
           "tanker": 3,
-          "imports": 130052,
-          "exports": 89100
+          "imports": 130083,
+          "exports": 89120
         },
         {
           "weekStart": "2025-06-02",
@@ -5958,8 +5991,8 @@
           "portcalls": 18,
           "container": 6,
           "tanker": 4,
-          "imports": 161758,
-          "exports": 157556
+          "imports": 161773,
+          "exports": 157587
         },
         {
           "weekStart": "2025-06-09",
@@ -5969,8 +6002,8 @@
           "portcalls": 19,
           "container": 8,
           "tanker": 3,
-          "imports": 283295,
-          "exports": 159967
+          "imports": 283316,
+          "exports": 159988
         },
         {
           "weekStart": "2025-06-16",
@@ -5980,8 +6013,8 @@
           "portcalls": 21,
           "container": 8,
           "tanker": 2,
-          "imports": 184469,
-          "exports": 218714
+          "imports": 184475,
+          "exports": 218816
         },
         {
           "weekStart": "2025-06-23",
@@ -5991,8 +6024,8 @@
           "portcalls": 20,
           "container": 9,
           "tanker": 1,
-          "imports": 113217,
-          "exports": 217761
+          "imports": 113178,
+          "exports": 217824
         },
         {
           "weekStart": "2025-06-30",
@@ -6002,8 +6035,8 @@
           "portcalls": 30,
           "container": 9,
           "tanker": 2,
-          "imports": 221628,
-          "exports": 273926
+          "imports": 221679,
+          "exports": 274046
         },
         {
           "weekStart": "2025-07-07",
@@ -6013,8 +6046,8 @@
           "portcalls": 23,
           "container": 10,
           "tanker": 3,
-          "imports": 288822,
-          "exports": 188846
+          "imports": 288894,
+          "exports": 188970
         },
         {
           "weekStart": "2025-07-14",
@@ -6024,8 +6057,8 @@
           "portcalls": 30,
           "container": 14,
           "tanker": 1,
-          "imports": 344056,
-          "exports": 237303
+          "imports": 344249,
+          "exports": 237363
         },
         {
           "weekStart": "2025-07-21",
@@ -6035,8 +6068,8 @@
           "portcalls": 21,
           "container": 9,
           "tanker": 1,
-          "imports": 242222,
-          "exports": 65359
+          "imports": 242231,
+          "exports": 65380
         },
         {
           "weekStart": "2025-07-28",
@@ -6046,8 +6079,8 @@
           "portcalls": 19,
           "container": 8,
           "tanker": 0,
-          "imports": 71577,
-          "exports": 194447
+          "imports": 71713,
+          "exports": 194441
         },
         {
           "weekStart": "2025-08-04",
@@ -6057,8 +6090,8 @@
           "portcalls": 23,
           "container": 11,
           "tanker": 2,
-          "imports": 168492,
-          "exports": 138514
+          "imports": 168867,
+          "exports": 138338
         },
         {
           "weekStart": "2025-08-11",
@@ -6068,8 +6101,8 @@
           "portcalls": 27,
           "container": 9,
           "tanker": 2,
-          "imports": 253739,
-          "exports": 169001
+          "imports": 253697,
+          "exports": 169069
         },
         {
           "weekStart": "2025-08-18",
@@ -6079,8 +6112,8 @@
           "portcalls": 27,
           "container": 12,
           "tanker": 5,
-          "imports": 169025,
-          "exports": 249683
+          "imports": 168915,
+          "exports": 249716
         },
         {
           "weekStart": "2025-08-25",
@@ -6090,8 +6123,8 @@
           "portcalls": 29,
           "container": 11,
           "tanker": 3,
-          "imports": 172301,
-          "exports": 134369
+          "imports": 172312,
+          "exports": 134368
         },
         {
           "weekStart": "2025-09-01",
@@ -6101,8 +6134,8 @@
           "portcalls": 34,
           "container": 13,
           "tanker": 2,
-          "imports": 299020,
-          "exports": 244300
+          "imports": 299368,
+          "exports": 244204
         },
         {
           "weekStart": "2025-09-08",
@@ -6112,8 +6145,8 @@
           "portcalls": 27,
           "container": 11,
           "tanker": 5,
-          "imports": 247895,
-          "exports": 209149
+          "imports": 247745,
+          "exports": 209135
         },
         {
           "weekStart": "2025-09-15",
@@ -6123,8 +6156,8 @@
           "portcalls": 25,
           "container": 7,
           "tanker": 3,
-          "imports": 172803,
-          "exports": 204012
+          "imports": 172833,
+          "exports": 204076
         },
         {
           "weekStart": "2025-09-22",
@@ -6134,8 +6167,8 @@
           "portcalls": 27,
           "container": 8,
           "tanker": 2,
-          "imports": 235576,
-          "exports": 257519
+          "imports": 235626,
+          "exports": 257623
         },
         {
           "weekStart": "2025-09-29",
@@ -6145,8 +6178,8 @@
           "portcalls": 21,
           "container": 7,
           "tanker": 5,
-          "imports": 201343,
-          "exports": 93087
+          "imports": 201489,
+          "exports": 94197
         },
         {
           "weekStart": "2025-10-06",
@@ -6156,8 +6189,8 @@
           "portcalls": 26,
           "container": 12,
           "tanker": 4,
-          "imports": 257407,
-          "exports": 68589
+          "imports": 257392,
+          "exports": 68648
         },
         {
           "weekStart": "2025-10-13",
@@ -6167,8 +6200,8 @@
           "portcalls": 28,
           "container": 9,
           "tanker": 5,
-          "imports": 435337,
-          "exports": 131200
+          "imports": 435381,
+          "exports": 131273
         },
         {
           "weekStart": "2025-10-20",
@@ -6178,8 +6211,8 @@
           "portcalls": 16,
           "container": 5,
           "tanker": 0,
-          "imports": 224126,
-          "exports": 63372
+          "imports": 224094,
+          "exports": 63464
         },
         {
           "weekStart": "2025-10-27",
@@ -6189,8 +6222,8 @@
           "portcalls": 25,
           "container": 10,
           "tanker": 2,
-          "imports": 325392,
-          "exports": 156031
+          "imports": 325436,
+          "exports": 156124
         },
         {
           "weekStart": "2025-11-03",
@@ -6200,8 +6233,8 @@
           "portcalls": 19,
           "container": 10,
           "tanker": 0,
-          "imports": 92949,
-          "exports": 84084
+          "imports": 92879,
+          "exports": 84064
         },
         {
           "weekStart": "2025-11-10",
@@ -6211,8 +6244,8 @@
           "portcalls": 30,
           "container": 13,
           "tanker": 4,
-          "imports": 224528,
-          "exports": 140232
+          "imports": 224515,
+          "exports": 140228
         },
         {
           "weekStart": "2025-11-17",
@@ -6222,8 +6255,8 @@
           "portcalls": 23,
           "container": 9,
           "tanker": 3,
-          "imports": 198978,
-          "exports": 184565
+          "imports": 199155,
+          "exports": 184640
         },
         {
           "weekStart": "2025-11-24",
@@ -6233,8 +6266,8 @@
           "portcalls": 23,
           "container": 9,
           "tanker": 5,
-          "imports": 334258,
-          "exports": 208506
+          "imports": 334403,
+          "exports": 208439
         },
         {
           "weekStart": "2025-12-01",
@@ -6244,8 +6277,8 @@
           "portcalls": 23,
           "container": 11,
           "tanker": 0,
-          "imports": 94093,
-          "exports": 98785
+          "imports": 94088,
+          "exports": 98775
         },
         {
           "weekStart": "2025-12-08",
@@ -6255,8 +6288,8 @@
           "portcalls": 20,
           "container": 11,
           "tanker": 1,
-          "imports": 144438,
-          "exports": 171767
+          "imports": 144772,
+          "exports": 171639
         },
         {
           "weekStart": "2025-12-15",
@@ -6266,8 +6299,8 @@
           "portcalls": 25,
           "container": 10,
           "tanker": 0,
-          "imports": 187115,
-          "exports": 215272
+          "imports": 187161,
+          "exports": 215323
         },
         {
           "weekStart": "2025-12-22",
@@ -6277,8 +6310,8 @@
           "portcalls": 27,
           "container": 13,
           "tanker": 2,
-          "imports": 189059,
-          "exports": 225895
+          "imports": 189155,
+          "exports": 226050
         },
         {
           "weekStart": "2025-12-29",
@@ -6288,8 +6321,8 @@
           "portcalls": 23,
           "container": 9,
           "tanker": 1,
-          "imports": 210791,
-          "exports": 159542
+          "imports": 210958,
+          "exports": 159541
         },
         {
           "weekStart": "2026-01-05",
@@ -6299,8 +6332,8 @@
           "portcalls": 23,
           "container": 12,
           "tanker": 2,
-          "imports": 246760,
-          "exports": 35403
+          "imports": 246797,
+          "exports": 35432
         },
         {
           "weekStart": "2026-01-12",
@@ -6310,8 +6343,8 @@
           "portcalls": 24,
           "container": 12,
           "tanker": 3,
-          "imports": 172012,
-          "exports": 129294
+          "imports": 172049,
+          "exports": 129324
         },
         {
           "weekStart": "2026-01-19",
@@ -6321,8 +6354,8 @@
           "portcalls": 21,
           "container": 8,
           "tanker": 1,
-          "imports": 164037,
-          "exports": 149482
+          "imports": 164138,
+          "exports": 149418
         },
         {
           "weekStart": "2026-01-26",
@@ -6332,8 +6365,8 @@
           "portcalls": 24,
           "container": 10,
           "tanker": 2,
-          "imports": 115072,
-          "exports": 183840
+          "imports": 115100,
+          "exports": 183864
         },
         {
           "weekStart": "2026-02-02",
@@ -6343,8 +6376,8 @@
           "portcalls": 24,
           "container": 8,
           "tanker": 3,
-          "imports": 247409,
-          "exports": 198753
+          "imports": 247469,
+          "exports": 198879
         },
         {
           "weekStart": "2026-02-09",
@@ -6354,8 +6387,8 @@
           "portcalls": 31,
           "container": 12,
           "tanker": 4,
-          "imports": 319277,
-          "exports": 145932
+          "imports": 319697,
+          "exports": 145807
         },
         {
           "weekStart": "2026-02-16",
@@ -6365,8 +6398,8 @@
           "portcalls": 28,
           "container": 11,
           "tanker": 2,
-          "imports": 216767,
-          "exports": 138805
+          "imports": 216860,
+          "exports": 138928
         },
         {
           "weekStart": "2026-02-23",
@@ -6376,7 +6409,7 @@
           "portcalls": 30,
           "container": 11,
           "tanker": 5,
-          "imports": 202916,
+          "imports": 202947,
           "exports": 165923
         },
         {
@@ -6387,8 +6420,8 @@
           "portcalls": 13,
           "container": 3,
           "tanker": 2,
-          "imports": 107979,
-          "exports": 96471
+          "imports": 108001,
+          "exports": 96527
         },
         {
           "weekStart": "2026-03-09",
@@ -6398,8 +6431,8 @@
           "portcalls": 25,
           "container": 7,
           "tanker": 4,
-          "imports": 190823,
-          "exports": 159868
+          "imports": 190900,
+          "exports": 159888
         },
         {
           "weekStart": "2026-03-16",
@@ -6409,8 +6442,8 @@
           "portcalls": 18,
           "container": 4,
           "tanker": 4,
-          "imports": 248623,
-          "exports": 63958
+          "imports": 248662,
+          "exports": 64042
         },
         {
           "weekStart": "2026-03-23",
@@ -6420,8 +6453,8 @@
           "portcalls": 23,
           "container": 4,
           "tanker": 2,
-          "imports": 265660,
-          "exports": 153766
+          "imports": 265806,
+          "exports": 153795
         },
         {
           "weekStart": "2026-03-30",
@@ -6431,8 +6464,8 @@
           "portcalls": 23,
           "container": 5,
           "tanker": 4,
-          "imports": 241148,
-          "exports": 196854
+          "imports": 241212,
+          "exports": 196950
         },
         {
           "weekStart": "2026-04-06",
@@ -6442,8 +6475,8 @@
           "portcalls": 20,
           "container": 5,
           "tanker": 1,
-          "imports": 146427,
-          "exports": 187285
+          "imports": 146457,
+          "exports": 187348
         },
         {
           "weekStart": "2026-04-13",
@@ -6453,8 +6486,8 @@
           "portcalls": 25,
           "container": 9,
           "tanker": 3,
-          "imports": 277667,
-          "exports": 166508
+          "imports": 277864,
+          "exports": 166528
         },
         {
           "weekStart": "2026-04-20",
@@ -6464,8 +6497,8 @@
           "portcalls": 21,
           "container": 7,
           "tanker": 4,
-          "imports": 181346,
-          "exports": 180989
+          "imports": 181408,
+          "exports": 181050
         },
         {
           "weekStart": "2026-04-27",
@@ -6475,8 +6508,8 @@
           "portcalls": 17,
           "container": 5,
           "tanker": 4,
-          "imports": 65166,
-          "exports": 300432
+          "imports": 65176,
+          "exports": 300455
         },
         {
           "weekStart": "2026-05-04",
@@ -6486,8 +6519,8 @@
           "portcalls": 26,
           "container": 5,
           "tanker": 7,
-          "imports": 423577,
-          "exports": 218344
+          "imports": 423871,
+          "exports": 219479
         },
         {
           "weekStart": "2026-05-11",
@@ -6497,8 +6530,8 @@
           "portcalls": 22,
           "container": 5,
           "tanker": 3,
-          "imports": 306249,
-          "exports": 112717
+          "imports": 306320,
+          "exports": 112842
         },
         {
           "weekStart": "2026-05-18",
@@ -6508,8 +6541,8 @@
           "portcalls": 30,
           "container": 8,
           "tanker": 5,
-          "imports": 383091,
-          "exports": 177003
+          "imports": 383609,
+          "exports": 176828
         },
         {
           "weekStart": "2026-05-25",
@@ -6519,8 +6552,8 @@
           "portcalls": 26,
           "container": 7,
           "tanker": 4,
-          "imports": 421846,
-          "exports": 165645
+          "imports": 421865,
+          "exports": 165689
         },
         {
           "weekStart": "2026-06-01",
@@ -6530,8 +6563,8 @@
           "portcalls": 27,
           "container": 6,
           "tanker": 4,
-          "imports": 317617,
-          "exports": 97552
+          "imports": 317740,
+          "exports": 98607
         },
         {
           "weekStart": "2026-06-08",
@@ -6541,8 +6574,8 @@
           "portcalls": 29,
           "container": 3,
           "tanker": 6,
-          "imports": 329206,
-          "exports": 137746
+          "imports": 329097,
+          "exports": 137724
         },
         {
           "weekStart": "2026-06-15",
@@ -6552,8 +6585,8 @@
           "portcalls": 29,
           "container": 10,
           "tanker": 3,
-          "imports": 423216,
-          "exports": 130464
+          "imports": 423498,
+          "exports": 130277
         },
         {
           "weekStart": "2026-06-22",
@@ -6563,8 +6596,8 @@
           "portcalls": 28,
           "container": 7,
           "tanker": 5,
-          "imports": 284140,
-          "exports": 329165
+          "imports": 284166,
+          "exports": 329195
         },
         {
           "weekStart": "2026-06-29",
@@ -6574,8 +6607,8 @@
           "portcalls": 27,
           "container": 7,
           "tanker": 5,
-          "imports": 396028,
-          "exports": 121515
+          "imports": 396021,
+          "exports": 121523
         },
         {
           "weekStart": "2026-07-06",
@@ -6585,8 +6618,8 @@
           "portcalls": 26,
           "container": 9,
           "tanker": 4,
-          "imports": 373574,
-          "exports": 37132
+          "imports": 373585,
+          "exports": 37131
         },
         {
           "weekStart": "2026-07-13",
@@ -6607,8 +6640,8 @@
           "portcalls": 27,
           "container": 10,
           "tanker": 4,
-          "imports": 300681,
-          "exports": 171966
+          "imports": 300670,
+          "exports": 171946
         },
         {
           "weekStart": "2026-07-27",
@@ -6618,8 +6651,8 @@
           "portcalls": 20,
           "container": 7,
           "tanker": 2,
-          "imports": 262834,
-          "exports": 88902
+          "imports": 262854,
+          "exports": 88923
         },
         {
           "weekStart": "2026-08-03",
@@ -6629,8 +6662,8 @@
           "portcalls": 26,
           "container": 10,
           "tanker": 3,
-          "imports": 336530,
-          "exports": 192230
+          "imports": 336556,
+          "exports": 192261
         },
         {
           "weekStart": "2026-08-10",
@@ -6640,8 +6673,8 @@
           "portcalls": 29,
           "container": 10,
           "tanker": 6,
-          "imports": 290307,
-          "exports": 159292
+          "imports": 290322,
+          "exports": 159281
         },
         {
           "weekStart": "2026-08-17",
@@ -6651,8 +6684,8 @@
           "portcalls": 30,
           "container": 9,
           "tanker": 6,
-          "imports": 277948,
-          "exports": 210204
+          "imports": 277953,
+          "exports": 210193
         },
         {
           "weekStart": "2026-08-24",
@@ -6662,8 +6695,8 @@
           "portcalls": 31,
           "container": 9,
           "tanker": 5,
-          "imports": 364280,
-          "exports": 265813
+          "imports": 364214,
+          "exports": 265810
         },
         {
           "weekStart": "2026-08-31",
@@ -6673,8 +6706,8 @@
           "portcalls": 27,
           "container": 8,
           "tanker": 2,
-          "imports": 249486,
-          "exports": 228619
+          "imports": 249537,
+          "exports": 228681
         },
         {
           "weekStart": "2026-09-07",
@@ -6684,8 +6717,8 @@
           "portcalls": 36,
           "container": 9,
           "tanker": 6,
-          "imports": 538389,
-          "exports": 233007
+          "imports": 538753,
+          "exports": 232810
         },
         {
           "weekStart": "2026-09-14",
@@ -6695,7 +6728,7 @@
           "portcalls": 25,
           "container": 7,
           "tanker": 3,
-          "imports": 273627,
+          "imports": 273638,
           "exports": 169471
         },
         {
@@ -6706,8 +6739,8 @@
           "portcalls": 30,
           "container": 11,
           "tanker": 5,
-          "imports": 346632,
-          "exports": 187473
+          "imports": 347003,
+          "exports": 187338
         },
         {
           "weekStart": "2026-09-28",
@@ -6717,8 +6750,8 @@
           "portcalls": 30,
           "container": 7,
           "tanker": 3,
-          "imports": 270350,
-          "exports": 140312
+          "imports": 271434,
+          "exports": 139757
         },
         {
           "weekStart": "2026-10-05",
@@ -6728,8 +6761,8 @@
           "portcalls": 27,
           "container": 8,
           "tanker": 5,
-          "imports": 252020,
-          "exports": 139614
+          "imports": 252051,
+          "exports": 139633
         },
         {
           "weekStart": "2026-10-12",
@@ -6739,8 +6772,8 @@
           "portcalls": 29,
           "container": 6,
           "tanker": 5,
-          "imports": 245684,
-          "exports": 150823
+          "imports": 245681,
+          "exports": 150865
         },
         {
           "weekStart": "2026-10-19",
@@ -6750,8 +6783,8 @@
           "portcalls": 30,
           "container": 5,
           "tanker": 3,
-          "imports": 201233,
-          "exports": 244171
+          "imports": 201268,
+          "exports": 244245
         },
         {
           "weekStart": "2026-10-26",
@@ -6761,8 +6794,8 @@
           "portcalls": 31,
           "container": 4,
           "tanker": 4,
-          "imports": 336110,
-          "exports": 187540
+          "imports": 336583,
+          "exports": 188458
         },
         {
           "weekStart": "2026-11-02",
@@ -6772,8 +6805,8 @@
           "portcalls": 22,
           "container": 5,
           "tanker": 4,
-          "imports": 227957,
-          "exports": 213742
+          "imports": 227983,
+          "exports": 213785
         },
         {
           "weekStart": "2026-11-09",
@@ -6783,19 +6816,19 @@
           "portcalls": 34,
           "container": 7,
           "tanker": 6,
-          "imports": 357041,
-          "exports": 296259
+          "imports": 377217,
+          "exports": 286040
         },
         {
           "weekStart": "2026-11-16",
           "weekEnd": "2026-11-22",
           "days": 7,
           "complete": true,
-          "portcalls": 34,
+          "portcalls": 35,
           "container": 9,
           "tanker": 7,
-          "imports": 501431,
-          "exports": 292767
+          "imports": 487809,
+          "exports": 319109
         },
         {
           "weekStart": "2026-11-23",
@@ -6805,30 +6838,41 @@
           "portcalls": 27,
           "container": 7,
           "tanker": 6,
-          "imports": 316264,
-          "exports": 168309
+          "imports": 280372,
+          "exports": 280580
         },
         {
           "weekStart": "2026-11-30",
           "weekEnd": "2026-12-06",
           "days": 7,
           "complete": true,
-          "portcalls": 32,
+          "portcalls": 33,
           "container": 11,
           "tanker": 5,
-          "imports": 304803,
-          "exports": 162569
+          "imports": 263307,
+          "exports": 234392
         },
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
+          "days": 7,
+          "complete": true,
+          "portcalls": 30,
+          "container": 6,
+          "tanker": 3,
+          "imports": 359876,
+          "exports": 157528
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
           "days": 5,
           "complete": false,
-          "portcalls": 22,
-          "container": 6,
-          "tanker": 1,
-          "imports": 190525,
-          "exports": 125257
+          "portcalls": 28,
+          "container": 5,
+          "tanker": 7,
+          "imports": 355990,
+          "exports": 270878
         }
       ]
     },
@@ -6838,7 +6882,7 @@
       "nameEn": "Aamchit",
       "name": "阿姆希特港",
       "locode": "—",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -6925,7 +6969,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7244,7 +7288,7 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 2,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7288,7 +7332,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7310,7 +7354,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7321,7 +7365,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7332,7 +7376,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7453,7 +7497,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7486,7 +7530,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7717,7 +7761,7 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 3,
-          "imports": 45771,
+          "imports": 45729,
           "exports": 0
         },
         {
@@ -7761,7 +7805,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -7882,7 +7926,7 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 3,
-          "imports": 39438,
+          "imports": 39396,
           "exports": 0
         },
         {
@@ -7904,7 +7948,7 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 3,
-          "imports": 40954,
+          "imports": 40912,
           "exports": 0
         },
         {
@@ -7926,7 +7970,7 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 2,
-          "imports": 14385,
+          "imports": 14343,
           "exports": 0
         },
         {
@@ -8069,7 +8113,7 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 2,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -8146,7 +8190,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -8245,7 +8289,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -8443,7 +8487,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -8465,7 +8509,7 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         },
         {
@@ -8526,12 +8570,23 @@
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
+          "days": 7,
+          "complete": true,
+          "portcalls": 1,
+          "container": 0,
+          "tanker": 1,
+          "imports": 0,
+          "exports": 0
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
           "days": 5,
           "complete": false,
           "portcalls": 1,
           "container": 0,
           "tanker": 1,
-          "imports": 10010,
+          "imports": 9968,
           "exports": 0
         }
       ]
@@ -8542,7 +8597,7 @@
       "nameEn": "Beirut",
       "name": "贝鲁特港",
       "locode": "LB BEY",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -8552,8 +8607,8 @@
           "portcalls": 12,
           "container": 6,
           "tanker": 1,
-          "imports": 56984,
-          "exports": 20019
+          "imports": 56976,
+          "exports": 20023
         },
         {
           "weekStart": "2024-01-08",
@@ -8563,8 +8618,8 @@
           "portcalls": 11,
           "container": 4,
           "tanker": 2,
-          "imports": 18683,
-          "exports": 530
+          "imports": 18682,
+          "exports": 533
         },
         {
           "weekStart": "2024-01-15",
@@ -8574,8 +8629,8 @@
           "portcalls": 12,
           "container": 5,
           "tanker": 3,
-          "imports": 50518,
-          "exports": 3781
+          "imports": 50548,
+          "exports": 3782
         },
         {
           "weekStart": "2024-01-22",
@@ -8585,8 +8640,8 @@
           "portcalls": 12,
           "container": 7,
           "tanker": 2,
-          "imports": 70584,
-          "exports": 4771
+          "imports": 70611,
+          "exports": 4770
         },
         {
           "weekStart": "2024-01-29",
@@ -8596,8 +8651,8 @@
           "portcalls": 16,
           "container": 8,
           "tanker": 3,
-          "imports": 64870,
-          "exports": 29692
+          "imports": 64862,
+          "exports": 29695
         },
         {
           "weekStart": "2024-02-05",
@@ -8607,8 +8662,8 @@
           "portcalls": 12,
           "container": 9,
           "tanker": 1,
-          "imports": 43869,
-          "exports": 13930
+          "imports": 43900,
+          "exports": 13929
         },
         {
           "weekStart": "2024-02-12",
@@ -8618,7 +8673,7 @@
           "portcalls": 9,
           "container": 4,
           "tanker": 2,
-          "imports": 20714,
+          "imports": 20711,
           "exports": 24651
         },
         {
@@ -8629,8 +8684,8 @@
           "portcalls": 17,
           "container": 6,
           "tanker": 4,
-          "imports": 82257,
-          "exports": 5095
+          "imports": 82284,
+          "exports": 5097
         },
         {
           "weekStart": "2024-02-26",
@@ -8640,8 +8695,8 @@
           "portcalls": 23,
           "container": 10,
           "tanker": 3,
-          "imports": 50435,
-          "exports": 5071
+          "imports": 50426,
+          "exports": 5079
         },
         {
           "weekStart": "2024-03-04",
@@ -8651,8 +8706,8 @@
           "portcalls": 9,
           "container": 5,
           "tanker": 1,
-          "imports": 14688,
-          "exports": 3824
+          "imports": 14683,
+          "exports": 3827
         },
         {
           "weekStart": "2024-03-11",
@@ -8662,8 +8717,8 @@
           "portcalls": 24,
           "container": 7,
           "tanker": 1,
-          "imports": 96374,
-          "exports": 5988
+          "imports": 96397,
+          "exports": 6000
         },
         {
           "weekStart": "2024-03-18",
@@ -8673,7 +8728,7 @@
           "portcalls": 17,
           "container": 6,
           "tanker": 2,
-          "imports": 51929,
+          "imports": 51952,
           "exports": 6420
         },
         {
@@ -8684,7 +8739,7 @@
           "portcalls": 26,
           "container": 10,
           "tanker": 5,
-          "imports": 142959,
+          "imports": 143028,
           "exports": 13278
         },
         {
@@ -8695,8 +8750,8 @@
           "portcalls": 25,
           "container": 12,
           "tanker": 2,
-          "imports": 42315,
-          "exports": 9521
+          "imports": 42311,
+          "exports": 9523
         },
         {
           "weekStart": "2024-04-08",
@@ -8706,8 +8761,8 @@
           "portcalls": 20,
           "container": 8,
           "tanker": 3,
-          "imports": 84358,
-          "exports": 6167
+          "imports": 84352,
+          "exports": 6170
         },
         {
           "weekStart": "2024-04-15",
@@ -8717,8 +8772,8 @@
           "portcalls": 20,
           "container": 9,
           "tanker": 5,
-          "imports": 24999,
-          "exports": 9416
+          "imports": 24998,
+          "exports": 9417
         },
         {
           "weekStart": "2024-04-22",
@@ -8728,8 +8783,8 @@
           "portcalls": 31,
           "container": 11,
           "tanker": 6,
-          "imports": 112350,
-          "exports": 7526
+          "imports": 112374,
+          "exports": 7534
         },
         {
           "weekStart": "2024-04-29",
@@ -8739,8 +8794,8 @@
           "portcalls": 20,
           "container": 12,
           "tanker": 2,
-          "imports": 71688,
-          "exports": 16019
+          "imports": 71717,
+          "exports": 16020
         },
         {
           "weekStart": "2024-05-06",
@@ -8750,8 +8805,8 @@
           "portcalls": 24,
           "container": 11,
           "tanker": 3,
-          "imports": 162751,
-          "exports": 3827
+          "imports": 162739,
+          "exports": 3831
         },
         {
           "weekStart": "2024-05-13",
@@ -8761,8 +8816,8 @@
           "portcalls": 25,
           "container": 17,
           "tanker": 4,
-          "imports": 152876,
-          "exports": 4309
+          "imports": 152868,
+          "exports": 4311
         },
         {
           "weekStart": "2024-05-20",
@@ -8772,8 +8827,8 @@
           "portcalls": 30,
           "container": 18,
           "tanker": 4,
-          "imports": 89428,
-          "exports": 25453
+          "imports": 89415,
+          "exports": 25456
         },
         {
           "weekStart": "2024-05-27",
@@ -8783,8 +8838,8 @@
           "portcalls": 27,
           "container": 14,
           "tanker": 4,
-          "imports": 125793,
-          "exports": 8766
+          "imports": 125787,
+          "exports": 8768
         },
         {
           "weekStart": "2024-06-03",
@@ -8794,8 +8849,8 @@
           "portcalls": 33,
           "container": 17,
           "tanker": 4,
-          "imports": 144327,
-          "exports": 7384
+          "imports": 144307,
+          "exports": 7392
         },
         {
           "weekStart": "2024-06-10",
@@ -8805,8 +8860,8 @@
           "portcalls": 33,
           "container": 16,
           "tanker": 4,
-          "imports": 135680,
-          "exports": 17851
+          "imports": 135670,
+          "exports": 17854
         },
         {
           "weekStart": "2024-06-17",
@@ -8816,8 +8871,8 @@
           "portcalls": 31,
           "container": 16,
           "tanker": 4,
-          "imports": 158118,
-          "exports": 18094
+          "imports": 158113,
+          "exports": 18097
         },
         {
           "weekStart": "2024-06-24",
@@ -8827,8 +8882,8 @@
           "portcalls": 31,
           "container": 15,
           "tanker": 5,
-          "imports": 99962,
-          "exports": 8103
+          "imports": 99961,
+          "exports": 8104
         },
         {
           "weekStart": "2024-07-01",
@@ -8838,8 +8893,8 @@
           "portcalls": 31,
           "container": 15,
           "tanker": 5,
-          "imports": 163605,
-          "exports": 9844
+          "imports": 163593,
+          "exports": 9851
         },
         {
           "weekStart": "2024-07-08",
@@ -8849,8 +8904,8 @@
           "portcalls": 29,
           "container": 12,
           "tanker": 7,
-          "imports": 143451,
-          "exports": 14393
+          "imports": 143438,
+          "exports": 14395
         },
         {
           "weekStart": "2024-07-15",
@@ -8860,8 +8915,8 @@
           "portcalls": 26,
           "container": 14,
           "tanker": 6,
-          "imports": 155280,
-          "exports": 11605
+          "imports": 155260,
+          "exports": 11606
         },
         {
           "weekStart": "2024-07-22",
@@ -8871,8 +8926,8 @@
           "portcalls": 37,
           "container": 14,
           "tanker": 5,
-          "imports": 162029,
-          "exports": 13593
+          "imports": 162010,
+          "exports": 13602
         },
         {
           "weekStart": "2024-07-29",
@@ -8882,8 +8937,8 @@
           "portcalls": 33,
           "container": 19,
           "tanker": 4,
-          "imports": 151047,
-          "exports": 14185
+          "imports": 151028,
+          "exports": 14192
         },
         {
           "weekStart": "2024-08-05",
@@ -8893,8 +8948,8 @@
           "portcalls": 30,
           "container": 13,
           "tanker": 7,
-          "imports": 146561,
-          "exports": 12998
+          "imports": 146590,
+          "exports": 13001
         },
         {
           "weekStart": "2024-08-12",
@@ -8904,8 +8959,8 @@
           "portcalls": 30,
           "container": 12,
           "tanker": 5,
-          "imports": 120086,
-          "exports": 26395
+          "imports": 120083,
+          "exports": 26399
         },
         {
           "weekStart": "2024-08-19",
@@ -8915,8 +8970,8 @@
           "portcalls": 28,
           "container": 14,
           "tanker": 6,
-          "imports": 148762,
-          "exports": 10660
+          "imports": 148787,
+          "exports": 10661
         },
         {
           "weekStart": "2024-08-26",
@@ -8926,8 +8981,8 @@
           "portcalls": 20,
           "container": 8,
           "tanker": 2,
-          "imports": 43462,
-          "exports": 12828
+          "imports": 43460,
+          "exports": 12832
         },
         {
           "weekStart": "2024-09-02",
@@ -8937,8 +8992,8 @@
           "portcalls": 27,
           "container": 9,
           "tanker": 6,
-          "imports": 152320,
-          "exports": 31848
+          "imports": 152313,
+          "exports": 31850
         },
         {
           "weekStart": "2024-09-09",
@@ -8948,8 +9003,8 @@
           "portcalls": 31,
           "container": 14,
           "tanker": 5,
-          "imports": 72645,
-          "exports": 10465
+          "imports": 72631,
+          "exports": 10474
         },
         {
           "weekStart": "2024-09-16",
@@ -8959,8 +9014,8 @@
           "portcalls": 13,
           "container": 6,
           "tanker": 1,
-          "imports": 19120,
-          "exports": 35754
+          "imports": 19116,
+          "exports": 35758
         },
         {
           "weekStart": "2024-09-23",
@@ -8970,8 +9025,8 @@
           "portcalls": 22,
           "container": 6,
           "tanker": 2,
-          "imports": 62509,
-          "exports": 8281
+          "imports": 62541,
+          "exports": 8283
         },
         {
           "weekStart": "2024-09-30",
@@ -8981,8 +9036,8 @@
           "portcalls": 20,
           "container": 11,
           "tanker": 3,
-          "imports": 91372,
-          "exports": 8962
+          "imports": 91367,
+          "exports": 8965
         },
         {
           "weekStart": "2024-10-07",
@@ -8992,8 +9047,8 @@
           "portcalls": 21,
           "container": 8,
           "tanker": 5,
-          "imports": 139718,
-          "exports": 17003
+          "imports": 139709,
+          "exports": 17008
         },
         {
           "weekStart": "2024-10-14",
@@ -9003,8 +9058,8 @@
           "portcalls": 11,
           "container": 9,
           "tanker": 1,
-          "imports": 36054,
-          "exports": 10894
+          "imports": 36044,
+          "exports": 10895
         },
         {
           "weekStart": "2024-10-21",
@@ -9014,8 +9069,8 @@
           "portcalls": 19,
           "container": 10,
           "tanker": 3,
-          "imports": 79624,
-          "exports": 5479
+          "imports": 79611,
+          "exports": 5481
         },
         {
           "weekStart": "2024-10-28",
@@ -9025,8 +9080,8 @@
           "portcalls": 16,
           "container": 9,
           "tanker": 2,
-          "imports": 105141,
-          "exports": 8393
+          "imports": 105127,
+          "exports": 8397
         },
         {
           "weekStart": "2024-11-04",
@@ -9036,8 +9091,8 @@
           "portcalls": 23,
           "container": 8,
           "tanker": 5,
-          "imports": 112328,
-          "exports": 10922
+          "imports": 112356,
+          "exports": 10927
         },
         {
           "weekStart": "2024-11-11",
@@ -9047,7 +9102,7 @@
           "portcalls": 11,
           "container": 7,
           "tanker": 0,
-          "imports": 34262,
+          "imports": 34252,
           "exports": 7657
         },
         {
@@ -9058,8 +9113,8 @@
           "portcalls": 16,
           "container": 8,
           "tanker": 2,
-          "imports": 59146,
-          "exports": 12922
+          "imports": 59174,
+          "exports": 12921
         },
         {
           "weekStart": "2024-11-25",
@@ -9069,7 +9124,7 @@
           "portcalls": 5,
           "container": 5,
           "tanker": 0,
-          "imports": 18102,
+          "imports": 18096,
           "exports": 2370
         },
         {
@@ -9080,8 +9135,8 @@
           "portcalls": 11,
           "container": 7,
           "tanker": 0,
-          "imports": 50651,
-          "exports": 2963
+          "imports": 50647,
+          "exports": 2965
         },
         {
           "weekStart": "2024-12-09",
@@ -9091,7 +9146,7 @@
           "portcalls": 14,
           "container": 6,
           "tanker": 3,
-          "imports": 151468,
+          "imports": 151456,
           "exports": 5446
         },
         {
@@ -9102,8 +9157,8 @@
           "portcalls": 12,
           "container": 7,
           "tanker": 2,
-          "imports": 58994,
-          "exports": 8146
+          "imports": 58983,
+          "exports": 8148
         },
         {
           "weekStart": "2024-12-23",
@@ -9113,7 +9168,7 @@
           "portcalls": 9,
           "container": 4,
           "tanker": 0,
-          "imports": 15842,
+          "imports": 15835,
           "exports": 2370
         },
         {
@@ -9124,8 +9179,8 @@
           "portcalls": 17,
           "container": 9,
           "tanker": 2,
-          "imports": 79036,
-          "exports": 7764
+          "imports": 79021,
+          "exports": 7767
         },
         {
           "weekStart": "2025-01-06",
@@ -9135,8 +9190,8 @@
           "portcalls": 9,
           "container": 5,
           "tanker": 2,
-          "imports": 46396,
-          "exports": 811
+          "imports": 46432,
+          "exports": 810
         },
         {
           "weekStart": "2025-01-13",
@@ -9146,8 +9201,8 @@
           "portcalls": 15,
           "container": 9,
           "tanker": 1,
-          "imports": 36118,
-          "exports": 4085
+          "imports": 36108,
+          "exports": 4088
         },
         {
           "weekStart": "2025-01-20",
@@ -9157,7 +9212,7 @@
           "portcalls": 14,
           "container": 8,
           "tanker": 2,
-          "imports": 89566,
+          "imports": 89547,
           "exports": 9950
         },
         {
@@ -9168,8 +9223,8 @@
           "portcalls": 11,
           "container": 8,
           "tanker": 0,
-          "imports": 30473,
-          "exports": 14863
+          "imports": 30463,
+          "exports": 14864
         },
         {
           "weekStart": "2025-02-03",
@@ -9179,8 +9234,8 @@
           "portcalls": 15,
           "container": 5,
           "tanker": 1,
-          "imports": 58095,
-          "exports": 7579
+          "imports": 58091,
+          "exports": 7581
         },
         {
           "weekStart": "2025-02-10",
@@ -9190,8 +9245,8 @@
           "portcalls": 13,
           "container": 3,
           "tanker": 5,
-          "imports": 67776,
-          "exports": 2688
+          "imports": 67808,
+          "exports": 2691
         },
         {
           "weekStart": "2025-02-17",
@@ -9201,8 +9256,8 @@
           "portcalls": 15,
           "container": 8,
           "tanker": 1,
-          "imports": 71236,
-          "exports": 5578
+          "imports": 71221,
+          "exports": 5583
         },
         {
           "weekStart": "2025-02-24",
@@ -9212,8 +9267,8 @@
           "portcalls": 14,
           "container": 5,
           "tanker": 3,
-          "imports": 84325,
-          "exports": 3404
+          "imports": 84319,
+          "exports": 3405
         },
         {
           "weekStart": "2025-03-03",
@@ -9223,8 +9278,8 @@
           "portcalls": 31,
           "container": 15,
           "tanker": 3,
-          "imports": 163654,
-          "exports": 12594
+          "imports": 163650,
+          "exports": 12596
         },
         {
           "weekStart": "2025-03-10",
@@ -9234,8 +9289,8 @@
           "portcalls": 40,
           "container": 11,
           "tanker": 7,
-          "imports": 196587,
-          "exports": 6045
+          "imports": 196577,
+          "exports": 6051
         },
         {
           "weekStart": "2025-03-17",
@@ -9245,8 +9300,8 @@
           "portcalls": 19,
           "container": 9,
           "tanker": 2,
-          "imports": 118498,
-          "exports": 12062
+          "imports": 118488,
+          "exports": 12068
         },
         {
           "weekStart": "2025-03-24",
@@ -9256,8 +9311,8 @@
           "portcalls": 30,
           "container": 9,
           "tanker": 8,
-          "imports": 154538,
-          "exports": 37921
+          "imports": 154593,
+          "exports": 37929
         },
         {
           "weekStart": "2025-03-31",
@@ -9267,8 +9322,8 @@
           "portcalls": 27,
           "container": 11,
           "tanker": 4,
-          "imports": 96775,
-          "exports": 6255
+          "imports": 96762,
+          "exports": 6263
         },
         {
           "weekStart": "2025-04-07",
@@ -9278,7 +9333,7 @@
           "portcalls": 16,
           "container": 10,
           "tanker": 2,
-          "imports": 58193,
+          "imports": 58179,
           "exports": 5588
         },
         {
@@ -9289,8 +9344,8 @@
           "portcalls": 30,
           "container": 13,
           "tanker": 6,
-          "imports": 152628,
-          "exports": 9181
+          "imports": 152618,
+          "exports": 9185
         },
         {
           "weekStart": "2025-04-21",
@@ -9300,8 +9355,8 @@
           "portcalls": 22,
           "container": 9,
           "tanker": 5,
-          "imports": 111728,
-          "exports": 20355
+          "imports": 111756,
+          "exports": 20357
         },
         {
           "weekStart": "2025-04-28",
@@ -9311,7 +9366,7 @@
           "portcalls": 20,
           "container": 6,
           "tanker": 6,
-          "imports": 80386,
+          "imports": 80494,
           "exports": 12684
         },
         {
@@ -9322,8 +9377,8 @@
           "portcalls": 24,
           "container": 13,
           "tanker": 2,
-          "imports": 53633,
-          "exports": 22808
+          "imports": 53630,
+          "exports": 22812
         },
         {
           "weekStart": "2025-05-12",
@@ -9333,8 +9388,8 @@
           "portcalls": 29,
           "container": 14,
           "tanker": 6,
-          "imports": 98349,
-          "exports": 4438
+          "imports": 98344,
+          "exports": 4442
         },
         {
           "weekStart": "2025-05-19",
@@ -9344,8 +9399,8 @@
           "portcalls": 27,
           "container": 10,
           "tanker": 6,
-          "imports": 197989,
-          "exports": 10125
+          "imports": 198053,
+          "exports": 10126
         },
         {
           "weekStart": "2025-05-26",
@@ -9355,8 +9410,8 @@
           "portcalls": 34,
           "container": 14,
           "tanker": 3,
-          "imports": 179277,
-          "exports": 7959
+          "imports": 179300,
+          "exports": 7964
         },
         {
           "weekStart": "2025-06-02",
@@ -9366,8 +9421,8 @@
           "portcalls": 26,
           "container": 13,
           "tanker": 5,
-          "imports": 206986,
-          "exports": 12948
+          "imports": 207048,
+          "exports": 12946
         },
         {
           "weekStart": "2025-06-09",
@@ -9377,7 +9432,7 @@
           "portcalls": 23,
           "container": 12,
           "tanker": 4,
-          "imports": 171197,
+          "imports": 171187,
           "exports": 7443
         },
         {
@@ -9388,8 +9443,8 @@
           "portcalls": 33,
           "container": 12,
           "tanker": 8,
-          "imports": 179221,
-          "exports": 23081
+          "imports": 179209,
+          "exports": 23085
         },
         {
           "weekStart": "2025-06-23",
@@ -9410,8 +9465,8 @@
           "portcalls": 25,
           "container": 11,
           "tanker": 3,
-          "imports": 113732,
-          "exports": 16503
+          "imports": 113763,
+          "exports": 16507
         },
         {
           "weekStart": "2025-07-07",
@@ -9421,8 +9476,8 @@
           "portcalls": 37,
           "container": 14,
           "tanker": 7,
-          "imports": 153612,
-          "exports": 26002
+          "imports": 153603,
+          "exports": 26006
         },
         {
           "weekStart": "2025-07-14",
@@ -9432,8 +9487,8 @@
           "portcalls": 29,
           "container": 14,
           "tanker": 4,
-          "imports": 132250,
-          "exports": 12988
+          "imports": 132245,
+          "exports": 12992
         },
         {
           "weekStart": "2025-07-21",
@@ -9443,8 +9498,8 @@
           "portcalls": 33,
           "container": 16,
           "tanker": 6,
-          "imports": 163269,
-          "exports": 12633
+          "imports": 163300,
+          "exports": 12632
         },
         {
           "weekStart": "2025-07-28",
@@ -9454,8 +9509,8 @@
           "portcalls": 25,
           "container": 10,
           "tanker": 6,
-          "imports": 110557,
-          "exports": 17125
+          "imports": 110553,
+          "exports": 17129
         },
         {
           "weekStart": "2025-08-04",
@@ -9465,8 +9520,8 @@
           "portcalls": 32,
           "container": 13,
           "tanker": 5,
-          "imports": 121030,
-          "exports": 31319
+          "imports": 121054,
+          "exports": 31323
         },
         {
           "weekStart": "2025-08-11",
@@ -9476,7 +9531,7 @@
           "portcalls": 26,
           "container": 15,
           "tanker": 5,
-          "imports": 167384,
+          "imports": 167371,
           "exports": 8562
         },
         {
@@ -9487,7 +9542,7 @@
           "portcalls": 26,
           "container": 15,
           "tanker": 2,
-          "imports": 127738,
+          "imports": 127729,
           "exports": 8199
         },
         {
@@ -9498,8 +9553,8 @@
           "portcalls": 29,
           "container": 12,
           "tanker": 7,
-          "imports": 268532,
-          "exports": 13792
+          "imports": 268522,
+          "exports": 13795
         },
         {
           "weekStart": "2025-09-01",
@@ -9509,8 +9564,8 @@
           "portcalls": 22,
           "container": 11,
           "tanker": 4,
-          "imports": 68009,
-          "exports": 45220
+          "imports": 67999,
+          "exports": 45223
         },
         {
           "weekStart": "2025-09-08",
@@ -9520,8 +9575,8 @@
           "portcalls": 31,
           "container": 18,
           "tanker": 5,
-          "imports": 140638,
-          "exports": 12149
+          "imports": 140628,
+          "exports": 12151
         },
         {
           "weekStart": "2025-09-15",
@@ -9531,8 +9586,8 @@
           "portcalls": 22,
           "container": 12,
           "tanker": 4,
-          "imports": 165897,
-          "exports": 32946
+          "imports": 165890,
+          "exports": 32948
         },
         {
           "weekStart": "2025-09-22",
@@ -9542,8 +9597,8 @@
           "portcalls": 32,
           "container": 16,
           "tanker": 7,
-          "imports": 151616,
-          "exports": 22971
+          "imports": 151610,
+          "exports": 22975
         },
         {
           "weekStart": "2025-09-29",
@@ -9553,8 +9608,8 @@
           "portcalls": 30,
           "container": 9,
           "tanker": 2,
-          "imports": 114707,
-          "exports": 8129
+          "imports": 114739,
+          "exports": 8138
         },
         {
           "weekStart": "2025-10-06",
@@ -9564,8 +9619,8 @@
           "portcalls": 17,
           "container": 10,
           "tanker": 1,
-          "imports": 78615,
-          "exports": 7811
+          "imports": 78597,
+          "exports": 7815
         },
         {
           "weekStart": "2025-10-13",
@@ -9586,8 +9641,8 @@
           "portcalls": 33,
           "container": 14,
           "tanker": 8,
-          "imports": 161210,
-          "exports": 14463
+          "imports": 161239,
+          "exports": 14466
         },
         {
           "weekStart": "2025-10-27",
@@ -9597,8 +9652,8 @@
           "portcalls": 22,
           "container": 9,
           "tanker": 3,
-          "imports": 104774,
-          "exports": 20959
+          "imports": 104766,
+          "exports": 20962
         },
         {
           "weekStart": "2025-11-03",
@@ -9608,8 +9663,8 @@
           "portcalls": 23,
           "container": 13,
           "tanker": 2,
-          "imports": 81057,
-          "exports": 17206
+          "imports": 81052,
+          "exports": 17210
         },
         {
           "weekStart": "2025-11-10",
@@ -9620,7 +9675,7 @@
           "container": 5,
           "tanker": 0,
           "imports": 79116,
-          "exports": 5096
+          "exports": 5097
         },
         {
           "weekStart": "2025-11-17",
@@ -9630,8 +9685,8 @@
           "portcalls": 26,
           "container": 14,
           "tanker": 5,
-          "imports": 157608,
-          "exports": 20307
+          "imports": 157641,
+          "exports": 20309
         },
         {
           "weekStart": "2025-11-24",
@@ -9641,8 +9696,8 @@
           "portcalls": 16,
           "container": 9,
           "tanker": 1,
-          "imports": 61146,
-          "exports": 5948
+          "imports": 61138,
+          "exports": 5951
         },
         {
           "weekStart": "2025-12-01",
@@ -9652,8 +9707,8 @@
           "portcalls": 32,
           "container": 12,
           "tanker": 3,
-          "imports": 157923,
-          "exports": 32735
+          "imports": 157914,
+          "exports": 32741
         },
         {
           "weekStart": "2025-12-08",
@@ -9663,8 +9718,8 @@
           "portcalls": 12,
           "container": 4,
           "tanker": 3,
-          "imports": 114956,
-          "exports": 2267
+          "imports": 114989,
+          "exports": 2268
         },
         {
           "weekStart": "2025-12-15",
@@ -9674,8 +9729,8 @@
           "portcalls": 16,
           "container": 11,
           "tanker": 2,
-          "imports": 72461,
-          "exports": 10024
+          "imports": 72448,
+          "exports": 10025
         },
         {
           "weekStart": "2025-12-22",
@@ -9685,7 +9740,7 @@
           "portcalls": 14,
           "container": 8,
           "tanker": 0,
-          "imports": 43767,
+          "imports": 43754,
           "exports": 5499
         },
         {
@@ -9696,8 +9751,8 @@
           "portcalls": 16,
           "container": 12,
           "tanker": 1,
-          "imports": 71536,
-          "exports": 27735
+          "imports": 71553,
+          "exports": 27737
         },
         {
           "weekStart": "2026-01-05",
@@ -9707,8 +9762,8 @@
           "portcalls": 19,
           "container": 10,
           "tanker": 0,
-          "imports": 66033,
-          "exports": 33030
+          "imports": 66027,
+          "exports": 33031
         },
         {
           "weekStart": "2026-01-12",
@@ -9718,7 +9773,7 @@
           "portcalls": 8,
           "container": 7,
           "tanker": 0,
-          "imports": 19452,
+          "imports": 19446,
           "exports": 10748
         },
         {
@@ -9729,8 +9784,8 @@
           "portcalls": 17,
           "container": 9,
           "tanker": 4,
-          "imports": 96149,
-          "exports": 13198
+          "imports": 96250,
+          "exports": 13197
         },
         {
           "weekStart": "2026-01-26",
@@ -9740,7 +9795,7 @@
           "portcalls": 13,
           "container": 9,
           "tanker": 0,
-          "imports": 28082,
+          "imports": 28079,
           "exports": 30840
         },
         {
@@ -9751,8 +9806,8 @@
           "portcalls": 16,
           "container": 7,
           "tanker": 2,
-          "imports": 71884,
-          "exports": 6707
+          "imports": 71916,
+          "exports": 6709
         },
         {
           "weekStart": "2026-02-09",
@@ -9762,8 +9817,8 @@
           "portcalls": 22,
           "container": 9,
           "tanker": 2,
-          "imports": 73538,
-          "exports": 18070
+          "imports": 73532,
+          "exports": 18071
         },
         {
           "weekStart": "2026-02-16",
@@ -9773,8 +9828,8 @@
           "portcalls": 13,
           "container": 8,
           "tanker": 3,
-          "imports": 111677,
-          "exports": 10274
+          "imports": 111744,
+          "exports": 10272
         },
         {
           "weekStart": "2026-02-23",
@@ -9784,8 +9839,8 @@
           "portcalls": 10,
           "container": 5,
           "tanker": 2,
-          "imports": 77915,
-          "exports": 7933
+          "imports": 77912,
+          "exports": 7932
         },
         {
           "weekStart": "2026-03-02",
@@ -9795,7 +9850,7 @@
           "portcalls": 11,
           "container": 4,
           "tanker": 1,
-          "imports": 79657,
+          "imports": 79654,
           "exports": 14873
         },
         {
@@ -9806,8 +9861,8 @@
           "portcalls": 12,
           "container": 8,
           "tanker": 0,
-          "imports": 20444,
-          "exports": 10451
+          "imports": 20431,
+          "exports": 10453
         },
         {
           "weekStart": "2026-03-16",
@@ -9817,8 +9872,8 @@
           "portcalls": 18,
           "container": 7,
           "tanker": 3,
-          "imports": 84691,
-          "exports": 5937
+          "imports": 84684,
+          "exports": 5938
         },
         {
           "weekStart": "2026-03-23",
@@ -9828,8 +9883,8 @@
           "portcalls": 19,
           "container": 10,
           "tanker": 2,
-          "imports": 143940,
-          "exports": 7906
+          "imports": 143927,
+          "exports": 7909
         },
         {
           "weekStart": "2026-03-30",
@@ -9839,8 +9894,8 @@
           "portcalls": 12,
           "container": 8,
           "tanker": 1,
-          "imports": 39221,
-          "exports": 27196
+          "imports": 39214,
+          "exports": 27198
         },
         {
           "weekStart": "2026-04-06",
@@ -9850,7 +9905,7 @@
           "portcalls": 12,
           "container": 7,
           "tanker": 1,
-          "imports": 77757,
+          "imports": 77748,
           "exports": 10696
         },
         {
@@ -9861,8 +9916,8 @@
           "portcalls": 23,
           "container": 14,
           "tanker": 2,
-          "imports": 92960,
-          "exports": 7586
+          "imports": 92949,
+          "exports": 7590
         },
         {
           "weekStart": "2026-04-20",
@@ -9872,8 +9927,8 @@
           "portcalls": 21,
           "container": 9,
           "tanker": 2,
-          "imports": 77097,
-          "exports": 7114
+          "imports": 77093,
+          "exports": 7118
         },
         {
           "weekStart": "2026-04-27",
@@ -9883,8 +9938,8 @@
           "portcalls": 31,
           "container": 12,
           "tanker": 6,
-          "imports": 159737,
-          "exports": 10368
+          "imports": 159726,
+          "exports": 10374
         },
         {
           "weekStart": "2026-05-04",
@@ -9894,8 +9949,8 @@
           "portcalls": 23,
           "container": 16,
           "tanker": 2,
-          "imports": 53520,
-          "exports": 23187
+          "imports": 53506,
+          "exports": 23189
         },
         {
           "weekStart": "2026-05-11",
@@ -9905,8 +9960,8 @@
           "portcalls": 22,
           "container": 7,
           "tanker": 5,
-          "imports": 148178,
-          "exports": 12094
+          "imports": 148165,
+          "exports": 12096
         },
         {
           "weekStart": "2026-05-18",
@@ -9916,8 +9971,8 @@
           "portcalls": 22,
           "container": 15,
           "tanker": 4,
-          "imports": 91928,
-          "exports": 12231
+          "imports": 91964,
+          "exports": 12230
         },
         {
           "weekStart": "2026-05-25",
@@ -9927,8 +9982,8 @@
           "portcalls": 26,
           "container": 17,
           "tanker": 4,
-          "imports": 101327,
-          "exports": 23379
+          "imports": 101323,
+          "exports": 23380
         },
         {
           "weekStart": "2026-06-01",
@@ -9938,8 +9993,8 @@
           "portcalls": 25,
           "container": 14,
           "tanker": 4,
-          "imports": 75966,
-          "exports": 21803
+          "imports": 75960,
+          "exports": 21804
         },
         {
           "weekStart": "2026-06-08",
@@ -9949,7 +10004,7 @@
           "portcalls": 15,
           "container": 6,
           "tanker": 5,
-          "imports": 87366,
+          "imports": 87402,
           "exports": 3626
         },
         {
@@ -9960,7 +10015,7 @@
           "portcalls": 24,
           "container": 18,
           "tanker": 2,
-          "imports": 119137,
+          "imports": 119134,
           "exports": 16217
         },
         {
@@ -9971,8 +10026,8 @@
           "portcalls": 24,
           "container": 12,
           "tanker": 5,
-          "imports": 158618,
-          "exports": 8751
+          "imports": 158611,
+          "exports": 8753
         },
         {
           "weekStart": "2026-06-29",
@@ -9982,8 +10037,8 @@
           "portcalls": 19,
           "container": 10,
           "tanker": 2,
-          "imports": 59803,
-          "exports": 12996
+          "imports": 59799,
+          "exports": 12997
         },
         {
           "weekStart": "2026-07-06",
@@ -9993,8 +10048,8 @@
           "portcalls": 27,
           "container": 14,
           "tanker": 2,
-          "imports": 154658,
-          "exports": 10803
+          "imports": 154653,
+          "exports": 10806
         },
         {
           "weekStart": "2026-07-13",
@@ -10004,8 +10059,8 @@
           "portcalls": 24,
           "container": 14,
           "tanker": 3,
-          "imports": 116806,
-          "exports": 23048
+          "imports": 116789,
+          "exports": 23050
         },
         {
           "weekStart": "2026-07-20",
@@ -10015,8 +10070,8 @@
           "portcalls": 24,
           "container": 17,
           "tanker": 2,
-          "imports": 119765,
-          "exports": 12841
+          "imports": 119748,
+          "exports": 12843
         },
         {
           "weekStart": "2026-07-27",
@@ -10026,8 +10081,8 @@
           "portcalls": 28,
           "container": 15,
           "tanker": 6,
-          "imports": 200203,
-          "exports": 7239
+          "imports": 200193,
+          "exports": 7241
         },
         {
           "weekStart": "2026-08-03",
@@ -10037,8 +10092,8 @@
           "portcalls": 31,
           "container": 14,
           "tanker": 4,
-          "imports": 155374,
-          "exports": 21906
+          "imports": 155368,
+          "exports": 21912
         },
         {
           "weekStart": "2026-08-10",
@@ -10048,8 +10103,8 @@
           "portcalls": 32,
           "container": 19,
           "tanker": 5,
-          "imports": 120638,
-          "exports": 13402
+          "imports": 120621,
+          "exports": 13403
         },
         {
           "weekStart": "2026-08-17",
@@ -10059,8 +10114,8 @@
           "portcalls": 28,
           "container": 14,
           "tanker": 7,
-          "imports": 159336,
-          "exports": 21099
+          "imports": 159370,
+          "exports": 21098
         },
         {
           "weekStart": "2026-08-24",
@@ -10070,8 +10125,8 @@
           "portcalls": 25,
           "container": 14,
           "tanker": 3,
-          "imports": 74234,
-          "exports": 14189
+          "imports": 74226,
+          "exports": 14193
         },
         {
           "weekStart": "2026-08-31",
@@ -10092,8 +10147,8 @@
           "portcalls": 29,
           "container": 17,
           "tanker": 7,
-          "imports": 188228,
-          "exports": 15525
+          "imports": 188327,
+          "exports": 15524
         },
         {
           "weekStart": "2026-09-14",
@@ -10103,7 +10158,7 @@
           "portcalls": 31,
           "container": 17,
           "tanker": 8,
-          "imports": 127385,
+          "imports": 127372,
           "exports": 77114
         },
         {
@@ -10114,7 +10169,7 @@
           "portcalls": 25,
           "container": 14,
           "tanker": 3,
-          "imports": 85398,
+          "imports": 85394,
           "exports": 18501
         },
         {
@@ -10125,8 +10180,8 @@
           "portcalls": 26,
           "container": 16,
           "tanker": 5,
-          "imports": 141701,
-          "exports": 27305
+          "imports": 141695,
+          "exports": 27304
         },
         {
           "weekStart": "2026-10-05",
@@ -10136,8 +10191,8 @@
           "portcalls": 28,
           "container": 17,
           "tanker": 5,
-          "imports": 239399,
-          "exports": 10790
+          "imports": 239390,
+          "exports": 10791
         },
         {
           "weekStart": "2026-10-12",
@@ -10147,8 +10202,8 @@
           "portcalls": 20,
           "container": 9,
           "tanker": 1,
-          "imports": 82306,
-          "exports": 13202
+          "imports": 82303,
+          "exports": 13204
         },
         {
           "weekStart": "2026-10-19",
@@ -10158,8 +10213,8 @@
           "portcalls": 29,
           "container": 14,
           "tanker": 5,
-          "imports": 221272,
-          "exports": 22677
+          "imports": 221261,
+          "exports": 22679
         },
         {
           "weekStart": "2026-10-26",
@@ -10169,8 +10224,8 @@
           "portcalls": 27,
           "container": 13,
           "tanker": 3,
-          "imports": 107514,
-          "exports": 8046
+          "imports": 107510,
+          "exports": 8048
         },
         {
           "weekStart": "2026-11-02",
@@ -10180,8 +10235,8 @@
           "portcalls": 26,
           "container": 15,
           "tanker": 1,
-          "imports": 39531,
-          "exports": 20785
+          "imports": 39524,
+          "exports": 20787
         },
         {
           "weekStart": "2026-11-09",
@@ -10191,8 +10246,8 @@
           "portcalls": 24,
           "container": 16,
           "tanker": 2,
-          "imports": 85477,
-          "exports": 11019
+          "imports": 85462,
+          "exports": 11021
         },
         {
           "weekStart": "2026-11-16",
@@ -10202,8 +10257,8 @@
           "portcalls": 18,
           "container": 12,
           "tanker": 1,
-          "imports": 76894,
-          "exports": 6483
+          "imports": 76887,
+          "exports": 6485
         },
         {
           "weekStart": "2026-11-23",
@@ -10214,7 +10269,7 @@
           "container": 14,
           "tanker": 4,
           "imports": 120705,
-          "exports": 13596
+          "exports": 13598
         },
         {
           "weekStart": "2026-11-30",
@@ -10224,19 +10279,30 @@
           "portcalls": 21,
           "container": 9,
           "tanker": 4,
-          "imports": 124902,
-          "exports": 19981
+          "imports": 124935,
+          "exports": 19982
         },
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
+          "days": 7,
+          "complete": true,
+          "portcalls": 25,
+          "container": 10,
+          "tanker": 7,
+          "imports": 152086,
+          "exports": 4556
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
           "days": 5,
           "complete": false,
-          "portcalls": 18,
-          "container": 7,
-          "tanker": 6,
-          "imports": 125753,
-          "exports": 3041
+          "portcalls": 22,
+          "container": 13,
+          "tanker": 4,
+          "imports": 150519,
+          "exports": 23764
         }
       ]
     },
@@ -10246,7 +10312,7 @@
       "nameEn": "Chekka",
       "name": "舍卡港",
       "locode": "LB CHK",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -11934,13 +12000,24 @@
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
-          "days": 5,
-          "complete": false,
+          "days": 7,
+          "complete": true,
           "portcalls": 0,
           "container": 0,
           "tanker": 0,
           "imports": 0,
           "exports": 0
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
+          "days": 5,
+          "complete": false,
+          "portcalls": 2,
+          "container": 0,
+          "tanker": 1,
+          "imports": 9415,
+          "exports": 471
         }
       ]
     },
@@ -11950,7 +12027,7 @@
       "nameEn": "Sayda",
       "name": "赛达港",
       "locode": "LB SAY",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -11960,8 +12037,8 @@
           "portcalls": 9,
           "container": 0,
           "tanker": 4,
-          "imports": 86167,
-          "exports": 3204
+          "imports": 86161,
+          "exports": 3199
         },
         {
           "weekStart": "2024-01-08",
@@ -11971,8 +12048,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 0,
-          "imports": 2466,
-          "exports": 2986
+          "imports": 2460,
+          "exports": 2980
         },
         {
           "weekStart": "2024-01-15",
@@ -11982,8 +12059,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 4,
-          "imports": 71461,
-          "exports": 1743
+          "imports": 71457,
+          "exports": 1739
         },
         {
           "weekStart": "2024-01-22",
@@ -11993,8 +12070,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 2,
-          "imports": 47032,
-          "exports": 2434
+          "imports": 47028,
+          "exports": 2430
         },
         {
           "weekStart": "2024-01-29",
@@ -12004,8 +12081,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 3741,
-          "exports": 2885
+          "imports": 3740,
+          "exports": 2883
         },
         {
           "weekStart": "2024-02-05",
@@ -12015,8 +12092,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 2,
-          "imports": 19809,
-          "exports": 4000
+          "imports": 19807,
+          "exports": 3998
         },
         {
           "weekStart": "2024-02-12",
@@ -12026,8 +12103,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 2,
-          "imports": 48437,
-          "exports": 1664
+          "imports": 48435,
+          "exports": 1662
         },
         {
           "weekStart": "2024-02-19",
@@ -12037,8 +12114,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 3,
-          "imports": 67990,
-          "exports": 5566
+          "imports": 67988,
+          "exports": 5564
         },
         {
           "weekStart": "2024-02-26",
@@ -12048,8 +12125,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 1,
-          "imports": 1644,
-          "exports": 3773
+          "imports": 1640,
+          "exports": 3770
         },
         {
           "weekStart": "2024-03-04",
@@ -12059,8 +12136,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 2372,
-          "exports": 1683
+          "imports": 2370,
+          "exports": 1681
         },
         {
           "weekStart": "2024-03-11",
@@ -12070,8 +12147,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 36282,
-          "exports": 1540
+          "imports": 36278,
+          "exports": 1536
         },
         {
           "weekStart": "2024-03-18",
@@ -12125,8 +12202,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 2,
-          "imports": 13995,
-          "exports": 4832
+          "imports": 13988,
+          "exports": 4824
         },
         {
           "weekStart": "2024-04-22",
@@ -12136,8 +12213,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 3679
+          "imports": 820,
+          "exports": 3677
         },
         {
           "weekStart": "2024-04-29",
@@ -12147,8 +12224,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 3,
-          "imports": 66824,
-          "exports": 2434
+          "imports": 66820,
+          "exports": 2431
         },
         {
           "weekStart": "2024-05-06",
@@ -12158,8 +12235,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 34344,
-          "exports": 770
+          "imports": 34342,
+          "exports": 768
         },
         {
           "weekStart": "2024-05-13",
@@ -12180,8 +12257,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 2,
-          "imports": 67658,
-          "exports": 5378
+          "imports": 67656,
+          "exports": 5377
         },
         {
           "weekStart": "2024-05-27",
@@ -12191,8 +12268,8 @@
           "portcalls": 9,
           "container": 0,
           "tanker": 3,
-          "imports": 40242,
-          "exports": 2520
+          "imports": 40239,
+          "exports": 2517
         },
         {
           "weekStart": "2024-06-03",
@@ -12213,8 +12290,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 1,
-          "imports": 24442,
-          "exports": 4484
+          "imports": 24440,
+          "exports": 4482
         },
         {
           "weekStart": "2024-06-17",
@@ -12224,8 +12301,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 1,
-          "imports": 21343,
-          "exports": 5254
+          "imports": 21339,
+          "exports": 5251
         },
         {
           "weekStart": "2024-06-24",
@@ -12246,8 +12323,8 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 770
+          "imports": 820,
+          "exports": 768
         },
         {
           "weekStart": "2024-07-08",
@@ -12268,8 +12345,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 1,
-          "imports": 33264,
-          "exports": 9066
+          "imports": 33258,
+          "exports": 9061
         },
         {
           "weekStart": "2024-07-22",
@@ -12279,8 +12356,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 2,
-          "imports": 76363,
-          "exports": 2434
+          "imports": 76360,
+          "exports": 2431
         },
         {
           "weekStart": "2024-07-29",
@@ -12290,8 +12367,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 17170,
-          "exports": 2434
+          "imports": 17166,
+          "exports": 2430
         },
         {
           "weekStart": "2024-08-05",
@@ -12301,8 +12378,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 1418
+          "imports": 820,
+          "exports": 1416
         },
         {
           "weekStart": "2024-08-12",
@@ -12312,8 +12389,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 1,
-          "imports": 1320,
-          "exports": 3145
+          "imports": 1318,
+          "exports": 3143
         },
         {
           "weekStart": "2024-08-19",
@@ -12323,8 +12400,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 2,
-          "imports": 6070,
-          "exports": 1961
+          "imports": 6068,
+          "exports": 1959
         },
         {
           "weekStart": "2024-08-26",
@@ -12334,8 +12411,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 35903,
-          "exports": 1540
+          "imports": 35899,
+          "exports": 1536
         },
         {
           "weekStart": "2024-09-02",
@@ -12345,8 +12422,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 1,
-          "imports": 26727,
-          "exports": 770
+          "imports": 26725,
+          "exports": 768
         },
         {
           "weekStart": "2024-09-09",
@@ -12400,8 +12477,8 @@
           "portcalls": 2,
           "container": 1,
           "tanker": 0,
-          "imports": 3400,
-          "exports": 770
+          "imports": 3398,
+          "exports": 768
         },
         {
           "weekStart": "2024-10-14",
@@ -12444,8 +12521,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 0,
-          "imports": 1644,
-          "exports": 1540
+          "imports": 1640,
+          "exports": 1536
         },
         {
           "weekStart": "2024-11-11",
@@ -12466,8 +12543,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 1,
-          "imports": 822,
-          "exports": 1814
+          "imports": 820,
+          "exports": 1812
         },
         {
           "weekStart": "2024-11-25",
@@ -12488,8 +12565,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 0,
-          "imports": 2508,
-          "exports": 770
+          "imports": 2506,
+          "exports": 768
         },
         {
           "weekStart": "2024-12-09",
@@ -12499,8 +12576,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 2,
-          "imports": 16348,
-          "exports": 1664
+          "imports": 16346,
+          "exports": 1662
         },
         {
           "weekStart": "2024-12-16",
@@ -12554,8 +12631,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 1,
-          "imports": 19296,
-          "exports": 4636
+          "imports": 19292,
+          "exports": 4632
         },
         {
           "weekStart": "2025-01-20",
@@ -12565,8 +12642,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 1,
-          "imports": 17992,
-          "exports": 3204
+          "imports": 17987,
+          "exports": 3198
         },
         {
           "weekStart": "2025-01-27",
@@ -12576,8 +12653,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 3696
+          "imports": 820,
+          "exports": 3694
         },
         {
           "weekStart": "2025-02-03",
@@ -12609,8 +12686,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 1,
-          "imports": 16976,
-          "exports": 4995
+          "imports": 16974,
+          "exports": 4993
         },
         {
           "weekStart": "2025-02-24",
@@ -12620,8 +12697,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 2,
-          "imports": 1337,
-          "exports": 86463
+          "imports": 1335,
+          "exports": 86461
         },
         {
           "weekStart": "2025-03-03",
@@ -12653,8 +12730,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 2467,
-          "exports": 2310
+          "imports": 2461,
+          "exports": 2304
         },
         {
           "weekStart": "2025-03-24",
@@ -12664,8 +12741,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 2,
-          "imports": 35029,
-          "exports": 4098
+          "imports": 35023,
+          "exports": 4093
         },
         {
           "weekStart": "2025-03-31",
@@ -12675,8 +12752,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 0,
-          "imports": 1644,
-          "exports": 3370
+          "imports": 1640,
+          "exports": 3366
         },
         {
           "weekStart": "2025-04-07",
@@ -12697,8 +12774,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 2,
-          "imports": 47833,
-          "exports": 3748
+          "imports": 47830,
+          "exports": 3744
         },
         {
           "weekStart": "2025-04-21",
@@ -12708,8 +12785,8 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 770
+          "imports": 820,
+          "exports": 768
         },
         {
           "weekStart": "2025-04-28",
@@ -12719,8 +12796,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 2,
-          "imports": 27916,
-          "exports": 7027
+          "imports": 27914,
+          "exports": 7025
         },
         {
           "weekStart": "2025-05-05",
@@ -12730,8 +12807,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 1,
-          "imports": 4645,
-          "exports": 1692
+          "imports": 4643,
+          "exports": 1690
         },
         {
           "weekStart": "2025-05-12",
@@ -12741,8 +12818,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 2,
-          "imports": 1916,
-          "exports": 6595
+          "imports": 1914,
+          "exports": 6593
         },
         {
           "weekStart": "2025-05-19",
@@ -12752,8 +12829,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 1,
-          "imports": 21030,
-          "exports": 6285
+          "imports": 21025,
+          "exports": 6280
         },
         {
           "weekStart": "2025-05-26",
@@ -12763,8 +12840,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 2,
-          "imports": 51299,
-          "exports": 7046
+          "imports": 51297,
+          "exports": 7044
         },
         {
           "weekStart": "2025-06-02",
@@ -12774,8 +12851,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 1,
-          "imports": 2466,
-          "exports": 2310
+          "imports": 2461,
+          "exports": 2304
         },
         {
           "weekStart": "2025-06-09",
@@ -12785,8 +12862,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 2,
-          "imports": 25491,
-          "exports": 2404
+          "imports": 25489,
+          "exports": 2402
         },
         {
           "weekStart": "2025-06-16",
@@ -12796,8 +12873,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 2,
-          "imports": 24627,
-          "exports": 6460
+          "imports": 24625,
+          "exports": 6458
         },
         {
           "weekStart": "2025-06-23",
@@ -12807,8 +12884,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 0,
-          "imports": 4891,
-          "exports": 2367
+          "imports": 4889,
+          "exports": 2365
         },
         {
           "weekStart": "2025-06-30",
@@ -12818,8 +12895,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 1,
-          "imports": 25285,
-          "exports": 770
+          "imports": 25283,
+          "exports": 768
         },
         {
           "weekStart": "2025-07-07",
@@ -12829,8 +12906,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 0,
-          "imports": 9195,
-          "exports": 3502
+          "imports": 9193,
+          "exports": 3500
         },
         {
           "weekStart": "2025-07-14",
@@ -12840,8 +12917,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 1,
-          "imports": 10301,
-          "exports": 5832
+          "imports": 10299,
+          "exports": 5830
         },
         {
           "weekStart": "2025-07-21",
@@ -12851,8 +12928,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 1,
-          "imports": 37184,
-          "exports": 4535
+          "imports": 37182,
+          "exports": 4533
         },
         {
           "weekStart": "2025-07-28",
@@ -12862,8 +12939,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 4439,
-          "exports": 1510
+          "imports": 4437,
+          "exports": 1508
         },
         {
           "weekStart": "2025-08-04",
@@ -12873,8 +12950,8 @@
           "portcalls": 7,
           "container": 0,
           "tanker": 2,
-          "imports": 35985,
-          "exports": 10206
+          "imports": 35983,
+          "exports": 10204
         },
         {
           "weekStart": "2025-08-11",
@@ -12906,8 +12983,8 @@
           "portcalls": 9,
           "container": 2,
           "tanker": 2,
-          "imports": 91893,
-          "exports": 7299
+          "imports": 91891,
+          "exports": 7297
         },
         {
           "weekStart": "2025-09-01",
@@ -12917,8 +12994,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 3307
+          "imports": 820,
+          "exports": 3305
         },
         {
           "weekStart": "2025-09-08",
@@ -12928,8 +13005,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 3,
-          "imports": 85541,
-          "exports": 3939
+          "imports": 85535,
+          "exports": 3934
         },
         {
           "weekStart": "2025-09-15",
@@ -12939,8 +13016,8 @@
           "portcalls": 10,
           "container": 0,
           "tanker": 0,
-          "imports": 6543,
-          "exports": 11701
+          "imports": 6537,
+          "exports": 11695
         },
         {
           "weekStart": "2025-09-22",
@@ -12950,8 +13027,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 2,
-          "imports": 16348,
-          "exports": 1664
+          "imports": 16346,
+          "exports": 1662
         },
         {
           "weekStart": "2025-09-29",
@@ -12972,8 +13049,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 1729,
-          "exports": 4581
+          "imports": 1727,
+          "exports": 4579
         },
         {
           "weekStart": "2025-10-13",
@@ -13005,8 +13082,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 0,
-          "imports": 5076,
-          "exports": 2103
+          "imports": 5074,
+          "exports": 2101
         },
         {
           "weekStart": "2025-11-03",
@@ -13016,8 +13093,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 1,
-          "imports": 33046,
-          "exports": 4118
+          "imports": 33042,
+          "exports": 4114
         },
         {
           "weekStart": "2025-11-10",
@@ -13049,8 +13126,8 @@
           "portcalls": 5,
           "container": 1,
           "tanker": 0,
-          "imports": 5618,
-          "exports": 3408
+          "imports": 5616,
+          "exports": 3406
         },
         {
           "weekStart": "2025-12-01",
@@ -13060,8 +13137,8 @@
           "portcalls": 4,
           "container": 1,
           "tanker": 1,
-          "imports": 12453,
-          "exports": 969
+          "imports": 12451,
+          "exports": 967
         },
         {
           "weekStart": "2025-12-08",
@@ -13115,8 +13192,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 1,
-          "imports": 10769,
-          "exports": 1510
+          "imports": 10767,
+          "exports": 1508
         },
         {
           "weekStart": "2026-01-12",
@@ -13170,8 +13247,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 2926,
-          "exports": 2762
+          "imports": 2924,
+          "exports": 2760
         },
         {
           "weekStart": "2026-02-16",
@@ -13181,8 +13258,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 1,
-          "imports": 13631,
-          "exports": 7323
+          "imports": 13629,
+          "exports": 7321
         },
         {
           "weekStart": "2026-02-23",
@@ -13203,8 +13280,8 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 770
+          "imports": 820,
+          "exports": 768
         },
         {
           "weekStart": "2026-03-09",
@@ -13214,8 +13291,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 0,
-          "imports": 1821,
-          "exports": 4563
+          "imports": 1819,
+          "exports": 4561
         },
         {
           "weekStart": "2026-03-16",
@@ -13236,8 +13313,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 1,
-          "imports": 822,
-          "exports": 33622
+          "imports": 820,
+          "exports": 33620
         },
         {
           "weekStart": "2026-03-30",
@@ -13258,8 +13335,8 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 770
+          "imports": 820,
+          "exports": 768
         },
         {
           "weekStart": "2026-04-13",
@@ -13269,8 +13346,8 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 770
+          "imports": 820,
+          "exports": 768
         },
         {
           "weekStart": "2026-04-20",
@@ -13291,8 +13368,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 28149,
-          "exports": 1510
+          "imports": 28147,
+          "exports": 1508
         },
         {
           "weekStart": "2026-05-04",
@@ -13302,8 +13379,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 1,
-          "imports": 1175,
-          "exports": 770
+          "imports": 1173,
+          "exports": 768
         },
         {
           "weekStart": "2026-05-11",
@@ -13313,8 +13390,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 1,
-          "imports": 27022,
-          "exports": 770
+          "imports": 27020,
+          "exports": 768
         },
         {
           "weekStart": "2026-05-18",
@@ -13324,8 +13401,8 @@
           "portcalls": 2,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 2762
+          "imports": 820,
+          "exports": 2760
         },
         {
           "weekStart": "2026-05-25",
@@ -13335,8 +13412,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 0,
-          "imports": 4871,
-          "exports": 3683
+          "imports": 4869,
+          "exports": 3682
         },
         {
           "weekStart": "2026-06-01",
@@ -13346,8 +13423,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 3,
-          "imports": 7403,
-          "exports": 4032
+          "imports": 7401,
+          "exports": 4030
         },
         {
           "weekStart": "2026-06-08",
@@ -13390,8 +13467,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 5163,
-          "exports": 1579
+          "imports": 5161,
+          "exports": 1577
         },
         {
           "weekStart": "2026-07-06",
@@ -13412,8 +13489,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 1740,
-          "exports": 2727
+          "imports": 1738,
+          "exports": 2725
         },
         {
           "weekStart": "2026-07-20",
@@ -13423,8 +13500,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 1,
-          "imports": 39854,
-          "exports": 8388
+          "imports": 39848,
+          "exports": 8382
         },
         {
           "weekStart": "2026-07-27",
@@ -13434,8 +13511,8 @@
           "portcalls": 4,
           "container": 0,
           "tanker": 1,
-          "imports": 17170,
-          "exports": 4367
+          "imports": 17166,
+          "exports": 4363
         },
         {
           "weekStart": "2026-08-03",
@@ -13445,8 +13522,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 2,
-          "imports": 40903,
-          "exports": 1510
+          "imports": 40901,
+          "exports": 1508
         },
         {
           "weekStart": "2026-08-10",
@@ -13456,8 +13533,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 38651,
-          "exports": 770
+          "imports": 38649,
+          "exports": 768
         },
         {
           "weekStart": "2026-08-17",
@@ -13467,8 +13544,8 @@
           "portcalls": 8,
           "container": 0,
           "tanker": 3,
-          "imports": 44019,
-          "exports": 3765
+          "imports": 44015,
+          "exports": 3761
         },
         {
           "weekStart": "2026-08-24",
@@ -13478,8 +13555,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 3189,
-          "exports": 8979
+          "imports": 3187,
+          "exports": 8977
         },
         {
           "weekStart": "2026-08-31",
@@ -13489,8 +13566,8 @@
           "portcalls": 5,
           "container": 0,
           "tanker": 0,
-          "imports": 2531,
-          "exports": 8615
+          "imports": 2529,
+          "exports": 8613
         },
         {
           "weekStart": "2026-09-07",
@@ -13500,8 +13577,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 822,
-          "exports": 3106
+          "imports": 820,
+          "exports": 3104
         },
         {
           "weekStart": "2026-09-14",
@@ -13511,8 +13588,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 1,
-          "imports": 32117,
-          "exports": 4751
+          "imports": 32112,
+          "exports": 4745
         },
         {
           "weekStart": "2026-09-21",
@@ -13544,8 +13621,8 @@
           "portcalls": 8,
           "container": 0,
           "tanker": 3,
-          "imports": 20539,
-          "exports": 3050
+          "imports": 20533,
+          "exports": 3044
         },
         {
           "weekStart": "2026-10-12",
@@ -13555,8 +13632,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 3896,
-          "exports": 1540
+          "imports": 3892,
+          "exports": 1536
         },
         {
           "weekStart": "2026-10-19",
@@ -13566,8 +13643,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 1,
-          "imports": 58833,
-          "exports": 4484
+          "imports": 58831,
+          "exports": 4482
         },
         {
           "weekStart": "2026-10-26",
@@ -13588,8 +13665,8 @@
           "portcalls": 3,
           "container": 0,
           "tanker": 0,
-          "imports": 2466,
-          "exports": 2310
+          "imports": 2461,
+          "exports": 2304
         },
         {
           "weekStart": "2026-11-09",
@@ -13599,8 +13676,8 @@
           "portcalls": 6,
           "container": 0,
           "tanker": 1,
-          "imports": 12074,
-          "exports": 5583
+          "imports": 12072,
+          "exports": 5581
         },
         {
           "weekStart": "2026-11-16",
@@ -13632,19 +13709,30 @@
           "portcalls": 1,
           "container": 0,
           "tanker": 0,
-          "imports": 822,
-          "exports": 770
+          "imports": 820,
+          "exports": 768
         },
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
-          "days": 5,
-          "complete": false,
-          "portcalls": 5,
+          "days": 7,
+          "complete": true,
+          "portcalls": 8,
           "container": 0,
           "tanker": 2,
-          "imports": 48464,
-          "exports": 3204
+          "imports": 49279,
+          "exports": 3966
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
+          "days": 5,
+          "complete": false,
+          "portcalls": 1,
+          "container": 0,
+          "tanker": 1,
+          "imports": 15526,
+          "exports": 894
         }
       ]
     },
@@ -13654,7 +13742,7 @@
       "nameEn": "Tripoli",
       "name": "的黎波里港",
       "locode": "LB KYE",
-      "latestDailyDate": "2026-12-11",
+      "latestDailyDate": "2026-12-18",
       "weeks": [
         {
           "weekStart": "2024-01-01",
@@ -13686,8 +13774,8 @@
           "portcalls": 10,
           "container": 1,
           "tanker": 0,
-          "imports": 20020,
-          "exports": 3004
+          "imports": 20003,
+          "exports": 3010
         },
         {
           "weekStart": "2024-01-22",
@@ -13708,8 +13796,8 @@
           "portcalls": 4,
           "container": 1,
           "tanker": 0,
-          "imports": 5545,
-          "exports": 1660
+          "imports": 5528,
+          "exports": 1666
         },
         {
           "weekStart": "2024-02-05",
@@ -13752,8 +13840,8 @@
           "portcalls": 10,
           "container": 2,
           "tanker": 1,
-          "imports": 12095,
-          "exports": 46929
+          "imports": 12078,
+          "exports": 46935
         },
         {
           "weekStart": "2024-03-04",
@@ -13785,8 +13873,8 @@
           "portcalls": 7,
           "container": 2,
           "tanker": 0,
-          "imports": 24257,
-          "exports": 75883
+          "imports": 24240,
+          "exports": 75889
         },
         {
           "weekStart": "2024-03-25",
@@ -13829,8 +13917,8 @@
           "portcalls": 17,
           "container": 1,
           "tanker": 0,
-          "imports": 134913,
-          "exports": 10281
+          "imports": 134896,
+          "exports": 10287
         },
         {
           "weekStart": "2024-04-22",
@@ -13862,8 +13950,8 @@
           "portcalls": 19,
           "container": 3,
           "tanker": 0,
-          "imports": 35639,
-          "exports": 77173
+          "imports": 35605,
+          "exports": 77186
         },
         {
           "weekStart": "2024-05-13",
@@ -13873,8 +13961,8 @@
           "portcalls": 19,
           "container": 1,
           "tanker": 0,
-          "imports": 28110,
-          "exports": 51179
+          "imports": 28092,
+          "exports": 51185
         },
         {
           "weekStart": "2024-05-20",
@@ -13884,8 +13972,8 @@
           "portcalls": 9,
           "container": 2,
           "tanker": 0,
-          "imports": 14613,
-          "exports": 6950
+          "imports": 14596,
+          "exports": 6956
         },
         {
           "weekStart": "2024-05-27",
@@ -13895,8 +13983,8 @@
           "portcalls": 18,
           "container": 2,
           "tanker": 0,
-          "imports": 115412,
-          "exports": 32369
+          "imports": 115394,
+          "exports": 32375
         },
         {
           "weekStart": "2024-06-03",
@@ -13928,8 +14016,8 @@
           "portcalls": 14,
           "container": 1,
           "tanker": 0,
-          "imports": 95156,
-          "exports": 66779
+          "imports": 95139,
+          "exports": 66785
         },
         {
           "weekStart": "2024-06-24",
@@ -13950,8 +14038,8 @@
           "portcalls": 8,
           "container": 2,
           "tanker": 0,
-          "imports": 17434,
-          "exports": 22987
+          "imports": 17416,
+          "exports": 22993
         },
         {
           "weekStart": "2024-07-08",
@@ -13972,8 +14060,8 @@
           "portcalls": 17,
           "container": 1,
           "tanker": 1,
-          "imports": 38911,
-          "exports": 28449
+          "imports": 38893,
+          "exports": 28455
         },
         {
           "weekStart": "2024-07-22",
@@ -13983,8 +14071,8 @@
           "portcalls": 17,
           "container": 4,
           "tanker": 0,
-          "imports": 64682,
-          "exports": 6753
+          "imports": 64631,
+          "exports": 6772
         },
         {
           "weekStart": "2024-07-29",
@@ -13994,8 +14082,8 @@
           "portcalls": 16,
           "container": 3,
           "tanker": 0,
-          "imports": 23669,
-          "exports": 6637
+          "imports": 23651,
+          "exports": 6643
         },
         {
           "weekStart": "2024-08-05",
@@ -14005,8 +14093,8 @@
           "portcalls": 15,
           "container": 3,
           "tanker": 0,
-          "imports": 52366,
-          "exports": 73747
+          "imports": 52349,
+          "exports": 73753
         },
         {
           "weekStart": "2024-08-12",
@@ -14038,8 +14126,8 @@
           "portcalls": 6,
           "container": 1,
           "tanker": 0,
-          "imports": 6310,
-          "exports": 35150
+          "imports": 6293,
+          "exports": 35156
         },
         {
           "weekStart": "2024-09-02",
@@ -14049,8 +14137,8 @@
           "portcalls": 10,
           "container": 1,
           "tanker": 0,
-          "imports": 27290,
-          "exports": 63882
+          "imports": 27273,
+          "exports": 63888
         },
         {
           "weekStart": "2024-09-09",
@@ -14082,8 +14170,8 @@
           "portcalls": 14,
           "container": 2,
           "tanker": 0,
-          "imports": 68202,
-          "exports": 11856
+          "imports": 68167,
+          "exports": 11868
         },
         {
           "weekStart": "2024-09-30",
@@ -14115,8 +14203,8 @@
           "portcalls": 8,
           "container": 1,
           "tanker": 0,
-          "imports": 40860,
-          "exports": 2918
+          "imports": 40843,
+          "exports": 2924
         },
         {
           "weekStart": "2024-10-21",
@@ -14126,8 +14214,8 @@
           "portcalls": 7,
           "container": 3,
           "tanker": 0,
-          "imports": 10647,
-          "exports": 11432
+          "imports": 10612,
+          "exports": 11444
         },
         {
           "weekStart": "2024-10-28",
@@ -14148,8 +14236,8 @@
           "portcalls": 7,
           "container": 3,
           "tanker": 0,
-          "imports": 10790,
-          "exports": 4466
+          "imports": 10773,
+          "exports": 4472
         },
         {
           "weekStart": "2024-11-11",
@@ -14170,8 +14258,8 @@
           "portcalls": 11,
           "container": 3,
           "tanker": 0,
-          "imports": 72931,
-          "exports": 16781
+          "imports": 72913,
+          "exports": 16787
         },
         {
           "weekStart": "2024-11-25",
@@ -14225,8 +14313,8 @@
           "portcalls": 6,
           "container": 1,
           "tanker": 0,
-          "imports": 18216,
-          "exports": 9610
+          "imports": 18199,
+          "exports": 9616
         },
         {
           "weekStart": "2024-12-30",
@@ -14236,8 +14324,8 @@
           "portcalls": 10,
           "container": 2,
           "tanker": 0,
-          "imports": 32335,
-          "exports": 12460
+          "imports": 32317,
+          "exports": 12466
         },
         {
           "weekStart": "2025-01-06",
@@ -14258,8 +14346,8 @@
           "portcalls": 10,
           "container": 2,
           "tanker": 0,
-          "imports": 30010,
-          "exports": 22369
+          "imports": 29975,
+          "exports": 22381
         },
         {
           "weekStart": "2025-01-20",
@@ -14269,8 +14357,8 @@
           "portcalls": 4,
           "container": 2,
           "tanker": 0,
-          "imports": 15659,
-          "exports": 905
+          "imports": 15642,
+          "exports": 911
         },
         {
           "weekStart": "2025-01-27",
@@ -14302,8 +14390,8 @@
           "portcalls": 3,
           "container": 1,
           "tanker": 0,
-          "imports": 10142,
-          "exports": 905
+          "imports": 10124,
+          "exports": 911
         },
         {
           "weekStart": "2025-02-17",
@@ -14313,8 +14401,8 @@
           "portcalls": 7,
           "container": 1,
           "tanker": 0,
-          "imports": 25052,
-          "exports": 4241
+          "imports": 25034,
+          "exports": 4247
         },
         {
           "weekStart": "2025-02-24",
@@ -14335,8 +14423,8 @@
           "portcalls": 15,
           "container": 2,
           "tanker": 0,
-          "imports": 35881,
-          "exports": 11913
+          "imports": 35863,
+          "exports": 11919
         },
         {
           "weekStart": "2025-03-10",
@@ -14346,8 +14434,8 @@
           "portcalls": 14,
           "container": 1,
           "tanker": 0,
-          "imports": 77524,
-          "exports": 13638
+          "imports": 77507,
+          "exports": 13644
         },
         {
           "weekStart": "2025-03-17",
@@ -14357,8 +14445,8 @@
           "portcalls": 9,
           "container": 1,
           "tanker": 0,
-          "imports": 10365,
-          "exports": 9783
+          "imports": 10347,
+          "exports": 9789
         },
         {
           "weekStart": "2025-03-24",
@@ -14379,8 +14467,8 @@
           "portcalls": 13,
           "container": 2,
           "tanker": 0,
-          "imports": 41499,
-          "exports": 21602
+          "imports": 41481,
+          "exports": 21608
         },
         {
           "weekStart": "2025-04-07",
@@ -14401,8 +14489,8 @@
           "portcalls": 17,
           "container": 1,
           "tanker": 0,
-          "imports": 77325,
-          "exports": 18311
+          "imports": 77308,
+          "exports": 18317
         },
         {
           "weekStart": "2025-04-21",
@@ -14434,8 +14522,8 @@
           "portcalls": 14,
           "container": 2,
           "tanker": 0,
-          "imports": 31547,
-          "exports": 9583
+          "imports": 31529,
+          "exports": 9589
         },
         {
           "weekStart": "2025-05-12",
@@ -14445,8 +14533,8 @@
           "portcalls": 15,
           "container": 4,
           "tanker": 0,
-          "imports": 35835,
-          "exports": 12349
+          "imports": 35800,
+          "exports": 12361
         },
         {
           "weekStart": "2025-05-19",
@@ -14467,8 +14555,8 @@
           "portcalls": 11,
           "container": 3,
           "tanker": 0,
-          "imports": 36599,
-          "exports": 13652
+          "imports": 36582,
+          "exports": 13658
         },
         {
           "weekStart": "2025-06-02",
@@ -14478,8 +14566,8 @@
           "portcalls": 15,
           "container": 2,
           "tanker": 0,
-          "imports": 34341,
-          "exports": 9389
+          "imports": 34323,
+          "exports": 9395
         },
         {
           "weekStart": "2025-06-09",
@@ -14511,8 +14599,8 @@
           "portcalls": 8,
           "container": 2,
           "tanker": 0,
-          "imports": 14633,
-          "exports": 20949
+          "imports": 14616,
+          "exports": 20955
         },
         {
           "weekStart": "2025-06-30",
@@ -14544,8 +14632,8 @@
           "portcalls": 11,
           "container": 3,
           "tanker": 0,
-          "imports": 21593,
-          "exports": 16900
+          "imports": 21576,
+          "exports": 16906
         },
         {
           "weekStart": "2025-07-21",
@@ -14588,8 +14676,8 @@
           "portcalls": 14,
           "container": 4,
           "tanker": 0,
-          "imports": 19599,
-          "exports": 10043
+          "imports": 19565,
+          "exports": 10055
         },
         {
           "weekStart": "2025-08-18",
@@ -14599,8 +14687,8 @@
           "portcalls": 13,
           "container": 1,
           "tanker": 0,
-          "imports": 15024,
-          "exports": 12812
+          "imports": 15006,
+          "exports": 12818
         },
         {
           "weekStart": "2025-08-25",
@@ -14632,8 +14720,8 @@
           "portcalls": 13,
           "container": 1,
           "tanker": 0,
-          "imports": 41596,
-          "exports": 8641
+          "imports": 41579,
+          "exports": 8647
         },
         {
           "weekStart": "2025-09-15",
@@ -14654,8 +14742,8 @@
           "portcalls": 10,
           "container": 3,
           "tanker": 0,
-          "imports": 54556,
-          "exports": 24035
+          "imports": 54539,
+          "exports": 24041
         },
         {
           "weekStart": "2025-09-29",
@@ -14676,8 +14764,8 @@
           "portcalls": 4,
           "container": 1,
           "tanker": 1,
-          "imports": 20329,
-          "exports": 8267
+          "imports": 20312,
+          "exports": 8273
         },
         {
           "weekStart": "2025-10-13",
@@ -14687,8 +14775,8 @@
           "portcalls": 3,
           "container": 1,
           "tanker": 0,
-          "imports": 6043,
-          "exports": 2247
+          "imports": 6026,
+          "exports": 2253
         },
         {
           "weekStart": "2025-10-20",
@@ -14709,8 +14797,8 @@
           "portcalls": 15,
           "container": 1,
           "tanker": 0,
-          "imports": 33349,
-          "exports": 12599
+          "imports": 33331,
+          "exports": 12605
         },
         {
           "weekStart": "2025-11-03",
@@ -14742,8 +14830,8 @@
           "portcalls": 15,
           "container": 3,
           "tanker": 0,
-          "imports": 61288,
-          "exports": 6950
+          "imports": 61271,
+          "exports": 6956
         },
         {
           "weekStart": "2025-11-24",
@@ -14819,8 +14907,8 @@
           "portcalls": 11,
           "container": 4,
           "tanker": 0,
-          "imports": 18916,
-          "exports": 3909
+          "imports": 18880,
+          "exports": 3921
         },
         {
           "weekStart": "2026-01-12",
@@ -14830,8 +14918,8 @@
           "portcalls": 7,
           "container": 3,
           "tanker": 0,
-          "imports": 18434,
-          "exports": 3511
+          "imports": 18417,
+          "exports": 3517
         },
         {
           "weekStart": "2026-01-19",
@@ -14896,8 +14984,8 @@
           "portcalls": 4,
           "container": 1,
           "tanker": 1,
-          "imports": 11263,
-          "exports": 905
+          "imports": 11246,
+          "exports": 911
         },
         {
           "weekStart": "2026-03-02",
@@ -14951,8 +15039,8 @@
           "portcalls": 3,
           "container": 1,
           "tanker": 0,
-          "imports": 7092,
-          "exports": 1576
+          "imports": 7075,
+          "exports": 1582
         },
         {
           "weekStart": "2026-04-06",
@@ -14973,8 +15061,8 @@
           "portcalls": 12,
           "container": 2,
           "tanker": 0,
-          "imports": 67617,
-          "exports": 18198
+          "imports": 67582,
+          "exports": 18210
         },
         {
           "weekStart": "2026-04-20",
@@ -15017,8 +15105,8 @@
           "portcalls": 9,
           "container": 1,
           "tanker": 0,
-          "imports": 24966,
-          "exports": 4542
+          "imports": 24949,
+          "exports": 4548
         },
         {
           "weekStart": "2026-05-18",
@@ -15072,8 +15160,8 @@
           "portcalls": 7,
           "container": 1,
           "tanker": 0,
-          "imports": 15972,
-          "exports": 2919
+          "imports": 15955,
+          "exports": 2925
         },
         {
           "weekStart": "2026-06-22",
@@ -15094,8 +15182,8 @@
           "portcalls": 8,
           "container": 2,
           "tanker": 0,
-          "imports": 10562,
-          "exports": 5129
+          "imports": 10545,
+          "exports": 5135
         },
         {
           "weekStart": "2026-07-06",
@@ -15138,8 +15226,8 @@
           "portcalls": 10,
           "container": 3,
           "tanker": 0,
-          "imports": 23004,
-          "exports": 14030
+          "imports": 22987,
+          "exports": 14036
         },
         {
           "weekStart": "2026-08-03",
@@ -15182,8 +15270,8 @@
           "portcalls": 8,
           "container": 3,
           "tanker": 0,
-          "imports": 19937,
-          "exports": 14569
+          "imports": 19920,
+          "exports": 14575
         },
         {
           "weekStart": "2026-08-31",
@@ -15204,8 +15292,8 @@
           "portcalls": 8,
           "container": 2,
           "tanker": 1,
-          "imports": 13951,
-          "exports": 3003
+          "imports": 13933,
+          "exports": 3009
         },
         {
           "weekStart": "2026-09-14",
@@ -15237,8 +15325,8 @@
           "portcalls": 8,
           "container": 4,
           "tanker": 0,
-          "imports": 13886,
-          "exports": 5066
+          "imports": 13869,
+          "exports": 5072
         },
         {
           "weekStart": "2026-10-05",
@@ -15248,8 +15336,8 @@
           "portcalls": 9,
           "container": 3,
           "tanker": 0,
-          "imports": 29368,
-          "exports": 12885
+          "imports": 29350,
+          "exports": 12891
         },
         {
           "weekStart": "2026-10-12",
@@ -15270,8 +15358,8 @@
           "portcalls": 12,
           "container": 5,
           "tanker": 1,
-          "imports": 41377,
-          "exports": 8623
+          "imports": 41342,
+          "exports": 8635
         },
         {
           "weekStart": "2026-10-26",
@@ -15303,8 +15391,8 @@
           "portcalls": 9,
           "container": 5,
           "tanker": 0,
-          "imports": 14028,
-          "exports": 19490
+          "imports": 14010,
+          "exports": 19496
         },
         {
           "weekStart": "2026-11-16",
@@ -15342,13 +15430,24 @@
         {
           "weekStart": "2026-12-07",
           "weekEnd": "2026-12-13",
-          "days": 5,
-          "complete": false,
-          "portcalls": 2,
-          "container": 0,
+          "days": 7,
+          "complete": true,
+          "portcalls": 4,
+          "container": 2,
           "tanker": 1,
           "imports": 15726,
-          "exports": 6691
+          "exports": 10430
+        },
+        {
+          "weekStart": "2026-12-14",
+          "weekEnd": "2026-12-20",
+          "days": 5,
+          "complete": false,
+          "portcalls": 1,
+          "container": 1,
+          "tanker": 0,
+          "imports": 3146,
+          "exports": 911
         }
       ]
     }
