@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-23T12:08:29+00:00",
+  "checkedAt": "2026-12-24T12:17:59+00:00",
   "status": "partial",
   "checked": 17,
   "total": 17,
-  "reachable": 9,
+  "reachable": 10,
   "skipped": 0,
   "invalidEvidenceRows": 0,
   "roleSnapshotCheckedOn": "2026-12-19",
@@ -77,8 +77,8 @@
     },
     {
       "url": "https://trc.gov.jo/EN/ListDetails/Chairman_and_members_of_the_Board/1278/7",
-      "http": null,
-      "status": "network_error"
+      "http": 200,
+      "status": "reachable"
     },
     {
       "url": "https://presidency.gov.lb/media/news/1839",
