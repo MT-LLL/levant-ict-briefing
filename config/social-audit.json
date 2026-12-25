@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-24T12:17:59+00:00",
+  "checkedAt": "2026-12-25T12:02:27+00:00",
   "rows": {
     "iq-moc-tg": {
       "identity": "confirmed",
       "officialEvidence": "https://moc.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://t.me/mociraq2023",
       "collection": "ok",
       "count": 0,
@@ -51,14 +51,14 @@
     "iq-mofa-x": {
       "identity": "confirmed",
       "officialEvidence": "https://mofa.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/iraqimofa",
       "collection": "link"
     },
     "iq-mofa-tg": {
       "identity": "confirmed",
       "officialEvidence": "https://mofa.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://t.me/iqmofa",
       "collection": "ok",
       "count": 0,
@@ -80,7 +80,7 @@
     "jo-pm-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.pm.gov.jo/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/PrimeMinistry",
       "collection": "link"
     },
@@ -92,14 +92,14 @@
     "lb-tra-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.tra.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/TRALebanon",
       "collection": "link"
     },
     "lb-ogero-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.ogero.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/OgeroTelecom",
       "collection": "link"
     },
@@ -129,13 +129,13 @@
       "identity": "not_linked",
       "officialEvidence": "https://mohesr.gov.iq/",
       "collection": "ok",
-      "count": 10,
+      "count": 11,
       "checkNote": "公开预览可读；仅统计预览窗口内近14天有文本的条目"
     },
     "iq-mof-tg": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mof.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://t.me/mofiraq",
       "collection": "ok",
       "count": 4,
@@ -144,115 +144,113 @@
     "iq-mof-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mof.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/MofIraq",
       "collection": "link"
     },
     "iq-mof-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mof.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/mof.gov.iq",
       "collection": "link"
     },
     "iq-mop-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://mop.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/p/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-100064619419429/",
       "collection": "link"
     },
     "jo-mofa-x": {
       "identity": "confirmed",
       "officialEvidence": "https://mfa.gov.jo/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/ForeignMinistry",
       "collection": "link"
     },
     "jo-mofa-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://mfa.gov.jo/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/ForeignMinistryJo",
       "collection": "link"
     },
     "lb-moph-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.moph.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/mophleb",
       "collection": "link"
     },
     "lb-moph-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.moph.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/mophleb",
       "collection": "link"
     },
     "lb-mehe-x": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mehe.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/MeheLebanon",
       "collection": "link"
     },
     "lb-mehe-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.mehe.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/MEHELebanon",
       "collection": "link"
     },
     "lb-moe-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.moe.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/MinistryOfEnvironment",
       "collection": "link"
     },
     "lb-moa-x": {
       "identity": "confirmed",
       "officialEvidence": "https://agriculture.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/MoaLebanon",
       "collection": "link"
     },
     "lb-moa-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://agriculture.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/MOALebanonOfficial",
       "collection": "link"
     },
     "lb-moc-x": {
       "identity": "confirmed",
       "officialEvidence": "https://culture.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/MocLebanon",
       "collection": "link"
     },
     "lb-moc-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://culture.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/LebaneseMinistryOfCulture",
       "collection": "link"
     },
     "lb-mot-x": {
-      "identity": "retained",
+      "identity": "confirmed",
       "officialEvidence": "https://mot.gov.lb/",
-      "lastEvidenceAt": "2026-12-23T12:08:25+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/motlebofficial",
-      "verificationNote": null,
       "collection": "link"
     },
     "lb-mot-fb": {
-      "identity": "retained",
+      "identity": "confirmed",
       "officialEvidence": "https://mot.gov.lb/",
-      "lastEvidenceAt": "2026-12-23T12:08:25+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/ministryoftourismlebanon",
-      "verificationNote": null,
       "collection": "link"
     },
     "jo-moin-x": {
@@ -268,63 +266,63 @@
     "jo-nepco-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.nepco.com.jo/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/nepcoface",
       "collection": "link"
     },
     "jo-nepco-li": {
       "identity": "confirmed",
       "officialEvidence": "https://www.nepco.com.jo/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.linkedin.com/company/national-electric-power-company-nepco-",
       "collection": "link"
     },
     "lb-idal-x": {
       "identity": "confirmed",
       "officialEvidence": "https://investinlebanon.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/Invest_Lebanon",
       "collection": "link"
     },
     "lb-idal-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://investinlebanon.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/InvestinLebanon",
       "collection": "link"
     },
     "lb-idal-li": {
       "identity": "confirmed",
       "officialEvidence": "https://investinlebanon.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.linkedin.com/company/investment-development-authority-of-lebanon",
       "collection": "link"
     },
     "iq-moc-x": {
       "identity": "confirmed",
       "officialEvidence": "https://moc.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://x.com/moc_gov_iq",
       "collection": "link"
     },
     "iq-moc-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://moc.gov.iq/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/moc.gov.iq",
       "collection": "link"
     },
     "lb-tra-fb": {
       "identity": "confirmed",
       "officialEvidence": "https://www.tra.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.facebook.com/TRALebanon",
       "collection": "link"
     },
     "lb-tra-li": {
       "identity": "confirmed",
       "officialEvidence": "https://www.tra.gov.lb/",
-      "lastEvidenceAt": "2026-12-24T12:17:59+00:00",
+      "lastEvidenceAt": "2026-12-25T12:02:27+00:00",
       "verifiedProfile": "https://www.linkedin.com/company/tralebanon/",
       "collection": "link"
     }
