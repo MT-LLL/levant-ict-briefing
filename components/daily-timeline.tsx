@@ -2,9 +2,9 @@
 import { useMemo, useState } from "react";
 import { ExternalLink } from "lucide-react";
 export type Analysis={sector:string;facts:string;impact:string;outlook:string;watch:string;basis:string;origin:string;confidence?:string};
-export type DayItem={date:string;country:string;source:string;url:string;title:string;kind:string;summaryZh?:string;analysis?:Analysis};
+export type DayItem={date:string;country:string;source:string;url:string;title:string;kind:string;summaryZh?:string;analysis?:Analysis;supportingSources?:{source:string;url:string}[]};
 export type Metric={label:string;date:string;value:number|string;unit:string;url:string;status:string};
-export type Day={date:string;checkedAt?:string|null;items:DayItem[];observations?:Metric[];metrics?:Metric[];checks?:{label:string;status:string;note:string}[];pending?:number};
+export type Day={date:string;checkedAt?:string|null;items:DayItem[];observations?:Metric[];metrics?:Metric[];checks?:{label:string;status:string;note:string}[];pending?:number;quarantinedCount?:number};
 const countryNames:Record<string,string>={IQ:"伊拉克",JO:"约旦",LB:"黎巴嫩",GLOBAL:"全球/友商"};
 const weekdays=["周一","周二","周三","周四","周五","周六","周日"];
 function offset(day:string,n:number){const d=new Date(day+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);}

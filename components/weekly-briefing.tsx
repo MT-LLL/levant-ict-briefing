@@ -23,7 +23,7 @@ const facts=(r:DayItem)=>r.analysis?.basis==="来源正文"&&chinese(r.analysis.
 const countryLabel=(c:string)=>countries[c as Country]||c;
 
 function Source({r}:{r:DayItem}){
- return <a className="wb-link" href={r.url} target="_blank" rel="noopener noreferrer">{sourceName(r)} · 原文 <ExternalLink size={12}/></a>
+ return <><a className="wb-link" href={r.url} target="_blank" rel="noopener noreferrer">{sourceName(r)} · 原文 <ExternalLink size={12}/></a>{r.supportingSources?.filter(s=>safe(s.url)).map(s=><a key={s.url} className="wb-link" href={s.url} target="_blank" rel="noopener noreferrer"> · {s.source} <ExternalLink size={12}/></a>)}</>
 }
 function Highlight({r,rank}:{r:Focus["highlights"][number];rank:number}){
  const a=r.analysis;const summary=facts(r);
@@ -103,7 +103,7 @@ export function WeeklyBriefing({days,updatedAt,focus,archive}:{days:Day[];update
  <p className="wb-note">新闻事实和条件性研判独立呈现；市场趋势不是已确认的采购、授标或收益承诺。</p>
  </section>
  <section className="card card-pad wb-section" id="weekly-daily">
- <div className="wb-section-head"><div><span className="wb-kicker">02 / DAILY EVIDENCE</span><h2>每日新闻原始素材</h2><p>点击日期，再按国家阅读当日全部已中文化素材；不会混入其他日期或历史期。全球友商单独列示。</p></div><CalendarDays size={25}/></div>
+ <div className="wb-section-head"><div><span className="wb-kicker">02 / DAILY EVIDENCE</span><h2>每日新闻原始素材</h2><p>点击日期，再按国家阅读已核验日期、已中文化且去重的素材；不将RSS发现日期视为原文日期。全球友商单独列示。</p></div><CalendarDays size={25}/></div>
  <div className="wb-calendar" aria-label="本周七天">
  {dates.map((d,i)=><button key={d} className={chosen===d?"active":""} onClick={()=>pick(d)} aria-pressed={chosen===d}><small>{weekdays[i]}{!edition&&d===today?" · 今天":""}</small><strong>{d.slice(5)}</strong><span>{d>cutoff?"待刷新中":visible(map.get(d)).length?visible(map.get(d)).length+" 条":map.get(d)?.checkedAt?"暂无素材":"待刷新中"}</span></button>)}
  </div>
@@ -114,6 +114,7 @@ export function WeeklyBriefing({days,updatedAt,focus,archive}:{days:Day[];update
  <div className="wb-daily-head"><h3>{chosen} · {countries[country]}</h3><span>{shown.length} 条</span></div>
  {shown.length?shown.map(r=><Original key={r.url} r={r}/>):<div className="wb-empty"><Newspaper size={25}/><strong>{rows.length||day?.checkedAt?"暂无已中文化素材":"待刷新中"}</strong><p>未采集到完整素材不代表当天没有新闻。</p></div>}
  {!marketComplete(day)&&<p className="wb-note">部分原文待翻译；中文化完成后随刷新自动补充。</p>}
+ {!!day?.quarantinedCount&&<p className="wb-note">{day.quarantinedCount} 条候选素材暂不收录（原始日期、归属或事件状态未核验等）；不代表当天没有新闻。</p>}
  </>}
  </section>
  <details className="card card-pad wb-section"><summary className="wb-appendix">日度数据附录 · 官方汇率、油气价格与巡检（点击展开）</summary><DailyTimeline key={start} days={weekDays} anchor={start} latestDate={cutoff} dataOnly/></details>

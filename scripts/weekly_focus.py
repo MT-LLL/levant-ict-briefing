@@ -3,6 +3,7 @@ import re
 from datetime import timedelta
 from urllib.parse import urlsplit
 from editorial_analysis import reject, TECH, HAN, ARABIC
+from news_quality import reason
 
 TOPICS = {
     "友商": re.compile(r"中兴|诺基亚|爱立信|三星|华为|Gartner|ZTE|Nokia|Ericsson|Samsung|Huawei|竞争对手|友商",re.I),
@@ -37,7 +38,7 @@ def score(row):
 
 def ranked(rows, limit=12):
     """Review *all* eligible rows, not just newest or a fixed two per country."""
-    ordered=sorted((r for r in rows if r.get("title") and HAN.search(r["title"]) and not ARABIC.search(r["title"]) and not reject(r) and score(r)>=0),
+    ordered=sorted((r for r in rows if r.get("title") and HAN.search(r["title"]) and not ARABIC.search(r["title"]) and not reject(r) and not reason(r) and score(r)>=0),
                    key=lambda r:(score(r),r["date"],r["url"]),reverse=True)
     unique=[]; urls=set(); titles=set()
     for r in ordered:

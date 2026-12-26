@@ -5,18 +5,37 @@
     "source": "伊拉克通信部（NINA 转述）",
     "url": "https://ninanews.com/website/News/Details?key=1332520",
     "originalTitle": "وزير الاتصالات يطلق خدمة تفعيل نقاط تبادل الانترنت الـ(IXP)",
-    "title": "伊拉克通信部宣布启用互联网交换点（IXP）服务，推动境内流量本地化",
+    "title": "伊拉克通信部启用互联网交换点相关服务，推动境内流量本地化",
     "kind": "新闻",
     "analysis": {
       "sector": "运营商与网络",
-      "facts": "伊拉克通信部长宣布启用 IXP 服务。通信部称其目的为促进国内数据交换、流量本地化和本地网络容量利用；未披露设备、预算或参与网络名单。",
-      "impact": "若更多运营商和 ISP 开展本地互联，城域交换、IP 承载、网络可观测性及 CDN、内容本地托管可能形成协同需求。可与运营商、ITPC 和数据中心客户讨论实际接入架构，而非直接推断有新增设备订单。",
-      "outlook": "未来一至三个月关注是否新增互联参与方、交换流量是否实际增长，以及接入规则是否公开；如保持现有规模，新增基础设施需求可能有限。此公告不证明伊拉克首次部署 IXP。",
-      "watch": "核对通信部后续技术公告、IXP 参与网络及公开流量统计；确认可采购范围和预算后再进入机会评估。",
+      "facts": "通信部长12月21日宣布启用IXP相关服务，拟促进国内交换及本地容量利用。既有巴格达IRAQ-IXP早在2024年2月运行；11月20日另有巴格达、伊斯坦布尔、法兰克福互联合作协议，本次公告未说明与该协议实施的关系。",
+      "impact": "接入网络与实测流量的增长才是互联扩容的依据。ISOC 12月据PeeringDB登记35个网络编号及1373 Gbps总端口容量，不是实测流量或35家独立企业。",
+      "outlook": "若新增本地互联及内容接入产生实际容量需求，再分析承载、互联及托管方案，不能等同于数据驻留、算力部署或采购。",
+      "watch": "核对新增ASN、DE-CIX实测交换流量及通信部具体实施与采购文件。",
       "basis": "来源正文",
       "origin": "编辑核验研判",
       "confidence": "待后续验证"
-    }
+    },
+    "summaryZh": "通信部长12月21日宣布启用IXP相关服务，拟促进国内交换及本地容量利用。既有巴格达IRAQ-IXP早在2024年2月运行；11月20日另有巴格达、伊斯坦布尔、法兰克福互联合作协议，本次公告未说明与该协议实施的关系。",
+    "supportingSources": [
+      {
+        "source": "DE-CIX首次上线",
+        "url": "https://www.de-cix.net/en/about-de-cix/media/press-releases/first-internet-exchange-in-iraq-iraq-ixp-powered-by-de-cix-is-now-live"
+      },
+      {
+        "source": "11月互联协议",
+        "url": "https://ninanews.com/website/News/Details?Key=1326569"
+      },
+      {
+        "source": "ISOC容量与网络登记",
+        "url": "https://pulse.internetsociety.org/en/ixp-tracker/ixp/1313/"
+      },
+      {
+        "source": "DE-CIX实测流量",
+        "url": "https://www.de-cix.net/en/locations/baghdad/statistics"
+      }
+    ]
   },
   {
     "date": "2026-12-21",
@@ -24,18 +43,25 @@
     "source": "伊拉克中央银行 CBI",
     "url": "https://cbi.iq/news/view/3433",
     "originalTitle": "المنصة الرقمية لكتب الكفاءة المالية وخطط التمويل",
-    "title": "伊拉克央行完成融资计划数字平台与安全电子文书系统的对接",
+    "title": "伊拉克央行数字文书平台接入安全电子文书核验系统",
     "kind": "官方披露",
     "analysis": {
       "sector": "金融与金融科技",
-      "facts": "伊拉克央行公告称，财务能力文书与融资计划数字平台已经完成与电子安全文书系统的集成。公告本身没有披露供应商、金额或银行端强制上线时间。",
-      "impact": "数字文书的可信流转对系统互联、身份认证、加密、审计留痕与业务连续性提出需求。对于银行ICT，应先了解央行接口和合规要求，再评估网络安全、存储与灾备等组合方案的适用性。",
-      "outlook": "如果后续监管文件要求商业银行接入，未来一至两个季度可能出现接口改造或安全验证需求；未见实施范围前不能将其视为已确认采购。",
-      "watch": "关注央行正式通函、接口标准、银行端实施时间与验收要求；与银行客户核对存量系统及合规缺口。",
+      "facts": "12月21日央行正式通函确认，财务能力函及融资计划数字平台已与安全电子文书系统对接。自12月6日起，收文单位可扫描函件二维码验真，无需另函央行；通函发至政府机构及持牌银行。",
+      "impact": "该举措属于现有数字文书核验能力的应用，并未要求银行建立新接口或采购设备。",
+      "outlook": "若后续公开技术标准或扩展适用范围，才能判断是否需要额外系统改造。",
+      "watch": "查看正式通函及后续适用范围、接口规范和正式采购公告。",
       "basis": "来源正文",
       "origin": "编辑核验研判",
       "confidence": "待后续验证"
-    }
+    },
+    "summaryZh": "12月21日央行正式通函确认，财务能力函及融资计划数字平台已与安全电子文书系统对接。自12月6日起，收文单位可扫描函件二维码验真，无需另函央行；通函发至政府机构及持牌银行。",
+    "supportingSources": [
+      {
+        "source": "央行正式通函",
+        "url": "https://cbi.iq/static/uploads/up/file-179784648346820.pdf#page=1"
+      }
+    ]
   },
   {
     "date": "2026-12-22",
@@ -123,14 +149,22 @@
     "kind": "官方披露",
     "analysis": {
       "sector": "运营商与网络",
-      "facts": "在两国通信部门支持下，touch 与 Syriatel 签署合作协议，为在黎巴嫩的叙利亚用户提供价格较低的数据漫游套餐。官方消息未公布具体资费、流量或基础设施采购。",
+      "facts": "黎巴嫩通信部公布 touch 与 Syriatel 签署数据漫游合作协议。叙利亚方面明确是 Syriatel 用户在黎巴嫩使用 touch 数据漫游，未公布正式资费表、开始日期、互惠方向或设备采购。",
       "impact": "跨境漫游套餐可能带动计费、漫游结算、策略控制及数据网络保障需求，但签署业务协议不等于设备订单。",
       "outlook": "若套餐正式推出并有实际用户增长，运营商可能需要优化跨境业务容量及计费流程。",
       "watch": "跟踪正式套餐、商用日期、用户使用量及运营商后续网络投资计划。",
       "basis": "来源正文",
       "origin": "编辑核验研判",
       "confidence": "待后续验证"
-    }
+    },
+    "eventId": "touch-syriatel-roaming-2026-12-21",
+    "summaryZh": "黎巴嫩通信部公布 touch 与 Syriatel 签署数据漫游合作协议。叙利亚方面明确是 Syriatel 用户在黎巴嫩使用 touch 数据漫游，未公布正式资费表、开始日期、互惠方向或设备采购。",
+    "supportingSources": [
+      {
+        "source": "叙利亚国家通讯社 SANA",
+        "url": "https://sana.sy/en/syria/2370467/"
+      }
+    ]
   },
   {
     "date": "2026-12-22",
@@ -226,5 +260,374 @@
       "origin": "编辑核验研判",
       "confidence": "待后续验证"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "country": "LB",
+    "url": "https://pcm.gov.lb/news/45284/",
+    "source": "黎巴嫩部长会议官网",
+    "originalTitle": "الرئيس سلام دعا إلى اجتماع طارئ",
+    "title": "黎巴嫩总理萨拉姆就贝鲁特与迈滕道路封堵召集紧急会议",
+    "kind": "官方披露",
+    "summaryZh": "12月23日总理纳瓦夫·萨拉姆召集国防、内政及司法部长，处理贝鲁特与迈滕地区局势升级和道路封堵。政府要求加强执法追诉，未披露通信中断或项目延期。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "宏观与营商",
+      "facts": "12月23日总理纳瓦夫·萨拉姆召集国防、内政及司法部长，处理贝鲁特与迈滕地区局势升级和道路封堵。政府要求加强执法追诉，未披露通信中断或项目延期。",
+      "impact": "道路封堵可能影响人员通行和物流；应以实际交通、人员安全及运营商运行公告为准，不能直接认定通信设施受损。",
+      "outlook": "若封堵持续，个别现场服务或交付可能受影响，具体影响尚需核实。",
+      "watch": "跟踪官方交通和运营商服务通知。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "country": "IQ",
+    "url": "https://cbi.iq/news/view/3435",
+    "source": "伊拉克中央银行 CBI",
+    "originalTitle": "محافظ البنك المركزي العراقي يتابع ميدانياً أداء المصارف",
+    "title": "伊拉克央行要求相关银行处理积压交易",
+    "kind": "官方披露",
+    "summaryZh": "央行行长现场跟进银行运营，要求依既有规定处理10月7日前提交的积压交易并于年底前完成；另涉及Al-Taif伊斯兰银行的存款人定期付款卡片恢复。公告未认定核心银行系统或清算技术故障。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "金融与金融科技",
+      "facts": "央行行长现场跟进银行运营，要求依既有规定处理10月7日前提交的积压交易并于年底前完成；另涉及Al-Taif伊斯兰银行的存款人定期付款卡片恢复。公告未认定核心银行系统或清算技术故障。",
+      "impact": "重点为银行流程与合规执行，不应由交易积压直接推定核心系统承压或采购。",
+      "outlook": "若后续正式公告说明积压的技术根因或具体改造要求，再评估ICT机会。",
+      "watch": "核查处理进度及央行是否披露新的技术规范、采购或监管要求。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "country": "IQ",
+    "url": "https://ninanews.com/website/News/Details?Key=1333339",
+    "source": "伊拉克国家通讯社 NINA",
+    "originalTitle": "مجلس الوزراء يقرر تأجيل جلسة التصويت على موازنة 2027",
+    "title": "伊拉克2027预算草案内阁表决再次延期",
+    "kind": "官方披露",
+    "summaryZh": "原定12月26日晚表决的2027年预算草案会议，据NINA转述INA消息延期，以便巴格达与库区继续磋商。政府发言人称草案拟将非油收入占比提高到至少18%；正式新表决日期、提交议会及生效均待核验。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "宏观与营商",
+      "facts": "原定12月26日晚表决的2027年预算草案会议，据NINA转述INA消息延期，以便巴格达与库区继续磋商。政府发言人称草案拟将非油收入占比提高到至少18%；正式新表决日期、提交议会及生效均待核验。",
+      "impact": "12月15日媒体披露草案拟列总理办公室数字化、规划部Sanad平台、财政部PFM现代化三项，拟贷款总上限4.5亿美元，2027年拟融资4150万美元，非已批准拨款。",
+      "outlook": "预算若获内阁通过仍须议会审议，实际执行及采购另有程序；世行P520078拟融资1.24亿美元、六部委试点且云或本地托管仍待定。",
+      "watch": "跟踪内阁新日期、议会提交文本和世行P520078正式项目审批及采购计划。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    },
+    "supportingSources": [
+      {
+        "source": "政府发言人",
+        "url": "https://ninanews.com/website/News/Details?Key=1333330"
+      },
+      {
+        "source": "12月15日媒体披露的预算草案（第8–9页）",
+        "url": "https://images.rudaw.net/images/asset/documents/0dc5a9d8-01bb-4fbb-a4b4-391cfb023a80.pdf#page=9"
+      },
+      {
+        "source": "世行P520078概念文件",
+        "url": "https://documents1.worldbank.org/curated/en/099111626055541615/pdf/P520078-8ca9b92e-173b-4f7f-9cac-6f661360c9ae.pdf#page=3"
+      }
+    ],
+    "eventId": "iraq-budget-draft-w52"
+  },
+  {
+    "date": "2026-12-21",
+    "country": "JO",
+    "url": "https://www.petra.gov.jo/en/news/civil-status-department-upgrades-smart-id-card-tech",
+    "source": "约旦通讯社 Petra",
+    "originalTitle": "Civil Status Department Upgrades Smart ID Card Tech",
+    "title": "约旦民事登记与护照部门升级智能身份证技术规格",
+    "kind": "官方披露",
+    "summaryZh": "约旦民事登记与护照部门升级智能身份证技术规格，现有有效证件仍可使用，新卡逐步签发；无强制换证或设备采购公告。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "政务与监管",
+      "facts": "约旦民事登记与护照部门升级智能身份证技术规格，现有有效证件仍可使用，新卡逐步签发；无强制换证或设备采购公告。",
+      "impact": "身份服务安全与兼容性值得跟踪，但逐步发行不能直接折算为新增批量订单。",
+      "outlook": "若后续明确新的身份验证技术要求或采购范围，再评估相关系统。",
+      "watch": "核实实施规范、签发计划及公开采购文件。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "country": "JO",
+    "url": "https://www.petra.gov.jo/en/news/jordan-french-development-agency-sign-200-million-financing-agreement",
+    "source": "约旦通讯社 Petra",
+    "originalTitle": "Jordan, French Development Agency Sign 200-Million Financing Agreement",
+    "title": "约旦与法国开发署签署2亿欧元绿色投资融资协议",
+    "kind": "官方披露",
+    "summaryZh": "约旦与法国开发署签署2亿欧元融资协议，支持绿色投资计划和相关预算安排，资金属于广义预算支持，不是专门ICT采购额度。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "宏观与营商",
+      "facts": "约旦与法国开发署签署2亿欧元融资协议，支持绿色投资计划和相关预算安排，资金属于广义预算支持，不是专门ICT采购额度。",
+      "impact": "一般预算支持可缓冲绿色投资融资压力，项目级ICT采购仍须核对具体执行机构和资金分配。",
+      "outlook": "若绿色投资项目形成明确执行及采购计划，再评估能源数字化等适用范围。",
+      "watch": "关注财政部、法国开发署及项目执行机构公布的项目清单和采购文件。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "country": "JO",
+    "url": "https://www.petra.gov.jo/ar/news/تنظيم-الاتصالات-تناقش-التصميم-للفريق-التقني-لمركز-الاستجابة-للحوادث-السيبرانية",
+    "source": "约旦通讯社 Petra",
+    "originalTitle": "تنظيم الاتصالات تناقش التصميم للفريق التقني لمركز الاستجابة للحوادث السيبرانية",
+    "title": "约旦TRC与ITU讨论电信行业网络安全事件响应技术团队设计",
+    "kind": "官方披露",
+    "summaryZh": "TRC联合ITU阿拉伯区域办组织研讨，向持牌机构与国家网络安全中心等展示电信行业事件响应技术团队设计、收集反馈。最终设计仍待确认，未宣布中心上线或招标。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "网络安全",
+      "facts": "TRC联合ITU阿拉伯区域办组织研讨，向持牌机构与国家网络安全中心等展示电信行业事件响应技术团队设计、收集反馈。最终设计仍待确认，未宣布中心上线或招标。",
+      "impact": "这是电信行业协同响应机制的准备工作，可能涉及事件信息共享、运营流程和能力建设，但设备与服务采购范围尚未明确。",
+      "outlook": "若最终技术设计形成并确定负责主体及资金，则可进一步判断实施范围。",
+      "watch": "跟踪TRC最终设计文件、运营商参与机制和明确采购公告。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "country": "JO",
+    "url": "https://www.petra.gov.jo/en/news/ssc-updates-app-to-reflect-draft-law",
+    "source": "约旦通讯社 Petra",
+    "originalTitle": "SSC Updates App to Reflect Draft Law",
+    "title": "约旦社保机构更新应用以比较修法草案相关计算",
+    "kind": "官方披露",
+    "summaryZh": "社保机构更新移动应用的草案规则比较功能，帮助用户查询不同规则下的计算结果；不意味着草案已正式全面生效，也未公开新采购。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "政务与监管",
+      "facts": "社保机构更新移动应用的草案规则比较功能，帮助用户查询不同规则下的计算结果；不意味着草案已正式全面生效，也未公开新采购。",
+      "impact": "已有移动应用支持政策情景计算，有助于服务透明度；不能推断新平台或系统招标。",
+      "outlook": "如社保修法通过，观察正式规则和应用功能变化，采购须另行验证。",
+      "watch": "跟踪社保机构公告、立法及应用版本更新。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "country": "JO",
+    "url": "https://www.petra.gov.jo/en/news/salt-industrial-estate-attracts-jd62m-in-investments-creates-446-jobs",
+    "source": "约旦通讯社 Petra",
+    "originalTitle": "Salt Industrial Estate Attracts JD62M in Investments, Creates 446 Jobs",
+    "title": "约旦萨尔特工业区累计吸引45家企业与6200万第纳尔投资",
+    "kind": "官方披露",
+    "summaryZh": "约旦工业园区公司称萨尔特工业区已有45家企业、累计约6200万约旦第纳尔投资及446个就业岗位。该金额为企业合计投资，不是ICT项目预算。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "行业数字化",
+      "facts": "约旦工业园区公司称萨尔特工业区已有45家企业、累计约6200万约旦第纳尔投资及446个就业岗位。该金额为企业合计投资，不是ICT项目预算。",
+      "impact": "实际入驻企业构成园区企业服务客户基础，工业连接、管理和安全需求须逐企核实，而非将累计投资视为ICT预算。",
+      "outlook": "若企业投产或二期形成具体需求，园区及制造客户的数字化场景更明确。",
+      "watch": "验证二期规划、投产企业与公开技术采购。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "country": "LB",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/12/22/lebanon-faces-deeper-contraction-as-conflict-persists-without-policy-buffers",
+    "source": "世界银行",
+    "originalTitle": "Lebanon Faces Deeper Contraction as Conflict Persists Without Policy Buffers",
+    "title": "世界银行下调黎巴嫩2026年实际GDP增速估计至负7.2%",
+    "kind": "官方披露",
+    "summaryZh": "世界银行12月22日将黎巴嫩2026年实际经济增速估计调整为负7.2%，早前8月估计为负6.4%。这是世界银行当期估计，不是IMF实际数据或最终年度统计。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "宏观与营商",
+      "facts": "世界银行12月22日将黎巴嫩2026年实际经济增速估计调整为负7.2%，早前8月估计为负6.4%。这是世界银行当期估计，不是IMF实际数据或最终年度统计。",
+      "impact": "经济收缩增加企业回款与资本开支不确定性，需对具体客户财务和项目融资逐项核实。",
+      "outlook": "若风险延续且政策缓冲有限，市场恢复可能承压；实际经营影响取决于客户资金渠道及执行环境。",
+      "watch": "关注世行后续预测修订、客户披露及已落实的项目融资。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-24",
+    "country": "LB",
+    "url": "https://www.ppa.gov.lb/ar/tenders/details/13948/awards",
+    "source": "黎巴嫩公共采购管理局 PPA",
+    "originalTitle": "Ogero LTE, DWDM, Submarine & IMS Cloud EPC Huawei maintenance support",
+    "title": "Ogero 暂定选择BMB smart维护现有华为通信网络组件",
+    "kind": "官方披露",
+    "summaryZh": "12月24日PPA公布直接采购暂定结果，BMB smart获选维护Ogero既有华为LTE、DWDM、海缆及IMS Cloud EPC，26026合同草案未税152.5万美元、含税169.275万美元，等待期至2027年1月12日，尚无双方签署记录。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "运营商与网络",
+      "facts": "12月24日PPA公布直接采购暂定结果，BMB smart获选维护Ogero既有华为LTE、DWDM、海缆及IMS Cloud EPC，26026合同草案未税152.5万美元、含税169.275万美元，等待期至2027年1月12日，尚无双方签署记录。",
+      "impact": "既有设备维保及服务连续性，反映Ogero存量网络，不是新增设备订单、华为直接收入或开放招标。",
+      "outlook": "后续以正式签署、实际服务验收及另行发布的网络更新计划为准。",
+      "watch": "核对合同26026正式签署和单独升级采购，不重复计入新设备机会。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    },
+    "supportingSources": [
+      {
+        "source": "未签合同草案第2页",
+        "url": "https://pe.ppa.gov.lb/storage/tenders/files/CvJ55W1NoU5gcmUF71JdTUh6MRrJK1dxsZGx-1798110150.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "country": "LB",
+    "url": "https://www.ppa.gov.lb/ar/tenders/details/13950",
+    "source": "黎巴嫩公共采购管理局 PPA",
+    "originalTitle": "Port of Beirut PCS software tender 38/2026",
+    "title": "贝鲁特港发布PCS港口社区系统软件采购招标",
+    "kind": "官方披露",
+    "summaryZh": "PPA 13950公开采购PCS软件、运营及适配，截标为2027年4月8日贝鲁特时间10时。标书费1万美元另加VAT、投标保证金25万美元均不是项目金额。签字公告和门户澄清请求日期、提交楼层不一致。 12月26日门户已替换技术标书附件，未独立核验新文件条款。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "行业数字化",
+      "facts": "PPA 13950公开采购PCS软件、运营及适配，截标为2027年4月8日贝鲁特时间10时。标书费1万美元另加VAT、投标保证金25万美元均不是项目金额。签字公告和门户澄清请求日期、提交楼层不一致。 12月26日门户已替换技术标书附件，未独立核验新文件条款。",
+      "impact": "这是港口软件与系统集成采购，尚不能确定网络、云或设备范围；先核实主投标资质和方案需求。",
+      "outlook": "在取得现行标书及补遗前，不应推定ICT设备金额或商业匹配。",
+      "watch": "按更早的3月2日澄清请求时间预留，正式核对买方标书与投标位置再决定参与。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    },
+    "supportingSources": [
+      {
+        "source": "买方签字公告",
+        "url": "https://pe.ppa.gov.lb/storage/tenders/files/rd8uECNMRzpMvldOnXSLgnQSk78QSAshNIF7-1798112033.pdf"
+      },
+      {
+        "source": "12月26日更新的标书附件（未核验条款）",
+        "url": "https://pe.ppa.gov.lb/storage/tenders/files/MZRxG4OwMsHHFQLMq7gG17iakYUi5oR4zEGf-1798277778.pdf"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "country": "IQ",
+    "url": "https://www.ninanews.com/website/News/Details?Key=1333146",
+    "source": "伊拉克国家通讯社 NINA",
+    "originalTitle": "العراق وتركيا يوقعان رسميا على آلية تمويل مشاريع الاتفاق الاطاري للمياه",
+    "title": "伊拉克与土耳其正式签署水务合作框架融资机制",
+    "kind": "官方披露",
+    "summaryZh": "12月24日21:03 NINA援引伊拉克副总理办公室消息，双方在完成执行机制调整后正式签署水务框架项目融资机制。预算草案包含水务拟融资安排，但未确认拨付及ICT采购。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "数字能源与基础设施",
+      "facts": "12月24日21:03 NINA援引伊拉克副总理办公室消息，双方在完成执行机制调整后正式签署水务框架项目融资机制。预算草案包含水务拟融资安排，但未确认拨付及ICT采购。",
+      "impact": "水务项目的实际建设可能涉及水务数据管理与监测，须等待具体项目清单和技术标书。",
+      "outlook": "融资机制不等于企业合同；若后续公布推进项目及监测系统范围，再判断机会。",
+      "watch": "关注水资源部及项目业主的正式实施计划、资金和采购公告。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "country": "IQ",
+    "url": "https://964media.com/750134/",
+    "source": "964 Media援引CMC委员",
+    "originalTitle": "باقات الـ30 يوماً تعود رسمياً.. هيئة الاتصالات تؤكد تفعيل العروض السابقة",
+    "title": "伊拉克CMC确认适用用户恢复原30天移动数据套餐",
+    "kind": "官方披露",
+    "summaryZh": "据964转述CMC委员，12月25日监管方确认适用用户恢复原有30天数据套餐；未核实全部套餐清单或运营商页面实际执行。与此前取消拟议语音资费变动是两件事。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "运营商与网络",
+      "facts": "据964转述CMC委员，12月25日监管方确认适用用户恢复原有30天数据套餐；未核实全部套餐清单或运营商页面实际执行。与此前取消拟议语音资费变动是两件事。",
+      "impact": "套餐周期调整涉及用户产品体验和监管合规，但不能推定普遍降价、计费改造或资本开支。",
+      "outlook": "待Asiacell、Zain Iraq等运营商公开具体合规产品细则后再判断用户影响。",
+      "watch": "对照运营商产品目录和CMC正式通知。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-26",
+    "country": "IQ",
+    "url": "https://www.ninanews.com/website/News/Details?key=1333332",
+    "source": "NINA援引伊拉克交通部",
+    "originalTitle": "بعد تعثره سبع سنوات ... وزارة النقل تعلن التفعيل الكامل لرادار مطار البصرة الدولي",
+    "title": "伊拉克交通部宣布巴士拉国际机场雷达改造完成初步移交",
+    "kind": "官方披露",
+    "summaryZh": "12月26日交通部发言人称巴士拉国际机场雷达修复和启用工作完成，项目为2019年合同，已初步移交，仍待正式最终验收；无新招标、供应商或新增预算。",
+    "dateVerified": true,
+    "analysis": {
+      "sector": "数字能源与基础设施",
+      "facts": "12月26日交通部发言人称巴士拉国际机场雷达修复和启用工作完成，项目为2019年合同，已初步移交，仍待正式最终验收；无新招标、供应商或新增预算。",
+      "impact": "属既有机场系统实施里程碑，不能当作新设备采购；机场客户跟踪后续验收和独立运维计划。",
+      "outlook": "仅在业主另行发布新的改造或维保项目后再识别可服务范围。",
+      "watch": "以正式最终验收及后续采购公告为准。",
+      "basis": "来源正文",
+      "origin": "编辑核验研判",
+      "confidence": "待后续验证"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "country": "JO",
+    "url": "https://www.petra.gov.jo/en/news/psd-cybercrime-unit-monitors-social-media-for-legal-violations",
+    "source": "约旦通讯社 Petra",
+    "originalTitle": "PSD Cybercrime Unit Monitors Social Media for Legal Violations",
+    "title": "约旦公共安全局通报社交媒体违法内容监测",
+    "kind": "新闻",
+    "summaryZh": "公共安全局发言人称网络犯罪部门持续监测社交媒体中的违法内容，并按现行法处理。公告未提出设备采购或新平台建设。",
+    "dateVerified": true
+  },
+  {
+    "date": "2026-12-26",
+    "country": "JO",
+    "url": "https://www.petra.gov.jo/en/news/jordanian-businessmen-association-prioritizes-turning-investment-opportunities-into-projects-in-2027",
+    "source": "约旦通讯社 Petra",
+    "originalTitle": "Jordanian Businessmen Association Prioritizes Turning Investment Opportunities Into Projects in 2027",
+    "title": "约旦商人协会提出2027年重点推动投资机会落地",
+    "kind": "新闻",
+    "summaryZh": "商人协会负责人称2027年拟把2026年推动的投资机会转化为具体项目，重点跟踪工业、可再生能源、旅游、技术、物流等领域；没有披露确定合同和ICT资金额。",
+    "dateVerified": true
+  },
+  {
+    "date": "2026-12-26",
+    "country": "JO",
+    "url": "https://www.petra.gov.jo/en/news/htus-team-phantom-wins-orange-digital-center-champions-qualifier",
+    "source": "约旦通讯社 Petra",
+    "originalTitle": "HTU’s Team Phantom Wins Orange Digital Center Champions Qualifier",
+    "title": "Orange Jordan数字中心举办青年编程竞赛全国预选",
+    "kind": "新闻",
+    "summaryZh": "12月26日Petra报道，Orange Jordan组织的ODC Champions 2026全国预选吸引28支队伍共96名学生，侯赛因技术大学团队获胜；此为人才培养活动，不是网络扩容或采购。",
+    "dateVerified": true
+  },
+  {
+    "date": "2026-12-26",
+    "country": "LB",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/26/beirut-airport-road-blocked-by-hezbollah-protesters-as-airline-cancels-flight/",
+    "source": "The National援引黎巴嫩国家通讯社",
+    "originalTitle": "Beirut airport road blocked by protesters as airline cancels flight",
+    "title": "贝鲁特机场道路受抗议影响，航班出行需核对最新公告",
+    "kind": "新闻",
+    "summaryZh": "12月26日报道称贝鲁特机场出行受到道路封堵影响并出现航班取消。应核对机场与航空公司通知；并无证据表明电信网或ICT工程中断。",
+    "dateVerified": true
   }
 ]

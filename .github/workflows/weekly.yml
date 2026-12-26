@@ -36,8 +36,7 @@ jobs:
         if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || inputs.publish_and_send)
         env:
           BRIEFING_LOOKBACK_DAYS: "8"
-          BRIEFING_HEADLINES_ONLY: "1"
-        run: timeout 240 python scripts/collect.py || echo "::warning::Some final news sources failed; use retained dated evidence"
+        run: timeout 300 python scripts/collect.py || echo "::warning::Some final news sources failed; use retained dated evidence"
       - name: Generate the seven-day edition
         id: issue
         if: steps.due.outputs.due == 'true' && (github.event_name == 'schedule' || inputs.publish_and_send)

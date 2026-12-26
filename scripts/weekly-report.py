@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 from editorial_analysis import reject, enrich, normalize, translate_source_summaries
 from weekly_focus import current_focus, ranked, relevant
+from news_quality import reason, sanitize, event_rows, START
 
 ROOT = Path(__file__).resolve().parents[1]
 BAGHDAD = ZoneInfo("Asia/Baghdad")
@@ -62,12 +63,15 @@ def is_zh(s):return bool(re.search(r"[\u3400-\u9fff]",s or "")) and not re.searc
 
 def candidates(as_of, body_by_url=None):
     newest={}
-    def add(day,country,source,url,title,zh,kind,summary=None):
+    def add(day,country,source,url,title,zh,kind,summary=None,extra=None):
         pub=publication_date(day); country=MARKETS.get(str(country or "").upper(),MARKETS.get(country))
         if not pub or not as_of-timedelta(days=90)<=pub<=as_of or not country or not safe_url(url) or not clean(title):return
         row={"date":pub.isoformat(),"country":country,"source":clean(source),"url":url,"originalTitle":clean(title),"title":clean(zh) if is_zh(zh) else "","kind":kind}
+        if extra:
+            for k in ("dateVerified","fromFeed","feedPublishedAt","eventId","supportingSources"):
+                if k in extra:row[k]=extra[k]
         if is_zh(summary):row["summaryZh"]=clean(summary)[:500]
-        if reject(row):return
+        if reject(row) and not reason(row):return
         previous=newest.get(url)
         if not previous or (not previous["title"] and row["title"]):newest[url]=row
     insight=read(ROOT/"public/data/insights-refresh.json",{}) or {}
@@ -86,13 +90,14 @@ def candidates(as_of, body_by_url=None):
         for row in d.get("items",[]):
             title=clean(row.get("title"))
             if not relevant(title) or re.search(r"Lebanon County|Lebanon, (?:PA|NH|TN)|Lebanon High School|Jordan (?:Brand|Sneakers)|NBA|football",title,re.I):continue
-            add(row.get("date"),row.get("country"),row.get("source"),row.get("url"),title,row.get("title_zh") or (title if is_zh(title) else ""),"社媒" if row.get("platform")=="Telegram" else "官方披露" if row.get("platform")=="Official" else "新闻",row.get("summary_zh") or (row.get("text") if is_zh(row.get("text")) else None))
+            add(row.get("date"),row.get("country"),row.get("source"),row.get("url"),title,row.get("title_zh") or (title if is_zh(title) else ""),"社媒" if row.get("platform")=="Telegram" else "官方披露" if row.get("platform")=="Official" else "新闻",row.get("summary_zh") or (row.get("text") if is_zh(row.get("text")) else None),row)
             if body_by_url is not None and row.get("url") in newest and row.get("text"):body_by_url[row["url"]]=clean(row["text"])[:1800]
     for seed in read(ROOT/"config/daily-editorial-seed.json",[]) or []:
         pub=publication_date(seed.get("date"))
         if pub and as_of-timedelta(days=90)<=pub<=as_of and safe_url(seed.get("url")) and is_zh(seed.get("title")):
             a=normalize(seed.get("analysis"),"来源正文","编辑核验研判")
-            if a:newest[seed["url"]]={**seed,"analysis":a}
+            if a or is_zh(seed.get("summaryZh")):
+                newest[seed["url"]]={**seed,"dateVerified":True,**({"analysis":a} if a else {})}
     return newest
 
 def translate(rows,offline=False,as_of=None,final_week=False):
@@ -169,11 +174,20 @@ def update_daily(as_of,offline=False,record_snapshot=True):
         if not r.get("summaryZh") and old.get("summaryZh") and r.get("date")==old.get("date"):r["summaryZh"]=old["summaryZh"]
         if not r.get("analysis") and old.get("analysis") and all(r.get(k)==old.get(k) for k in ("date","title","originalTitle")):r["analysis"]=old["analysis"]
     all_old.update(new)
-    translate(list(all_old.values()),offline,as_of,final_week=not record_snapshot)
+    cleaned,removed=sanitize([r for r in all_old.values() if r["date"]<=as_of.isoformat() and (not reject(r) or reason(r))],as_of)
+    # Retain unresolved source evidence for review, not in displayed/translated rows.
+    quarantine={r["url"]:r for r in previous.get("quarantine",[]) if r.get("date","")>=(as_of-timedelta(days=90)).isoformat()}
+    quarantine.update({r["url"]:r for r in removed})
+    for r in cleaned:quarantine.pop(r["url"],None)
+    translate(cleaned,offline,as_of,final_week=not record_snapshot)
+    cleaned=event_rows([r for r in cleaned if r["date"]>=START]) + [r for r in cleaned if r["date"]<START]
     for v in days.values():v["items"]=[]
-    for r in all_old.values():
+    for r in cleaned:
         if reject(r) or r["date"]<(as_of-timedelta(days=90)).isoformat() or r["date"]>as_of.isoformat():continue
         days.setdefault(r["date"],{"items":[]})["items"].append(r)
+    for r in quarantine.values():
+        if r.get("date") and r["date"]<=as_of.isoformat():days.setdefault(r["date"],{"items":[]})
+    for d,v in days.items():v["quarantinedCount"]=sum(r.get("date")==d for r in quarantine.values())
     for v in days.values():v["items"].sort(key=lambda r:(r["kind"]!="官方披露",r["country"],r["url"]))
     if record_snapshot:
         manifest=read(ROOT/"public/data/site-refresh.json",{}) or {}
@@ -188,11 +202,11 @@ def update_daily(as_of,offline=False,record_snapshot=True):
     enrich(days,as_of,offline,body_by_url,final_week=not record_snapshot)
     translate_source_summaries(days,as_of,offline,body_by_url,final_week=not record_snapshot)
     observed_metrics(days,as_of)
-    doc={"schema":1,"updatedAt":datetime.now(BAGHDAD).isoformat(timespec="seconds"),"days":dict(sorted(days.items(),reverse=True)), "currentFocus":current_focus(days,as_of)}
+    doc={"schema":1,"updatedAt":datetime.now(BAGHDAD).isoformat(timespec="seconds"),"days":dict(sorted(days.items(),reverse=True)), "currentFocus":current_focus(days,as_of),"quarantine":list(quarantine.values())[-3000:]}
     write(LEDGER,doc);return doc
 
 def visible(day):
-    return [r for r in day.get("items",[]) if is_zh(r.get("title")) and not reject(r)]
+    return [r for r in day.get("items",[]) if is_zh(r.get("title")) and not reject(r) and not reason(r)]
 
 def make_report(doc,as_of):
     start,end,issue=closed_week(as_of)
@@ -201,13 +215,17 @@ def make_report(doc,as_of):
         day=(start+timedelta(days=n)).isoformat();d=doc.get("days",{}).get(day,{})
         rows=[r for r in visible(d) if r.get("date")==day]
         blocks.append({"date":day,"checkedAt":d.get("checkedAt"),"metrics":d.get("metrics",[]),"observations":d.get("observations",[]),"checks":d.get("checks",[]),
-          "items":rows,"pending":sum(not is_zh(r.get("title")) for r in d.get("items",[]) if not reject(r)),"newsCollectedAt":d.get("newsCollectedAt")})
+          "items":rows,"quarantinedCount":d.get("quarantinedCount",0),"pending":sum(not is_zh(r.get("title")) for r in d.get("items",[]) if not reject(r) and not reason(r)),"newsCollectedAt":d.get("newsCollectedAt")})
+    # Defense in depth: identical events cannot reappear in full daily email.
+    if start.isoformat()>=START:
+        cleaned=event_rows([r for d in blocks for r in d["items"]])
+        for d in blocks:d["items"]=[r for r in cleaned if r["date"]==d["date"]]
     allrows=[r for d in blocks for r in d["items"]]
     # URLs deduplicated in daily ledger; weekly analysis is limited to dated, translated evidence.
     if not allrows:raise SystemExit("No verified Chinese material from the completed week; no edition or email generated.")
     counts={k:sum(r["country"]==k for r in allrows) for k in ("IQ","JO","LB")}
     summary=[f"{start} 至 {end} 共收录 {len(allrows)} 条已译中文动态。伊拉克 {counts['IQ']} 条、约旦 {counts['JO']} 条、黎巴嫩 {counts['LB']} 条；全球友商 {sum(r['country']=='GLOBAL' for r in allrows)} 条。",
-      f"七天中 {sum(bool(d['checkedAt']) for d in blocks)} 天留有完整网站巡检记录；未核验日期不代表没有事件。待译 {sum(d['pending'] for d in blocks)} 条不计入正文。"]
+      f"七天中 {sum(bool(d['checkedAt']) for d in blocks)} 天留有完整网站巡检记录；未核验日期不代表没有事件。待译 {sum(d['pending'] for d in blocks)} 条、原始日期或国别待核验等排除素材 {sum(d.get('quarantinedCount',0) for d in blocks)} 条不计入正文。"]
     highlights=ranked(allrows)
     for category in ("运营商","政治","经济","友商","ICT与行业"):
         selected=[r for r in highlights if r["focusCategory"]==category]
@@ -228,7 +246,7 @@ def make_report(doc,as_of):
 
 def render(report):
     e=lambda s:html.escape(str(s or ""),quote=True)
-    def link(row):return f'<a href="{e(row["url"])}" target="_blank" rel="noopener noreferrer">原文</a>'
+    def link(row):return f'<a href="{e(row["url"])}" target="_blank" rel="noopener noreferrer">原文</a>'+ "".join(f' · <a href="{e(i["url"])}" target="_blank" rel="noopener noreferrer">{e(i.get("source","补充信源"))}</a>' for i in row.get("supportingSources",[]) if safe_url(i.get("url")))
     def news(r,include_analysis=True,include_summary=True):
         a=r.get("analysis") if include_analysis else None
         details=""

@@ -115,10 +115,13 @@ class EditorialTests(unittest.TestCase):
             return [{"id":[],**a},{"id":payload[0]["id"],**a}]
         with patch.dict("os.environ",{"LLM_API_KEY":"fake","LLM_BASE_URL":"https://api.moonshot.cn/v1"}):
             enrich(data,date(2026,12,22),client=fake,fetch=lambda r:"")
-            enrich(data,date(2026,12,22),client=fake,fetch=lambda r:"")
+            self.assertEqual(calls,[])
+            evidence="The operator published a network upgrade statement. The announcement does not identify procurement scope, supplier, or funding."
+            enrich(data,date(2026,12,22),client=fake,fetch=lambda r:evidence)
+            enrich(data,date(2026,12,22),client=fake,fetch=lambda r:evidence)
         self.assertEqual(len(calls),1)
-        self.assertEqual(r["analysis"]["basis"],"标题")
-        self.assertEqual(r["analysis"]["confidence"],"有限（仅标题）")
+        self.assertEqual(r["analysis"]["basis"],"来源正文")
+        self.assertEqual(r["analysis"]["confidence"],"待后续验证")
         # Verified original links, separate analysis labels, no changed mail cadence.
         rep=w.make_report({"days":data},date(2026,12,28));web=w.render(rep);email=mail.build_email_html(rep["issue"],"https://example.org/issue",False,rep)
         for out in (web,email):
@@ -149,7 +152,7 @@ class AnalysisStarterTests(unittest.TestCase):
         doc={"days":{}}
         for r in seeds:
             self.assertTrue(w.safe_url(r["url"]))
-            self.assertTrue(w.normalize(r["analysis"],"来源正文","编辑核验研判"))
+            self.assertTrue(w.normalize(r.get("analysis"),"来源正文","编辑核验研判") or w.is_zh(r.get("summaryZh")))
             doc["days"].setdefault(r["date"],{"items":[]})["items"].append(r)
         rep=w.make_report(doc,date(2026,12,28))
         self.assertEqual(rep["stats"]["news"],len(seeds))
@@ -196,3 +199,31 @@ class FocusTests(unittest.TestCase):
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]["date"],"2026-12-22")
         self.assertEqual(rows[0]["url"],"https://pcm.gov.lb/government-news/123/")
+
+class NewsQualityTests(unittest.TestCase):
+    def test_unverified_feed_cannot_enter_report_or_focus(self):
+        from news_quality import reason,sanitize
+        a={**row("2026-12-24","俄勒冈州学校补贴"),"country":"LB","source":"Lebanon Local","originalTitle":"Oregon school stipends - Lebanon Local","url":"https://news.google.com/rss/articles/a"}
+        b={**row("2026-12-23","旧约旦科技政策"),"country":"JO","source":"Petra","originalTitle":"Jordan digital policy - Petra","url":"https://news.google.com/rss/articles/b"}
+        c={**row("2026-12-23","约旦TRC通信网络新进展"),"country":"JO","url":"https://www.petra.gov.jo/en/news/real","originalTitle":"Jordan TRC new project","dateVerified":True}
+        clean,bad=sanitize([a,b,c],date(2026,12,26))
+        self.assertEqual(clean,[c]);self.assertEqual(len(bad),2)
+        self.assertEqual(len(w.make_report({"days":{"2026-12-24":{"items":[a]},"2026-12-23":{"items":[b,c]}}},date(2026,12,28))["highlights"]),1)
+    def test_equal_event_titles_across_days_group_supporting_sources(self):
+        from news_quality import event_rows
+        a={**row("2026-12-21","同一漫游协议已经签署"),"eventId":"roaming","url":"https://example.gov/a","summaryZh":"已核实的原文摘要"}
+        b={**a,"date":"2026-12-22","url":"https://example.gov/b","source":"第二来源","summaryZh":""}
+        result=event_rows([a,b]);self.assertEqual(len(result),1);self.assertEqual(result[0]["date"],a["date"]);self.assertEqual(result[0]["supportingSources"][0]["url"],b["url"])
+        rep=w.make_report({"days":{a["date"]:{"items":[a]},b["date"]:{"items":[b]}}},date(2026,12,28))
+        self.assertEqual(rep["stats"]["news"],1)
+        self.assertIn(b["url"],mail.build_email_html(rep["issue"],"https://example.org/report",False,rep))
+    def test_petra_original_date_and_title_not_archive_requested_date(self):
+        from publisher_news import petra_cards
+        from bs4 import BeautifulSoup
+        html='<div class="card-news"><div class="news-card-content"><a href="https://www.petra.gov.jo/en/news/a"><h4>Jordan digital economy</h4><span class="card-date">23/12/2026 | 10:00</span></a></div></div><div class="card-news"><div class="news-card-content"><a href="https://www.petra.gov.jo/en/news/b"><h4>Jordan cyber campaign</h4><span class="card-date">01/10/2026</span></a></div></div>'
+        rows=petra_cards(BeautifulSoup(html,"html.parser"),"2026-12-23")
+        self.assertEqual(len(rows),1);self.assertTrue(rows[0]["dateVerified"])
+    def test_salam_role_and_title_only_analysis_cleanup(self):
+        from news_quality import sanitize
+        a={**row("2026-12-23","萨拉姆总统呼吁召开紧急会议"),"country":"LB","url":"https://pcm.gov.lb/news/45284/","analysis":{"basis":"标题"}}
+        good,bad=sanitize([a],date(2026,12,26));self.assertEqual(good[0]["title"],"萨拉姆总理呼吁召开紧急会议");self.assertNotIn("analysis",good[0])

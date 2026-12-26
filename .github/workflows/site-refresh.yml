@@ -41,11 +41,10 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: kimi-k3
-      - name: Collect daily news headlines (rolling reconciliation)
+      - name: Collect dated original sources (rolling reconciliation)
         env:
           BRIEFING_LOOKBACK_DAYS: "8"
-          BRIEFING_HEADLINES_ONLY: "1"
-        run: timeout 200 python scripts/collect.py || echo "::warning::News collection unavailable; retaining earlier evidence"
+        run: timeout 300 python scripts/collect.py || echo "::warning::News collection unavailable; retaining earlier evidence"
       - name: Merge daily news and observed-data history
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}

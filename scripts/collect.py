@@ -58,6 +58,7 @@ def google_news_rss(query, days, max_items):
             "text": "",
             "url": entry.link or "",
             "date": published,
+            "feedPublishedAt": published, "fromFeed": True, "dateVerified": False,
         })
     return items
 
@@ -96,7 +97,7 @@ def telegram_channel(handle, days):
 def dedupe(items):
     seen, out = set(), []
     for it in items:
-        key = re.sub(r"\W+", "", (it.get("title") or "").lower())[:80]
+        key = (it.get("country"),it.get("url")) if it.get("url") else None
         if key and key not in seen:
             seen.add(key)
             out.append(it)
@@ -183,6 +184,14 @@ def main():
     except Exception as e:
         health.append({"source":label,"status":"error","error":str(e)})
 
+    # Direct publisher archives with original publication dates, bounded by country/day.
+    try:
+        from publisher_news import collect as collect_publishers
+        direct,checks=collect_publishers(days)
+        all_items.extend(direct);health.extend(checks)
+    except Exception as e:
+        health.append({"source":"publisher_archives","status":"error","error":str(e)})
+
     # 1) Google News RSS
     def collect_query(q):
         label = f"news:{q['country']}:{q['q'][:40]}"
@@ -203,26 +212,24 @@ def main():
         handles = [s["handle"] for s in sources if s.get("platform") == "Telegram"]
         country_of = {s["handle"]: s.get("country", "") for s in sources if s.get("platform") == "Telegram"}
         cc = {"伊拉克": "iq", "约旦": "jo", "黎巴嫩": "lb"}
-        for handle in handles:
-            label = f"telegram:@{handle}"
+        def collect_tg(handle):
+            label=f"telegram:@{handle}"
             try:
-                items = telegram_channel(handle, days)
-                for it in items:
-                    it["country"] = cc.get(country_of.get(handle, ""), "")
-                all_items.extend(items)
-                health.append({"source": label, "status": "ok", "count": len(items)})
-                print(f"[ok] {label} -> {len(items)} 条")
-            except Exception as e:  # noqa: BLE001
-                health.append({"source": label, "status": "error", "error": str(e)})
-                print(f"[fail] {label}: {e}", file=sys.stderr)
-            time.sleep(1)
+                items=telegram_channel(handle,days)
+                for it in items:it["country"]=cc.get(country_of.get(handle,""),"")
+                return items,{"source":label,"status":"ok","count":len(items)}
+            except Exception as e:return [],{"source":label,"status":"error","error":str(e)}
+        with ThreadPoolExecutor(max_workers=5) as executor:
+            for items,result in executor.map(collect_tg,handles):all_items.extend(items);health.append(result)
 
     all_items = dedupe(all_items)
     all_items.sort(key=lambda x: x.get("date") or "", reverse=True)
 
     # 3) 为新闻条目补抓正文（供 LLM 生成内嵌信源内容）
-    enrich = {"fetched": 0, "skipped": 0} if os.environ.get("BRIEFING_HEADLINES_ONLY") == "1" else enrich_article_texts(all_items, cfg)
-    health.append({"source": "article_text", "status": "ok", **enrich})
+    # Unresolved RSS wrappers are discovery candidates only. Do not scrape arbitrary
+    # redirects or claim success for skipped bodies. Publisher adapters read real article pages.
+    pending=sum(it.get("platform")=="News" and not it.get("dateVerified") for it in all_items)
+    health.append({"source":"article_text","status":"partial" if pending else "ok","fetched":sum(bool(it.get("text")) for it in all_items),"unverifiedRss":pending})
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     from zoneinfo import ZoneInfo

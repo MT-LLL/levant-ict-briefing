@@ -84,7 +84,7 @@ def build_email_html(issue, online_url, has_preview, report):
             source_analysis=row.get("analysis") or {}
             source_summary=row.get("summaryZh") or (source_analysis.get("facts") if source_analysis.get("basis")=="来源正文" else "")
             if source_summary:details=f'<p style="margin:6px 0;">{esc(source_summary)}</p>'
-        return f'<li style="margin:9px 0;{body}"><b>{esc(row.get("title", ""))}</b><br><span style="{small_style}">{metadata} · {link(row.get("url"), "原文")}</span>{details}</li>'
+        return f'<li style="margin:9px 0;{body}"><b>{esc(row.get("title", ""))}</b><br><span style="{small_style}">{metadata} · {link(row.get("url"), "原文")}{"".join(" · "+link(i.get("url"),i.get("source","补充信源")) for i in row.get("supportingSources",[]) if isinstance(i.get("url"),str) and re.match(r"^https?://",i["url"]))}</span>{details}</li>'
     def ul(items, empty="暂无经中文化的该日新闻；不代表没有事件。"):
         return f'<ul style="padding-left:22px;margin:9px 0 0;{body}">{items or f"<li>{esc(empty)}</li>"}</ul>'
     def heading(text, size=21, level=2):
