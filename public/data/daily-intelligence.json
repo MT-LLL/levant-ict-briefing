@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T20:59:05+03:00",
+  "updatedAt": "2026-12-26T21:05:33+03:00",
   "days": {
     "2026-12-26": {
       "items": [
@@ -80,11 +80,23 @@
           "date": "2026-12-26",
           "country": "IQ",
           "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333384",
+          "originalTitle": "رئيس لجنة الزراعة والمياه: بغداد والبصرة تسجلان أعلى معدلات تلوث المياه في العراق",
+          "title": "农业和水资源委员会主席：巴格达和巴士拉录得伊拉克最高的水污染率",
+          "kind": "官方披露",
+          "dateVerified": true,
+          "summaryZh": "伊拉克议会农业、水资源和湿地委员会主席法利赫·哈扎利周六表示，巴格达和巴士拉两省录得全国最高水污染率，并透露因向底格里斯河和幼发拉底河倾倒垃圾已记录700起环境违规。他称伊拉克在全球受气候变化影响最大的国家中排名第五，呼吁立即实施现代化污水处理项目。"
+        },
+        {
+          "date": "2026-12-26",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333398",
           "originalTitle": "عراقجي في اتصال هاتفي مع وزير الخارجية..ايران قلقة إزاء التطورات والوضع الراهن في بغداد وتحرص على تجنب التصعيد",
-          "title": "",
+          "title": "阿拉格齐与外交部长通电话..伊朗对巴格达的事态发展和当前局势表示关切，并致力于避免升级",
           "kind": "官方披露",
-          "dateVerified": true
+          "dateVerified": true,
+          "summaryZh": "伊朗外长阿拉格齐周六致电伊拉克外长福阿德·侯赛因，对巴格达当前局势表示关切，强调伊方致力于避免升级，愿在伊拉克提出要求时提供协助，并称将与在德黑兰的伊拉克代表团讨论相关议题。侯赛因表示感谢，强调伊拉克政府致力于避免升级和流血，并期待在德黑兰的谈判取得有助于缓和局势的积极成果。"
         },
         {
           "date": "2026-12-26",
@@ -92,9 +104,19 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333411",
           "originalTitle": "هيأة الإعلام والاتصالات تحذر من الترويج لبيانات الفصائل المسلحة التي تهدد أمن الدولة والسلم المجتمعي",
-          "title": "",
+          "title": "媒体与通信管理局警告不要宣传威胁国家安全和社会和平的武装派别声明",
           "kind": "官方披露",
-          "dateVerified": true
+          "dateVerified": true,
+          "analysis": {
+            "sector": "政务与监管",
+            "facts": "伊拉克媒体与通信管理局警告媒体机构、博主及数字平台（含WhatsApp群组）不得宣传威胁国家安全的武装派别声明，要求以谴责立场报道、采用官方信源、抵制谣言，并承担法律与职业责任。",
+            "impact": "监管明确将内容传播责任延伸至平台与群组管理者，显示伊拉克数字内容治理趋严；面向政府与运营商的内容安全、舆情监测类合规支撑需求具备政策基础，但原文未提及任何采购或技术要求。",
+            "outlook": "若该问责立场持续执行，在伊运营的平台与服务商或加大内容审核与合规投入；尚待确认是否会出台正式处罚细则或平台配合义务文件，目前无证据表明已形成具体技术需求。",
+            "watch": "跟踪CMC后续正式法规文本、执法处罚案例，以及对平台与电信运营商提出的书面配合要求或通报。",
+            "basis": "来源正文",
+            "origin": "AI研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-26",
@@ -102,9 +124,21 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333429",
           "originalTitle": "حريق كبير في احد الأنابيب الرئيسة للنفط الخام قرب بيجي",
-          "title": "",
+          "title": "拜伊吉附近一条主要原油管道发生大火",
           "kind": "官方披露",
-          "dateVerified": true
+          "dateVerified": true,
+          "summaryZh": "伊拉克基尔库克方面消息：拜伊吉炼油厂附近一条用于输送原油的石油管道发生大火，消防队已紧急赶赴现场扑灭大火，并对起火原因展开调查。"
+        },
+        {
+          "date": "2026-12-26",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333432",
+          "originalTitle": "بالصور ..حريق في مخلفات نفطية قرب أنابيب النفط والغاز قرب مصفاة بيجي",
+          "title": "附图片..拜伊吉炼油厂附近石油和天然气管道旁的石油残留物发生火灾",
+          "kind": "官方披露",
+          "dateVerified": true,
+          "summaryZh": "伊拉克民防部队与北方炼油公司、北方石油公司人员共10支消防队，正在拜伊吉县持续扑救一起石油残留物大火，起火点邻近油气管道及伊拉克—土耳其输油管道线路。"
         },
         {
           "date": "2026-12-26",
@@ -161,7 +195,7 @@
           "dateVerified": true
         }
       ],
-      "checkedAt": "2026-12-26T11:34:31+00:00",
+      "checkedAt": "2026-12-26T18:02:01+00:00",
       "metrics": [
         {
           "label": "布伦特",
@@ -274,9 +308,9 @@
           "note": "官方信源 4/8 正常；31/31 条已有中文，已归类内容同步到子模块。"
         }
       ],
-      "newsCollectedAt": "2026-12-26T17:55:25.339497+00:00",
-      "newsSourcesOk": 17,
-      "newsSourcesTotal": 26,
+      "newsCollectedAt": "2026-12-26T18:02:32.736644+00:00",
+      "newsSourcesOk": 26,
+      "newsSourcesTotal": 27,
       "quarantinedCount": 2
     },
     "2026-12-25": {
@@ -311,7 +345,17 @@
           "title": "约旦公共安全局通报社交媒体违法内容监测",
           "kind": "新闻",
           "summaryZh": "公共安全局发言人称网络犯罪部门持续监测社交媒体中的违法内容，并按现行法处理。公告未提出设备采购或新平台建设。",
-          "dateVerified": true
+          "dateVerified": true,
+          "analysis": {
+            "sector": "政务与监管",
+            "facts": "约旦公共安全局发言人表示，网络犯罪部门正全天候监测社交媒体上涉及威胁、侮辱、煽动暴力与仇恨等违法内容的帖文与评论，并将对发布或转发者采取最严厉法律措施。",
+            "impact": "约旦官方确认对社交内容的常态化执法监测，表明执法机构对内容识别与分析能力的重视；这为面向公共安全部门的监测分析类ICT能力提供政策环境，但原文未涉及任何能力建设或采购计划。",
+            "outlook": "若执法口径持续收紧，执法机构与平台、运营商之间的数据配合机制可能扩展；是否会转化为正式的能力建设投入尚无依据，需待官方文件确认。",
+            "watch": "关注约旦网络犯罪相关法规修订动态、PSD后续执法通报，以及是否出现相关监测系统建设的正式招标或预算文件。",
+            "basis": "来源正文",
+            "origin": "AI研判",
+            "confidence": "待后续验证"
+          }
         }
       ],
       "checkedAt": "2026-12-25T12:02:39+00:00",
@@ -779,6 +823,17 @@
         },
         {
           "date": "2026-12-23",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1332941",
+          "originalTitle": "قرارات جديدة لهيئة الاعلام والاتصالات.. منع ظهور لهذه الشخصيات",
+          "title": "媒体与通信管理局的新决定..禁止这些人物露面",
+          "kind": "官方披露",
+          "dateVerified": true,
+          "summaryZh": "伊拉克媒体与通信管理局发布新决定，以违反媒体播出规则为由，禁止多名人士在伊拉克境内外媒体露面：伊马德·穆萨菲尔和伊萨姆·侯赛因各禁10天，前议员萨贾德·萨利姆禁30天，拉菲德·萨利姆禁10天。"
+        },
+        {
+          "date": "2026-12-23",
           "country": "JO",
           "url": "https://www.petra.gov.jo/ar/news/تنظيم-الاتصالات-تناقش-التصميم-للفريق-التقني-لمركز-الاستجابة-للحوادث-السيبرانية",
           "source": "约旦通讯社 Petra",
@@ -804,7 +859,7 @@
           "source": "约旦通讯社 Petra",
           "url": "https://www.petra.gov.jo/en/news/jordan-backs-kuwait-after-security-forces-foil-terror-plots",
           "originalTitle": "Jordan Backs Kuwait After Security Forces Foil Terror Plots",
-          "title": "",
+          "title": "安全部队挫败恐怖袭击图谋后约旦支持科威特",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -1014,7 +1069,7 @@
           "status": "官方历史观测"
         }
       ],
-      "quarantinedCount": 15
+      "quarantinedCount": 16
     },
     "2026-12-22": {
       "items": [
@@ -1871,7 +1926,7 @@
           "source": "约旦通讯社 Petra",
           "url": "https://www.petra.gov.jo/en/news/jordan-estonia-fms-ink-cybersecurity-cooperation-agreement",
           "originalTitle": "Jordan, Estonia FMs Ink Cybersecurity Cooperation Agreement",
-          "title": "",
+          "title": "约旦与爱沙尼亚外长签署网络安全合作协议",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -1881,7 +1936,7 @@
           "source": "约旦通讯社 Petra",
           "url": "https://www.petra.gov.jo/en/news/jordan-morocco-explore-new-opportunities-for-trade-investment-partnerships",
           "originalTitle": "Jordan, Morocco Explore New Opportunities for Trade, Investment Partnerships",
-          "title": "",
+          "title": "约旦与摩洛哥探讨贸易与投资伙伴关系的新机遇",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -1969,7 +2024,7 @@
           "source": "The Daily Star",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXoxeUJqTHUzWDN1WnhfM1lBeFl2bDFZMFNkbmR1M1JZTlNDZ2x6YlZiVFhLbmxYQkptREVHMzQ1dnRPSWhnTGVPbEgxYUdVSTI2azZMMy1YQUQxRjJFNTFwU1VISnRiVTBfTHFDR1R3dzV5VW96ZkNQQm1vdFM4dTV4Wm9oSlE5YWN3UW82UUE?oc=5",
           "originalTitle": "Banks go offline following cyberattack warning - The Daily Star",
-          "title": "",
+          "title": "网络攻击警告发布后银行系统下线 - The Daily Star",
           "kind": "新闻",
           "dateVerified": false,
           "fromFeed": true,
@@ -2158,7 +2213,7 @@
           "source": "约旦通讯社 Petra",
           "url": "https://www.petra.gov.jo/en/news/jordan-morocco-economic-forum-concludes-with-push-for-joint-investments-expanded-trade",
           "originalTitle": "Jordan-Morocco Economic Forum Concludes with Push for Joint Investments, Expanded Trade",
-          "title": "",
+          "title": "约旦-摩洛哥经济论坛闭幕，推动联合投资并扩大贸易",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -2255,7 +2310,7 @@
           "source": "Yeni Safak English",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcDRaR0pWNDd2MmxUVEZXMHNSRzJmMjFYYlpETlpXQVJWWnVhU1Q2ay1aVjlNaDVkbGZJRkxKVXRfdGt6ZEN6VDNVV2tiOVZIU2ZleVdPcUduVEhmNWpNdm04alV6YlA1cUxaTXI4c2ptYmc4Wkx0bEVOZ1Zra3JLbFBsQWthWUNGcDlDQ092SUpkSm5xa1hjd2tGemhVUnJjUEt0NXFlNU5jUzl4bHZ5ODhLeFluUQ?oc=5",
           "originalTitle": "France says satisfied with investment plan progress, says Lebanon PM Hariri - Yeni Safak English",
-          "title": "",
+          "title": "黎巴嫩总理哈里里称法国对投资计划进展表示满意 - Yeni Safak English",
           "kind": "新闻",
           "dateVerified": false,
           "fromFeed": true,
@@ -9747,6 +9802,14 @@
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUp6UVlIMWVOckoycTFNYU01VlBDRmE3TWdNRHJoQ2cyS3lTb1VlLVV4TWFwcDBHdzhRNDVRQnRLVVFHZVF1NG9ndGpUWW41d3E0U0FZRkIyYnZzcVZ3YnFtRmRtMDhSNXM2U1Y3U2wwb25XeWMxOWMyS0NNelZMcFhxbkFzMU1TMUZrRnJSM3BVM0MyeFpwa3FZTjJTd0JESXoxQnVIRkF6dXEtV2FRcC1HNDJWZw?oc=5",
       "originalTitle": "Surge in AI-Enabled Hacks Overwhelms Cyber Firms and Victims - Bloomberg.com",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-23",
+      "country": "JO",
+      "source": "Panay News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOWZZeWFqZV9mVzgycC13eDUycVBlWUNJc21pT2J1SG5hWlZ0bGhSZXluQzRSRjhyczA2cTYzaHdfMDdfRzVxc1dRUkxNTmVCRS1oaHY1UXhWelMyRjRtWHZUU2lhaWNySXJaYVVxNENlN2F5Rnc0V0lBZUlpTmx1TmxMX3Jhc0Y0eTgw?oc=5",
+      "originalTitle": "Heading eyes first PBA crown; Tropang 5G seeks redemption - Panay News",
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     }
   ]
