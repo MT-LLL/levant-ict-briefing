@@ -155,7 +155,12 @@ class AnalysisStarterTests(unittest.TestCase):
             self.assertTrue(w.normalize(r.get("analysis"),"来源正文","编辑核验研判") or w.is_zh(r.get("summaryZh")))
             doc["days"].setdefault(r["date"],{"items":[]})["items"].append(r)
         rep=w.make_report(doc,date(2026,12,28))
-        self.assertEqual(rep["stats"]["news"],len(seeds))
+        self.assertEqual(rep["stats"]["news"],len({r.get("eventId") or r["url"] for r in seeds}))
+        fire=[r for day in rep["days"] for r in day["items"] if r.get("eventId")=="IQ-2026-12-26-baiji-oil-fire"]
+        self.assertEqual(len(fire),1)
+        self.assertTrue(fire[0]["url"].endswith("1333471"))
+        self.assertTrue({"1333429","1333432"} <= {r["url"].split("=")[-1] for r in fire[0]["supportingSources"]})
+        self.assertIn("未核实原油运输或出口中断",fire[0]["summaryZh"])
         self.assertEqual(len(rep["days"]),7)
         self.assertTrue(any("重点趋势预判" in line for line in rep["summary"]))
 

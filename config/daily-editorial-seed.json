@@ -500,14 +500,14 @@
     "originalTitle": "Port of Beirut PCS software tender 38/2026",
     "title": "贝鲁特港发布PCS港口社区系统软件采购招标",
     "kind": "官方披露",
-    "summaryZh": "PPA 13950公开采购PCS软件、运营及适配，截标为2027年4月8日贝鲁特时间10时。标书费1万美元另加VAT、投标保证金25万美元均不是项目金额。签字公告和门户澄清请求日期、提交楼层不一致。 12月26日门户已替换技术标书附件，未独立核验新文件条款。",
+    "summaryZh": "PPA 13950公开采购PCS软件、实施及运营维护，截标为2027年4月8日贝鲁特时间10时。新标书实施24个月、运营维护升级96个月；标书费1万美元另加VAT、投标保证金25万美元均非合同金额。技术附件第2.1节要求沿用港口现有托管、虚拟化、存储、网络及容灾架构，不得替换或作重大变更。仅允许完成容量测算、兼容性及影响评估并获业主书面批准后的小幅扩容，其成本须计入PCS主包。",
     "dateVerified": true,
     "analysis": {
       "sector": "行业数字化",
-      "facts": "PPA 13950公开采购PCS软件、运营及适配，截标为2027年4月8日贝鲁特时间10时。标书费1万美元另加VAT、投标保证金25万美元均不是项目金额。签字公告和门户澄清请求日期、提交楼层不一致。 12月26日门户已替换技术标书附件，未独立核验新文件条款。",
-      "impact": "这是港口软件与系统集成采购，尚不能确定网络、云或设备范围；先核实主投标资质和方案需求。",
-      "outlook": "在取得现行标书及补遗前，不应推定ICT设备金额或商业匹配。",
-      "watch": "按更早的3月2日澄清请求时间预留，正式核对买方标书与投标位置再决定参与。",
+      "facts": "PPA 13950公开采购PCS软件、实施及运营维护，截标为2027年4月8日贝鲁特时间10时。新标书实施24个月、运营维护升级96个月；标书费1万美元另加VAT、投标保证金25万美元均非合同金额。技术附件第2.1节要求沿用港口现有托管、虚拟化、存储、网络及容灾架构，不得替换或作重大变更。仅允许完成容量测算、兼容性及影响评估并获业主书面批准后的小幅扩容，其成本须计入PCS主包。",
+      "impact": "采购重点为软件、系统集成及长期运营服务。现有基础设施必须保留；增量容量仅是有条件的主包配套，不应作为独立设备采购机会。",
+      "outlook": "优先核实有资质的PCS总包方与集成分工，只有核准可用容量确实不足且获批时才评估增量设备；未披露合同金额。",
+      "watch": "签字公告与门户、新标书的澄清期限和递交楼层仍不一致。按较早的2027年3月2日16:00（贝鲁特）预留，正式向买方书面确认时间、地点及文件后再决定参与；4月8日10:00截标一致。",
       "basis": "来源正文",
       "origin": "编辑核验研判",
       "confidence": "待后续验证"
@@ -518,8 +518,12 @@
         "url": "https://pe.ppa.gov.lb/storage/tenders/files/rd8uECNMRzpMvldOnXSLgnQSk78QSAshNIF7-1798112033.pdf"
       },
       {
-        "source": "12月26日更新的标书附件（未核验条款）",
-        "url": "https://pe.ppa.gov.lb/storage/tenders/files/MZRxG4OwMsHHFQLMq7gG17iakYUi5oR4zEGf-1798277778.pdf"
+        "source": "12月26日更新标书：技术附件§2.1，第179页",
+        "url": "https://pe.ppa.gov.lb/storage/tenders/files/MZRxG4OwMsHHFQLMq7gG17iakYUi5oR4zEGf-1798277778.pdf#page=179"
+      },
+      {
+        "source": "标书摘要，第9–10页",
+        "url": "https://pe.ppa.gov.lb/storage/tenders/files/MZRxG4OwMsHHFQLMq7gG17iakYUi5oR4zEGf-1798277778.pdf#page=10"
       }
     ]
   },
@@ -629,5 +633,47 @@
     "kind": "新闻",
     "summaryZh": "12月26日报道称贝鲁特机场出行受到道路封堵影响并出现航班取消。应核对机场与航空公司通知；并无证据表明电信网或ICT工程中断。",
     "dateVerified": true
+  },
+  {
+    "date": "2026-12-26",
+    "country": "IQ",
+    "source": "伊拉克国家通讯社 NINA",
+    "url": "https://ninanews.com/website/News/Details?Key=1333429",
+    "originalTitle": "حريق كبير في احد الأنابيب الرئيسة للنفط الخام قرب بيجي",
+    "title": "拜伊吉附近一条主要原油管道发生大火",
+    "kind": "新闻",
+    "dateVerified": true,
+    "summaryZh": "伊拉克基尔库克方面消息：拜伊吉炼油厂附近一条用于输送原油的石油管道发生大火，消防队已紧急赶赴现场扑灭大火，并对起火原因展开调查。",
+    "eventId": "IQ-2026-12-26-baiji-oil-fire"
+  },
+  {
+    "date": "2026-12-26",
+    "country": "IQ",
+    "source": "伊拉克国家通讯社 NINA",
+    "url": "https://ninanews.com/website/News/Details?Key=1333432",
+    "originalTitle": "بالصور ..حريق في مخلفات نفطية قرب أنابيب النفط والغاز قرب مصفاة بيجي",
+    "title": "附图片..拜伊吉炼油厂附近石油和天然气管道旁的石油残留物发生火灾",
+    "kind": "新闻",
+    "dateVerified": true,
+    "summaryZh": "伊拉克民防部队与北方炼油公司、北方石油公司人员共10支消防队，正在拜伊吉县持续扑救一起石油残留物大火，起火点邻近油气管道及伊拉克—土耳其输油管道线路。",
+    "eventId": "IQ-2026-12-26-baiji-oil-fire"
+  },
+  {
+    "date": "2026-12-26",
+    "country": "IQ",
+    "source": "伊拉克石油部（NINA转述）",
+    "url": "https://ninanews.com/website/News/Details?Key=1333471",
+    "originalTitle": "وزارة النفط: حادث حريق داخل مصفى بيجي عرضي وقع أثناء أعمال الصيانة في أحد الأنابيب الناقلة للنفط",
+    "title": "拜伊吉炼油厂外火情已扑灭，石油部称未报告人员伤亡或设备损坏",
+    "kind": "官方披露",
+    "summaryZh": "拜伊吉炼油厂外附近发生火情，现已扑灭。民防部门称火起于油废料池并阻止蔓延至周边油气管线；石油部称事故发生于管线维护期间，未报告人员伤亡或设备损坏。起火点表述不一，未核实原油运输或出口中断。",
+    "dateVerified": true,
+    "eventId": "IQ-2026-12-26-baiji-oil-fire",
+    "supportingSources": [
+      {
+        "source": "民防部门声明（Alssaa转述）",
+        "url": "https://alssaa.com/post/show/75434-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D8%AE%D9%85%D8%AF-%D8%AD%D8%B1%D9%8A%D9%82%D8%A7-%D9%83%D8%A7%D8%AF-%D9%8A%D9%85%D8%AA%D8%AF-%D8%A5%D9%84%D9%89-%D8%A3%D9%86%D8%A7%D8%A8%D9%8A%D8%A8-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D9%81%D9%8A-%D8%A8%D9%8A%D8%AC%D9%8A"
+      }
+    ]
   }
 ]
