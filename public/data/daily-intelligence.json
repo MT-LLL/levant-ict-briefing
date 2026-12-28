@@ -1,17 +1,237 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T14:45:33+03:00",
+  "updatedAt": "2026-12-28T17:05:08+03:00",
   "days": {
+    "2026-12-28": {
+      "items": [
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3439",
+          "originalTitle": "البنك المركزي العراقي يوضح إجراءات حماية بطاقات الدفع الإلكتروني",
+          "title": "伊拉克中央银行说明电子支付卡保护措施",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41489",
+          "originalTitle": "الجهاز المركزي للتقييس والسيطرة النوعية يضبط علامات تجارية مخالفة ومواد غذائية منتهية الصلاحية في بابل",
+          "title": "中央标准化和质量控制局在巴比伦查获违规商标和过期食品",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41495",
+          "originalTitle": "وزارة التخطيط تعقدُ ورشة عمل ضمن برنامج مشاركة المعرفة المكتسبة",
+          "title": "规划部在“已获得知识共享计划”框架内举办研讨会",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333680",
+          "originalTitle": "صحف الاثنين تهتم بالحوارات والتفاهمات بشأن الموازنة وتتحدث عن قرب اقرارها",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333689",
+          "originalTitle": "اسعار النفط تتراجع مع تجدد الآمال بتهدئة الاوضاع في الشرق الاوسط",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333713",
+          "originalTitle": "مختص اقتصادي لـ/نينا/ : ضرورة ايجاد حل جذري دائم لحصة الاقليم في الموازنة",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333780",
+          "originalTitle": "لجنة تقييم الهشاشة والاستقرار في العراق تبحث آليات الرقابة الوقائية على الموازنة العامة",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333802",
+          "originalTitle": "الأمين العام لأوبك ووزير الطاقة الأردني يشاركان في منتدى بغداد الدولي للاستثمار في الطاقة",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        }
+      ],
+      "quarantinedCount": 2,
+      "checkedAt": "2026-12-28T14:04:02+00:00",
+      "metrics": [
+        {
+          "label": "布伦特",
+          "date": "2026-12-22",
+          "value": 93.05,
+          "unit": "美元/桶",
+          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
+          "status": "verified"
+        },
+        {
+          "label": "亨利港天然气",
+          "date": "2026-12-22",
+          "value": 2.7,
+          "unit": "美元/MMBtu",
+          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
+          "status": "verified"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-28",
+          "value": 89500.0,
+          "unit": "每1美元兑本币",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "verified"
+        },
+        {
+          "label": "JOD/USD",
+          "date": "2026-12-27",
+          "value": 0.709,
+          "unit": "每1美元兑本币",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "retained"
+        },
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-27",
+          "value": 1520.0,
+          "unit": "每1美元兑本币",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
+          "status": "verified"
+        },
+        {
+          "label": "CNY/USD",
+          "date": "2026-12-24",
+          "value": 6.679102,
+          "unit": "每1美元兑本币",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "status": "verified"
+        }
+      ],
+      "checks": [
+        {
+          "label": "profile",
+          "status": "ok",
+          "note": "世界银行 16/16 项指标成功检查；每项保留观测年份，本土策略研判按原核验日期。"
+        },
+        {
+          "label": "macro-markets",
+          "status": "partial",
+          "note": "油气及汇率 5/6 个官方系列有效，未核实源使用保留值。"
+        },
+        {
+          "label": "ports",
+          "status": "unavailable",
+          "note": "本轮采集未完成，保留已发布资料。"
+        },
+        {
+          "label": "hormuz",
+          "status": "partial",
+          "note": "霍尔木兹船舶通行与航运公告独立采集；部分来源异常时保留原观测期。"
+        },
+        {
+          "label": "freight",
+          "status": "partial",
+          "note": "运价 1/2 个官方发布入口已检查，不复制授权点位。"
+        },
+        {
+          "label": "operator-financials",
+          "status": "partial",
+          "note": "运营商 2/5 个已接入披露目录正常，原财报期间不变。"
+        },
+        {
+          "label": "insights",
+          "status": "ok",
+          "note": "已完成本轮清单检查。"
+        },
+        {
+          "label": "people",
+          "status": "partial",
+          "note": "职务官方依据 10/17 可读；任免与在任日期仍以人工核验为准。"
+        },
+        {
+          "label": "sources",
+          "status": "partial",
+          "note": "账号归属本轮复证 29/47；Telegram 公开预览 7/7 可采集；其它平台仅列入口。"
+        },
+        {
+          "label": "customers",
+          "status": "partial",
+          "note": "官方信源 5/9 正常；62/63 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "competitors",
+          "status": "partial",
+          "note": "官方信源 1/6 正常；94/94 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "compliance",
+          "status": "partial",
+          "note": "官方信源 4/8 正常；31/31 条已有中文，已归类内容同步到子模块。"
+        }
+      ],
+      "newsCollectedAt": "2026-12-28T14:04:25.674339+00:00",
+      "newsSourcesOk": 25,
+      "newsSourcesTotal": 27,
+      "observations": [
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-28",
+          "value": 89500.0,
+          "unit": "",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "官方历史观测"
+        }
+      ]
+    },
     "2026-12-27": {
       "items": [
         {
           "date": "2026-12-27",
           "country": "IQ",
-          "source": "伊拉克中央银行 CBI",
+          "source": "伊拉克中央银行",
           "url": "https://cbi.iq/news/view/3436",
           "originalTitle": "البنك المركزي العراقي: مباحثاتنا مع الخزانة الأمريكية تحقق تقدماً في التعاملات الخارجية وسقوف بطاقات الدفع",
-          "title": "伊拉克中央银行：我们与美国财政部的会谈在对外交易和支付卡额度上限方面取得进展",
-          "kind": "官方披露"
+          "title": "伊拉克央行披露三家银行非美元跨境业务限制解除，美方支持提高支付卡月度额度",
+          "kind": "官方披露",
+          "summaryZh": "伊拉克央行12月27日称，美国财政部12月23日的来函涉及两项进展：投资银行、摩苏尔银行和阿拉比亚银行获准在伊央行监督下开展非美元外币跨境业务并建立代理行关系；美方支持将居民借记卡及信用卡月交易上限提高至1万美元，同时加强客户身份核验和风险管理。公告未公布各银行实际生效日期或执行细则。",
+          "analysis": {
+            "sector": "金融与数字经济",
+            "facts": "伊拉克央行12月27日披露，美国财政部12月23日来函称投资银行、摩苏尔银行和阿拉比亚银行非美元外币交易限制解除，可在央行监督下建立代理行关系开展合规跨境业务。美方支持居民借记卡及信用卡月交易上限提高至1万美元，并要求客户核验和风险管理；实际生效日期尚未公布。央行同时强调客户尽调、交易监测与可疑活动报告。",
+            "impact": "对银行的合规流程、跨境支付及交易监测有关注价值；政策支持不等于全体客户已可使用新额度。",
+            "outlook": "若正式实施细则或银行公告公布，再评估支付额度配置、交易监测和风险管理流程需求；不代表已有采购。",
+            "watch": "核对央行正式通函、三家银行公告及实际生效日期；不得将非美元业务许可解释为美元交易许可。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          },
+          "dateVerified": true
         },
         {
           "date": "2026-12-27",
@@ -20,6 +240,15 @@
           "url": "https://cbi.iq/news/view/3437",
           "originalTitle": "البنك المركزي يقيم دورة تدريبية لشركات الصرافة في اربيل",
           "title": "中央银行在埃尔比勒为货币兑换公司举办培训班",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-27",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3438",
+          "originalTitle": "نتائج مزاد حوالات البنك المركزي",
+          "title": "中央银行汇款拍卖结果",
           "kind": "官方披露"
         },
         {
@@ -75,11 +304,21 @@
         },
         {
           "date": "2026-12-27",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333618",
+          "originalTitle": "الزيدي يرأس اجتماعاً لمتابعة مبادرات وطن ومليون أرض زراعية والطاقة الشمسية وخطط زيادة إنتاج النفط والغاز",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-27",
           "country": "LB",
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45373/",
           "originalTitle": "الرئيس سلام والرئيس عون يدينان بعد صباح اليوم في قصر بعبدا، قطع الطرق المؤدية إلى مطار رفيق الحريري الدولي امس",
-          "title": "萨拉姆总统和奥恩总统今天上午在巴卜达宫谴责昨天封锁通往拉菲克·哈里里国际机场道路的行为",
+          "title": "萨拉姆总理和奥恩总统今天上午在巴卜达宫谴责昨天封锁通往拉菲克·哈里里国际机场道路的行为",
           "kind": "官方披露",
           "summaryZh": "黎巴嫩总统奥恩与总理纳瓦夫·萨拉姆在巴卜达宫会晤后，共同谴责前一天封锁通往贝鲁特拉菲克·哈里里国际机场道路的行为，称其侵犯了公民自由通行的权利。"
         },
@@ -89,12 +328,21 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45375/",
           "originalTitle": "الرئيس سلام أجرى اتصال بالحاج وليد عيتاني معزّيا",
-          "title": "萨拉姆总统致电哈吉·瓦利德·伊塔尼表示慰问",
+          "title": "萨拉姆总理致电哈吉·瓦利德·伊塔尼表示慰问",
           "kind": "官方披露",
           "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆致电哈吉·瓦利德·伊塔尼，就其儿子、黎巴嫩公共安全部门人员穆罕默德·伊塔尼在以色列对多哈哈斯的空袭中身亡，向死者父亲及家属表示慰问。"
+        },
+        {
+          "date": "2026-12-27",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网",
+          "url": "https://pcm.gov.lb/news/45386/",
+          "originalTitle": "الرئيس سلام يتصل بنظيره الأردني الدكتور جعفر حسّان",
+          "title": "",
+          "kind": "官方披露"
         }
       ],
-      "quarantinedCount": 8,
+      "quarantinedCount": 17,
       "checkedAt": "2026-12-27T11:42:05+00:00",
       "metrics": [
         {
@@ -212,6 +460,14 @@
       "newsSourcesOk": 26,
       "newsSourcesTotal": 27,
       "observations": [
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-27",
+          "value": 1520.0,
+          "unit": "",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
+          "status": "官方历史观测"
+        },
         {
           "label": "JOD/USD 低值",
           "date": "2026-12-27",
@@ -573,7 +829,7 @@
       "newsCollectedAt": "2026-12-26T18:02:32.736644+00:00",
       "newsSourcesOk": 26,
       "newsSourcesTotal": 27,
-      "quarantinedCount": 3
+      "quarantinedCount": 4
     },
     "2026-12-25": {
       "items": [
@@ -769,6 +1025,33 @@
             "origin": "编辑核验研判",
             "confidence": "待后续验证"
           }
+        },
+        {
+          "date": "2026-12-24",
+          "country": "IQ",
+          "source": "世界银行／伊拉克铁路公司",
+          "url": "https://www.worldbank.org/en/events/2026/12/24/iraq-eme-for-installation-of-railway-signaling-and-ofc",
+          "originalTitle": "Iraq: EME for Installation of Railway Signaling and OFC",
+          "title": "伊拉克铁路 IREM W02 招标前市场沟通启动，1月14日线上线下交流",
+          "kind": "官方披露",
+          "summaryZh": "世界银行12月24日发布伊拉克铁路公司 IREM（P507282）W02 招标前市场交流邀请。相关总包涉及南北既有铁路局部修复，以及乌姆盖斯尔—巴士拉—巴格达—摩苏尔约1,047公里铁路信号及光纤管道。邀请书列1月4日为登记日（截止时间仍需核实）、1月14日中午伊拉克时间混合形式交流，1月15日可选现场单独会议。尚未发布正式招标。",
+          "analysis": {
+            "sector": "交通与ICT基础设施",
+            "facts": "铁路公司 W02（IREM P507282）涵盖南北既有线局部修复、乌姆盖斯尔—巴士拉—巴格达—摩苏尔约1,047公里铁路信号及光纤管道。邀请书列1月4日登记（具体截止时间需核实），1月14日12:00伊拉克时间线上线下交流，1月15日可选现场会议。尚未发布正式招标，光缆、有源传输设备及独立ICT采购范围未确认。",
+            "impact": "交通行业负责人可评估符合铁路信号业绩要求的集成伙伴及线上交流机会，不能将整个铁路包金额视为ICT可参与空间。",
+            "outlook": "正式采购范围及资格条件需待RFP；可能的光通信、系统接口与网络集成需求取决于买方明确的技术范围。",
+            "watch": "核对1月4日登记时间的后续通知，确认是否含光缆、有源传输及信号集成验收接口；与摩苏尔—杜胡克—扎霍项目分开跟踪。",
+            "basis": "来源正文",
+            "origin": "编辑核验研判",
+            "confidence": "待后续验证"
+          },
+          "supportingSources": [
+            {
+              "source": "买方原始邀请（第3页）",
+              "url": "https://thedocs.worldbank.org/en/doc/027a09a9870cab2c13c4dd977e5e0143-0290012026/original/Invitation-IREM-W02-Signaling-EME-Istanbul-2027-1-clean.pdf#page=3"
+            }
+          ],
+          "dateVerified": true
         },
         {
           "date": "2026-12-24",
@@ -986,6 +1269,14 @@
       "newsSourcesOk": 24,
       "newsSourcesTotal": 24,
       "observations": [
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-24",
+          "value": 89500.0,
+          "unit": "",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "官方历史观测"
+        },
         {
           "label": "CNY/USD（ECB 交叉参考）",
           "date": "2026-12-24",
@@ -1307,6 +1598,14 @@
       "newsSourcesTotal": 24,
       "observations": [
         {
+          "label": "IQD/USD",
+          "date": "2026-12-23",
+          "value": 1520.0,
+          "unit": "",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
+          "status": "官方历史观测"
+        },
+        {
           "label": "JOD/USD 低值",
           "date": "2026-12-23",
           "value": 708,
@@ -1320,6 +1619,14 @@
           "value": 710,
           "unit": "fils / USD",
           "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-23",
+          "value": 89500.0,
+          "unit": "",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
           "status": "官方历史观测"
         },
         {
@@ -1381,6 +1688,16 @@
           "originalTitle": "وزارة التخطيط تتابع ميدانياً مشروع إنشاء مستشفى بسعة (100) سرير في ناحية بعشيقة بمحافظة نينوى",
           "title": "规划部实地跟进尼尼微省巴希卡区一座（100张）床位医院建设项目",
           "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1332582",
+          "originalTitle": "رئيس خلية الإعلام الأمني : تعرض ناقلة نفط في ميناء البصرة لاستهداف من مقذوف مجهول",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
         },
         {
           "date": "2026-12-22",
@@ -1708,7 +2025,7 @@
           "date": "2026-12-22",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -1728,6 +2045,14 @@
           "status": "官方历史观测"
         },
         {
+          "label": "LBP/USD",
+          "date": "2026-12-22",
+          "value": 89500.0,
+          "unit": "",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "官方历史观测"
+        },
+        {
           "label": "CNY/USD（ECB 交叉参考）",
           "date": "2026-12-22",
           "value": 6.706455,
@@ -1736,7 +2061,7 @@
           "status": "官方历史观测"
         }
       ],
-      "quarantinedCount": 13
+      "quarantinedCount": 14
     },
     "2026-12-21": {
       "items": [
@@ -1795,6 +2120,15 @@
             }
           ],
           "dateVerified": true
+        },
+        {
+          "date": "2026-12-21",
+          "country": "IQ",
+          "source": "伊拉克通信部",
+          "url": "https://moc.gov.iq/news/ozyr-alatsalat-ybhth-maa-alsfyr-alrosy-taazyz-altaaaon-oalshrak-fy?lang=en",
+          "originalTitle": "The Minister of Communications discusses with the Russian Ambassador the enhancement of cooperation and partnership in the fields of communications and information technology",
+          "title": "通信部长与俄罗斯大使讨论加强通信和信息技术领域的合作与伙伴关系",
+          "kind": "官方披露"
         },
         {
           "date": "2026-12-21",
@@ -2102,7 +2436,7 @@
           "date": "2026-12-21",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2119,6 +2453,14 @@
           "value": 710,
           "unit": "fils / USD",
           "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-21",
+          "value": 89500.0,
+          "unit": "",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
           "status": "官方历史观测"
         },
         {
@@ -2293,7 +2635,10 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWV9DNGdQOXVnbFNNS3FGb1VpQmxGNGtwZ0Jxb19OalpaVVNiSlc3T3lWbUNaaUJHakZXOTZ6RUttQ2M1TjV5TnhWVDBvbF93M2RrMzVLczJPOHZNdjZvY2YtcmpFT0gxMWxjTXJtLURDMHVTQS1McXQ5NXBpYXRyb2dqaVlMa1UwNThCV0R0bzBTdndyT2x4Q19rcG1nTU9vQ2pfVGdXNTVjMnE1ODZhbDY2SW14Tk0xTUl2aUVrRWJKNndjcFhWbEJsNVBTdjUwcTgtRzFB?oc=5",
           "originalTitle": "Qatar's Guinness Record for World's Largest Cyber Drill Marks New Milestone in Cybersecurity Leadership - Fana News -",
           "title": "卡塔尔创下“世界最大规模网络演练”吉尼斯纪录，标志着网络安全领导力的新里程碑 - Fana News",
-          "kind": "新闻"
+          "kind": "新闻",
+          "dateVerified": false,
+          "fromFeed": true,
+          "feedPublishedAt": "2026-12-20T16:11:28+00:00"
         },
         {
           "date": "2026-12-20",
@@ -2472,7 +2817,7 @@
           "date": "2026-12-20",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -2916,7 +3261,7 @@
           "date": "2026-12-17",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3142,7 +3487,7 @@
           "date": "2026-12-16",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3295,7 +3640,7 @@
           "date": "2026-12-15",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3440,7 +3785,7 @@
           "date": "2026-12-14",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3523,7 +3868,7 @@
           "date": "2026-12-13",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3840,7 +4185,7 @@
           "date": "2026-12-09",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -3985,7 +4330,7 @@
           "date": "2026-12-08",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4093,7 +4438,7 @@
           "date": "2026-12-07",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4152,7 +4497,7 @@
           "date": "2026-12-06",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -4244,7 +4589,7 @@
           "date": "2026-12-03",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4300,7 +4645,7 @@
           "date": "2026-12-02",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4356,7 +4701,7 @@
           "date": "2026-12-01",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4430,7 +4775,7 @@
           "date": "2026-11-30",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4488,7 +4833,7 @@
           "date": "2026-11-29",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -4558,7 +4903,7 @@
           "date": "2026-11-26",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4604,7 +4949,7 @@
           "date": "2026-11-25",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4678,7 +5023,7 @@
           "date": "2026-11-24",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4734,7 +5079,7 @@
           "date": "2026-11-23",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4756,7 +5101,7 @@
           "date": "2026-11-22",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -4834,7 +5179,7 @@
           "date": "2026-11-19",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4880,7 +5225,7 @@
           "date": "2026-11-18",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -4926,7 +5271,7 @@
           "date": "2026-11-17",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5075,7 +5420,7 @@
           "date": "2026-11-16",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5182,7 +5527,7 @@
           "date": "2026-11-15",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -5434,7 +5779,7 @@
           "date": "2026-11-12",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5517,7 +5862,7 @@
           "date": "2026-11-11",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5654,7 +5999,7 @@
           "date": "2026-11-10",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5728,7 +6073,7 @@
           "date": "2026-11-09",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5777,7 +6122,7 @@
           "date": "2026-11-08",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -5924,7 +6269,7 @@
           "date": "2026-11-05",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -5998,7 +6343,7 @@
           "date": "2026-11-04",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6081,7 +6426,7 @@
           "date": "2026-11-03",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6254,7 +6599,7 @@
           "date": "2026-11-02",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6366,7 +6711,7 @@
           "date": "2026-11-01",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -6558,7 +6903,7 @@
           "date": "2026-10-29",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6686,7 +7031,7 @@
           "date": "2026-10-28",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6823,7 +7168,7 @@
           "date": "2026-10-27",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6924,7 +7269,7 @@
           "date": "2026-10-26",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -6964,7 +7309,7 @@
           "date": "2026-10-25",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -7183,7 +7528,7 @@
           "date": "2026-10-22",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -7275,7 +7620,7 @@
           "date": "2026-10-21",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -7349,7 +7694,7 @@
           "date": "2026-10-20",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -7423,7 +7768,7 @@
           "date": "2026-10-19",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -7544,7 +7889,7 @@
           "date": "2026-10-18",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -7871,7 +8216,7 @@
           "date": "2026-10-15",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -7972,7 +8317,7 @@
           "date": "2026-10-14",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -8046,7 +8391,7 @@
           "date": "2026-10-13",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -8147,7 +8492,7 @@
           "date": "2026-10-12",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -8196,7 +8541,7 @@
           "date": "2026-10-11",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -8326,7 +8671,7 @@
           "date": "2026-10-08",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -8427,7 +8772,7 @@
           "date": "2026-10-07",
           "value": 1520.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -8537,7 +8882,7 @@
           "date": "2026-10-06",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -8719,7 +9064,7 @@
           "date": "2026-10-05",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -8804,7 +9149,7 @@
           "date": "2026-10-04",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -9191,7 +9536,7 @@
           "date": "2026-09-29",
           "value": 1320.0,
           "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         },
         {
@@ -9204,457 +9549,23 @@
         }
       ],
       "quarantinedCount": 0
-    },
-    "2026-09-28": {
-      "items": [
-        {
-          "date": "2026-09-28",
-          "country": "GLOBAL",
-          "source": "爱立信 · 美国 SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026063680/a2609286-k.htm",
-          "originalTitle": "爱立信 · 6-K",
-          "title": "爱立信：境外发行人信息披露（表格 6-K）",
-          "kind": "官方披露"
-        },
-        {
-          "date": "2026-09-28",
-          "country": "IQ",
-          "source": "The New Region",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10bHlXWWlzakhGUDFRaEY3Q3NLYVowakxZX0lySS0teWdGN084aFFBRHN6ck9uRmhXWm5ZblpGX1NkU1pVRi1RamhIUQ?oc=5",
-          "originalTitle": "Iraqi court overturns regulator’s nullification of financial settlement agreement with Korek - The New Region",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-28",
-          "country": "IQ",
-          "source": "شفق نيوز",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWNCRDZtdy14RjlpOUZfRnNNazlvS29lWUZZbmlZYU5iNW1QZ1R3SGY5ZVdYcl9kdnRRNWt4RklyS3c1Xzl2S2JONFdUWHVqcmRBMXMtV1hQLVdRRm4xSTVmZm13ZmREUk1peEFGX2pTZmt6bHI4cXQ1ZVktXzMyRU9yYjFMdUdjcmoyaF9NVnd4RldmUGc?oc=5",
-          "originalTitle": "Shafaq News..Iraqi court restores Korek-CMC financial settlement agreement - شفق نيوز",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-28",
-          "country": "IQ",
-          "source": "IraqiNews",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUsyWERGc29YMF9FMkJCOEZmbmdOTHpFRzF0VzdtaGp1STdoZEI2NklWV2FLYzFIU1lxbkdMZVRGZllmQjJ6ZWw3bkVDVkVCZTg3bmp4UUN0QVM4QkxUb2cyVjJzR2N6dHUzTmdnZEtKTVRWSndIbDRXeFE5RTA3TUNpeFhyanltYTJDZ3dNYjBrVHZTcHF5OHV3?oc=5",
-          "originalTitle": "Basra Oil and Gas Expo concludes with 300 companies from 18 nations - IraqiNews",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-28",
-          "country": "IQ",
-          "source": "IraqiNews",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWkdOWlAxRDU3bFhoZ3JDOExvak1CSG9ua3ByaVpSRGlsRnh2MXhsVTJ1bV9mLXJadW9Cb25rcGpmZTdubHdoU0J3ejA5N0ljcGpGU2FBVi1zaF9HNEFISWZpUldMcnk3by1pNnBfMGI2OXc4YUlydVdmRFV0a3J6WlBvRC1tQWxHVEpHajNFd1N4R1RnRTdZb2l2OThnbTFV?oc=5",
-          "originalTitle": "Iraq officially licenses Starlink satellite internet - IraqiNews",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-28",
-          "country": "JO",
-          "source": "Biometric Update",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNckgtTFpHSFRiVDEwVzFJOWxQWC1OdjZ3WXo4NjA5X2owVVRwMFBIWUh0MkFoVV9kX19oY0NEX1FSN0dja0FkUTBpQUpINFNqRGl0ckJUa3U1TlRoUzhGdXlsSDVJSXI2ZVNiQXFCem42YTVRNWRNUDI2aGpjRnpVaHQzVWxwTVcxal9XXzVkdy1DSk9vZV82R214RHVIX0MyNkE?oc=5",
-          "originalTitle": "Jordan, Rwanda to collaborate on public service digitalization - Biometric Update",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-28",
-          "country": "JO",
-          "source": "Mitchell Now",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUWhKLTFGYzhjM0ZydERWMjlKQzRGcThpeDhiSTNPYXQtTGVMUDRYNTYzZkRSRlRsUHN2MVRCTldQZ0d5SEpXUzE1OU9CMk80M0ZmN3VzSHRkZGh4VjdHLV9uU01QSVR3ZzIyOFg0VDM5RHRxT1Y1VDhTVXJwTnV3MDBJQnc0TWtwMmZPZkIxeXBfRkRJN0tYU2dGeGFRUFFtdElLb1VBdlh0d2hWNjVuVUVBU3E3WU5hNzJDUmNIUmVSQzNtZi1B?oc=5",
-          "originalTitle": "Mayor’s Update: Mitchell Cybersecurity Investigation Finds Small Number of Employees Affected - Mitchell Now",
-          "title": "",
-          "kind": "新闻"
-        }
-      ],
-      "observations": [
-        {
-          "label": "布伦特",
-          "date": "2026-09-28",
-          "value": 119.97,
-          "unit": "美元/桶",
-          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "亨利港天然气",
-          "date": "2026-09-28",
-          "value": 3.13,
-          "unit": "美元/MMBtu",
-          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "IQD/USD",
-          "date": "2026-09-28",
-          "value": 1320.0,
-          "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-17980224945827.xlsx",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "LBP/USD",
-          "date": "2026-09-28",
-          "value": 89500.0,
-          "unit": "",
-          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "CNY/USD（ECB 交叉参考）",
-          "date": "2026-09-28",
-          "value": 6.710494,
-          "unit": "",
-          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "status": "官方历史观测"
-        }
-      ],
-      "quarantinedCount": 0
     }
   },
   "currentFocus": {
-    "issue": "2026-W52",
-    "start": "2026-12-21",
-    "end": "2026-12-27",
-    "asOf": "2026-12-27",
+    "issue": "2026-W53",
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "asOf": "2026-12-28",
     "highlights": [
       {
-        "date": "2026-12-22",
-        "country": "LB",
-        "source": "黎巴嫩部长会议官网·通信部",
-        "url": "https://pcm.gov.lb/government-news/45225/",
-        "originalTitle": "وزارة الاتصالات | افتتاح مركز عمليات شبكة «ألفا» (NOC) المدعوم بالذكاء الاصطناعي",
-        "title": "Alfa 启用 AI 网络运营中心，通信部长提出明年启动5G扩展投资",
-        "kind": "官方披露",
-        "analysis": {
-          "sector": "运营商与网络",
-          "facts": "黎巴嫩通信部12月22日披露，Alfa 启用AI网络运营中心，拟将自研站点分析工具 Site Analytics 与 IBM AIOps 整合，实施自2027年初启动。Alfa董事长称现有一期5G部署已完成约50%，目标2027年1月底达到76站；这是既有部署目标，不是另拟扩容招标的站点数量。通信部长表示计划2027年开展5G扩容投资，尚未核实正式标包。",
-          "impact": "既有智能运维平台已有明确竞争格局：PPA历史采购446-26为 IBM NetCool 向 IBM AIOps 迁移，2026年8月17日公布 Quantech 暂定中选，金额29万美元（未税）；未核实最终签约。重点应转向实际集成验收及后续增量需求，不能当作新招标或5G RAN设备订单。",
-          "outlook": "未来六个月转型为主动运维中心是计划。通信部披露的目标包括无关/重复告警下降超过99%、响应30分钟降至5分钟、关键事件减少90%，不是已经实现的绩效。现有76站目标与另拟5G扩容应分开跟踪。",
-          "watch": "跟踪2027年1月底一期站点进展、IBM AIOps集成实施和验收，以及单独的5G扩容正式招标、预算及技术范围，不能预判无线设备供应商。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "summaryZh": "黎巴嫩通信部12月22日披露，Alfa 启用AI网络运营中心，拟将自研站点分析工具 Site Analytics 与 IBM AIOps 整合，实施自2027年初启动。Alfa董事长称现有一期5G部署已完成约50%，目标2027年1月底达到76站；这是既有部署目标，不是另拟扩容招标的站点数量。通信部长表示计划2027年开展5G扩容投资，尚未核实正式标包。",
-        "supportingSources": [
-          {
-            "source": "黎巴嫩通信部12月22日完整声明",
-            "url": "https://mpt.gov.lb/the-ministry-news/57"
-          },
-          {
-            "source": "PPA历史IBM AIOps采购（2026年8月暂定结果）",
-            "url": "https://www.ppa.gov.lb/ar/tenders/details/11451/awards"
-          },
-          {
-            "source": "历史暂定中选原件",
-            "url": "https://pe.ppa.gov.lb/storage/awards/bSBMTBJKBY4UgEWH8QE7KaRPYv14VMEQtsfE-1786969122.pdf"
-          }
-        ],
-        "dateVerified": true,
-        "focusCategory": "运营商"
-      },
-      {
-        "date": "2026-12-21",
-        "country": "LB",
-        "source": "黎巴嫩部长会议官网·通信部",
-        "url": "https://pcm.gov.lb/government-news/45220/",
-        "originalTitle": "وزارة الاتصالات | توقيع اتفاقية بين لبنان وسوريا لتوفير تجوال بيانات بأسعار مخفّضة",
-        "title": "黎巴嫩 touch 与叙利亚 Syriatel 签署低价数据漫游合作协议",
-        "kind": "官方披露",
-        "analysis": {
-          "sector": "运营商与网络",
-          "facts": "黎巴嫩通信部公布 touch 与 Syriatel 签署数据漫游合作协议。叙利亚方面明确是 Syriatel 用户在黎巴嫩使用 touch 数据漫游，未公布正式资费表、开始日期、互惠方向或设备采购。",
-          "impact": "跨境漫游套餐可能带动计费、漫游结算、策略控制及数据网络保障需求，但签署业务协议不等于设备订单。",
-          "outlook": "若套餐正式推出并有实际用户增长，运营商可能需要优化跨境业务容量及计费流程。",
-          "watch": "跟踪正式套餐、商用日期、用户使用量及运营商后续网络投资计划。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "eventId": "touch-syriatel-roaming-2026-12-21",
-        "summaryZh": "黎巴嫩通信部公布 touch 与 Syriatel 签署数据漫游合作协议。叙利亚方面明确是 Syriatel 用户在黎巴嫩使用 touch 数据漫游，未公布正式资费表、开始日期、互惠方向或设备采购。",
-        "supportingSources": [
-          {
-            "source": "叙利亚国家通讯社 SANA",
-            "url": "https://sana.sy/en/syria/2370467/"
-          }
-        ],
-        "dateVerified": true,
-        "focusCategory": "运营商"
-      },
-      {
-        "date": "2026-12-26",
+        "date": "2026-12-28",
         "country": "IQ",
-        "source": "伊拉克国家通讯社 NINA",
-        "url": "https://ninanews.com/website/News/Details?Key=1333398",
-        "originalTitle": "عراقجي في اتصال هاتفي مع وزير الخارجية..ايران قلقة إزاء التطورات والوضع الراهن في بغداد وتحرص على تجنب التصعيد",
-        "title": "阿拉格齐与外交部长通电话..伊朗对巴格达的事态发展和当前局势表示关切，并致力于避免升级",
+        "source": "伊拉克中央银行 CBI",
+        "url": "https://cbi.iq/news/view/3439",
+        "originalTitle": "البنك المركزي العراقي يوضح إجراءات حماية بطاقات الدفع الإلكتروني",
+        "title": "伊拉克中央银行说明电子支付卡保护措施",
         "kind": "官方披露",
-        "dateVerified": true,
-        "summaryZh": "伊朗外长阿拉格齐周六致电伊拉克外长福阿德·侯赛因，对巴格达当前局势表示关切，强调伊方致力于避免升级，愿在伊拉克提出要求时提供协助，并称将与在德黑兰的伊拉克代表团讨论相关议题。侯赛因表示感谢，强调伊拉克政府致力于避免升级和流血，并期待在德黑兰的谈判取得有助于缓和局势的积极成果。",
-        "analysis": {
-          "sector": "宏观与营商",
-          "facts": "伊朗外长致电伊拉克外长，对巴格达当前局势表示关切，称致力于避免升级并愿提供协助；伊方表示将避免流血，双方拟在德黑兰继续磋商，但未披露具体事态。",
-          "impact": "地区紧张信号直接关系伊拉克营商与人员安全环境，对我们在伊项目交付、员工驻留与差旅安排构成潜在扰动；但新闻未说明事件性质，实际影响程度目前无法判断。",
-          "outlook": "若德黑兰磋商取得缓和成果，运营风险或可控；反之若局势升级，需评估在伊人员与项目预案。事件性质、范围与持续时间均尚未确认，不宜提前定性。",
-          "watch": "跟踪伊拉克政府与外交部后续声明、德黑兰谈判结果、当地安全级别变化及中国驻伊使馆安全提醒。",
-          "basis": "来源正文",
-          "origin": "AI研判",
-          "confidence": "待后续验证"
-        },
-        "focusCategory": "政治"
-      },
-      {
-        "date": "2026-12-26",
-        "country": "IQ",
-        "url": "https://ninanews.com/website/News/Details?Key=1333339",
-        "source": "伊拉克国家通讯社 NINA",
-        "originalTitle": "مجلس الوزراء يقرر تأجيل جلسة التصويت على موازنة 2027",
-        "title": "伊拉克2027预算草案内阁表决再次延期",
-        "kind": "官方披露",
-        "summaryZh": "原定12月26日晚表决的2027年预算草案会议，据NINA转述INA消息延期，以便巴格达与库区继续磋商。政府发言人称草案拟将非油收入占比提高到至少18%；正式新表决日期、提交议会及生效均待核验。",
-        "dateVerified": true,
-        "analysis": {
-          "sector": "宏观与营商",
-          "facts": "原定12月26日晚表决的2027年预算草案会议，据NINA转述INA消息延期，以便巴格达与库区继续磋商。政府发言人称草案拟将非油收入占比提高到至少18%；正式新表决日期、提交议会及生效均待核验。",
-          "impact": "12月15日媒体披露草案拟列总理办公室数字化、规划部Sanad平台、财政部PFM现代化三项，拟贷款总上限4.5亿美元，2027年拟融资4150万美元，非已批准拨款。",
-          "outlook": "预算若获内阁通过仍须议会审议，实际执行及采购另有程序；世行P520078拟融资1.24亿美元、六部委试点且云或本地托管仍待定。",
-          "watch": "跟踪内阁新日期、议会提交文本和世行P520078正式项目审批及采购计划。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "supportingSources": [
-          {
-            "source": "政府发言人",
-            "url": "https://ninanews.com/website/News/Details?Key=1333330"
-          },
-          {
-            "source": "12月15日媒体披露的预算草案（第8–9页）",
-            "url": "https://images.rudaw.net/images/asset/documents/0dc5a9d8-01bb-4fbb-a4b4-391cfb023a80.pdf#page=9"
-          },
-          {
-            "source": "世行P520078概念文件",
-            "url": "https://documents1.worldbank.org/curated/en/099111626055541615/pdf/P520078-8ca9b92e-173b-4f7f-9cac-6f661360c9ae.pdf#page=3"
-          }
-        ],
-        "eventId": "iraq-budget-draft-w52",
         "focusCategory": "经济"
-      },
-      {
-        "date": "2026-12-24",
-        "country": "LB",
-        "url": "https://www.ppa.gov.lb/ar/tenders/details/13950",
-        "source": "黎巴嫩公共采购管理局 PPA",
-        "originalTitle": "Port of Beirut PCS software tender 38/2026",
-        "title": "贝鲁特港发布PCS港口社区系统软件采购招标",
-        "kind": "官方披露",
-        "summaryZh": "PPA 13950公开采购PCS软件、实施及运营维护，截标为2027年4月8日贝鲁特时间10时。新标书实施24个月、运营维护升级96个月；标书费1万美元另加VAT、投标保证金25万美元均非合同金额。技术附件第2.1节要求沿用港口现有托管、虚拟化、存储、网络及容灾架构，不得替换或作重大变更。仅允许完成容量测算、兼容性及影响评估并获业主书面批准后的小幅扩容，其成本须计入PCS主包。",
-        "dateVerified": true,
-        "analysis": {
-          "sector": "行业数字化",
-          "facts": "PPA 13950公开采购PCS软件、实施及运营维护，截标为2027年4月8日贝鲁特时间10时。新标书实施24个月、运营维护升级96个月；标书费1万美元另加VAT、投标保证金25万美元均非合同金额。技术附件第2.1节要求沿用港口现有托管、虚拟化、存储、网络及容灾架构，不得替换或作重大变更。仅允许完成容量测算、兼容性及影响评估并获业主书面批准后的小幅扩容，其成本须计入PCS主包。",
-          "impact": "采购重点为软件、系统集成及长期运营服务。现有基础设施必须保留；增量容量仅是有条件的主包配套，不应作为独立设备采购机会。",
-          "outlook": "优先核实有资质的PCS总包方与集成分工，只有核准可用容量确实不足且获批时才评估增量设备；未披露合同金额。",
-          "watch": "签字公告与门户、新标书的澄清期限和递交楼层仍不一致。按较早的2027年3月2日16:00（贝鲁特）预留，正式向买方书面确认时间、地点及文件后再决定参与；4月8日10:00截标一致。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "supportingSources": [
-          {
-            "source": "买方签字公告",
-            "url": "https://pe.ppa.gov.lb/storage/tenders/files/rd8uECNMRzpMvldOnXSLgnQSk78QSAshNIF7-1798112033.pdf"
-          },
-          {
-            "source": "12月26日更新标书：技术附件§2.1，第179页",
-            "url": "https://pe.ppa.gov.lb/storage/tenders/files/MZRxG4OwMsHHFQLMq7gG17iakYUi5oR4zEGf-1798277778.pdf#page=179"
-          }
-        ],
-        "focusCategory": "ICT与行业"
-      },
-      {
-        "date": "2026-12-24",
-        "country": "IQ",
-        "url": "https://www.ninanews.com/website/News/Details?Key=1333146",
-        "source": "伊拉克国家通讯社 NINA",
-        "originalTitle": "العراق وتركيا يوقعان رسميا على آلية تمويل مشاريع الاتفاق الاطاري للمياه",
-        "title": "伊拉克与土耳其正式签署水务合作框架融资机制",
-        "kind": "官方披露",
-        "summaryZh": "12月24日21:03 NINA援引伊拉克副总理办公室消息，双方在完成执行机制调整后正式签署水务框架项目融资机制。预算草案包含水务拟融资安排，但未确认拨付及ICT采购。",
-        "dateVerified": true,
-        "analysis": {
-          "sector": "数字能源与基础设施",
-          "facts": "12月24日21:03 NINA援引伊拉克副总理办公室消息，双方在完成执行机制调整后正式签署水务框架项目融资机制。预算草案包含水务拟融资安排，但未确认拨付及ICT采购。",
-          "impact": "水务项目的实际建设可能涉及水务数据管理与监测，须等待具体项目清单和技术标书。",
-          "outlook": "融资机制不等于企业合同；若后续公布推进项目及监测系统范围，再判断机会。",
-          "watch": "关注水资源部及项目业主的正式实施计划、资金和采购公告。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "focusCategory": "经济"
-      },
-      {
-        "date": "2026-12-23",
-        "country": "JO",
-        "url": "https://www.petra.gov.jo/en/news/salt-industrial-estate-attracts-jd62m-in-investments-creates-446-jobs",
-        "source": "约旦通讯社 Petra",
-        "originalTitle": "Salt Industrial Estate Attracts JD62M in Investments, Creates 446 Jobs",
-        "title": "约旦萨尔特工业区累计吸引45家企业与6200万第纳尔投资",
-        "kind": "官方披露",
-        "summaryZh": "约旦工业园区公司称萨尔特工业区已有45家企业、累计约6200万约旦第纳尔投资及446个就业岗位。该金额为企业合计投资，不是ICT项目预算。",
-        "dateVerified": true,
-        "analysis": {
-          "sector": "行业数字化",
-          "facts": "约旦工业园区公司称萨尔特工业区已有45家企业、累计约6200万约旦第纳尔投资及446个就业岗位。该金额为企业合计投资，不是ICT项目预算。",
-          "impact": "实际入驻企业构成园区企业服务客户基础，工业连接、管理和安全需求须逐企核实，而非将累计投资视为ICT预算。",
-          "outlook": "若企业投产或二期形成具体需求，园区及制造客户的数字化场景更明确。",
-          "watch": "验证二期规划、投产企业与公开技术采购。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "focusCategory": "经济"
-      },
-      {
-        "date": "2026-12-22",
-        "country": "LB",
-        "url": "https://www.worldbank.org/en/news/press-release/2026/12/22/lebanon-faces-deeper-contraction-as-conflict-persists-without-policy-buffers",
-        "source": "世界银行",
-        "originalTitle": "Lebanon Faces Deeper Contraction as Conflict Persists Without Policy Buffers",
-        "title": "世界银行下调黎巴嫩2026年实际GDP增速估计至负7.2%",
-        "kind": "官方披露",
-        "summaryZh": "世界银行12月22日将黎巴嫩2026年实际经济增速估计调整为负7.2%，早前8月估计为负6.4%。这是世界银行当期估计，不是IMF实际数据或最终年度统计。",
-        "dateVerified": true,
-        "analysis": {
-          "sector": "宏观与营商",
-          "facts": "世界银行12月22日将黎巴嫩2026年实际经济增速估计调整为负7.2%，早前8月估计为负6.4%。这是世界银行当期估计，不是IMF实际数据或最终年度统计。",
-          "impact": "经济收缩增加企业回款与资本开支不确定性，需对具体客户财务和项目融资逐项核实。",
-          "outlook": "若风险延续且政策缓冲有限，市场恢复可能承压；实际经营影响取决于客户资金渠道及执行环境。",
-          "watch": "关注世行后续预测修订、客户披露及已落实的项目融资。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "focusCategory": "经济"
-      },
-      {
-        "date": "2026-12-22",
-        "country": "JO",
-        "url": "https://www.petra.gov.jo/en/news/jordan-french-development-agency-sign-200-million-financing-agreement",
-        "source": "约旦通讯社 Petra",
-        "originalTitle": "Jordan, French Development Agency Sign 200-Million Financing Agreement",
-        "title": "约旦与法国开发署签署2亿欧元绿色投资融资协议",
-        "kind": "官方披露",
-        "summaryZh": "约旦与法国开发署签署2亿欧元融资协议，支持绿色投资计划和相关预算安排，资金属于广义预算支持，不是专门ICT采购额度。",
-        "dateVerified": true,
-        "analysis": {
-          "sector": "宏观与营商",
-          "facts": "约旦与法国开发署签署2亿欧元融资协议，支持绿色投资计划和相关预算安排，资金属于广义预算支持，不是专门ICT采购额度。",
-          "impact": "一般预算支持可缓冲绿色投资融资压力，项目级ICT采购仍须核对具体执行机构和资金分配。",
-          "outlook": "若绿色投资项目形成明确执行及采购计划，再评估能源数字化等适用范围。",
-          "watch": "关注财政部、法国开发署及项目执行机构公布的项目清单和采购文件。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "focusCategory": "经济"
-      },
-      {
-        "date": "2026-12-21",
-        "country": "JO",
-        "url": "https://www.petra.gov.jo/en/news/civil-status-department-upgrades-smart-id-card-tech",
-        "source": "约旦通讯社 Petra",
-        "originalTitle": "Civil Status Department Upgrades Smart ID Card Tech",
-        "title": "约旦民事登记与护照部门升级智能身份证技术规格",
-        "kind": "官方披露",
-        "summaryZh": "约旦民事登记与护照部门升级智能身份证技术规格，现有有效证件仍可使用，新卡逐步签发；无强制换证或设备采购公告。",
-        "dateVerified": true,
-        "analysis": {
-          "sector": "政务与监管",
-          "facts": "约旦民事登记与护照部门升级智能身份证技术规格，现有有效证件仍可使用，新卡逐步签发；无强制换证或设备采购公告。",
-          "impact": "身份服务安全与兼容性值得跟踪，但逐步发行不能直接折算为新增批量订单。",
-          "outlook": "若后续明确新的身份验证技术要求或采购范围，再评估相关系统。",
-          "watch": "核实实施规范、签发计划及公开采购文件。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "focusCategory": "ICT与行业"
-      },
-      {
-        "date": "2026-12-21",
-        "country": "IQ",
-        "source": "伊拉克通信部（NINA 转述）",
-        "url": "https://ninanews.com/website/News/Details?key=1332520",
-        "originalTitle": "وزير الاتصالات يطلق خدمة تفعيل نقاط تبادل الانترنت الـ(IXP)",
-        "title": "伊拉克通信部启用互联网交换点相关服务，推动境内流量本地化",
-        "kind": "新闻",
-        "analysis": {
-          "sector": "运营商与网络",
-          "facts": "通信部长12月21日宣布启用IXP相关服务，拟促进国内交换及本地容量利用。既有巴格达IRAQ-IXP早在2024年2月运行；11月20日另有巴格达、伊斯坦布尔、法兰克福互联合作协议，本次公告未说明与该协议实施的关系。",
-          "impact": "接入网络与实测流量的增长才是互联扩容的依据。ISOC 12月据PeeringDB登记35个网络编号及1373 Gbps总端口容量，不是实测流量或35家独立企业。",
-          "outlook": "若新增本地互联及内容接入产生实际容量需求，再分析承载、互联及托管方案，不能等同于数据驻留、算力部署或采购。",
-          "watch": "核对新增ASN、DE-CIX实测交换流量及通信部具体实施与采购文件。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "summaryZh": "通信部长12月21日宣布启用IXP相关服务，拟促进国内交换及本地容量利用。既有巴格达IRAQ-IXP早在2024年2月运行；11月20日另有巴格达、伊斯坦布尔、法兰克福互联合作协议，本次公告未说明与该协议实施的关系。",
-        "supportingSources": [
-          {
-            "source": "DE-CIX首次上线",
-            "url": "https://www.de-cix.net/en/about-de-cix/media/press-releases/first-internet-exchange-in-iraq-iraq-ixp-powered-by-de-cix-is-now-live"
-          },
-          {
-            "source": "11月互联协议",
-            "url": "https://ninanews.com/website/News/Details?Key=1326569"
-          },
-          {
-            "source": "ISOC容量与网络登记",
-            "url": "https://pulse.internetsociety.org/en/ixp-tracker/ixp/1313/"
-          },
-          {
-            "source": "DE-CIX实测流量",
-            "url": "https://www.de-cix.net/en/locations/baghdad/statistics"
-          }
-        ],
-        "dateVerified": true,
-        "focusCategory": "运营商"
-      },
-      {
-        "date": "2026-12-24",
-        "country": "LB",
-        "url": "https://www.ppa.gov.lb/ar/tenders/details/13948/awards",
-        "source": "黎巴嫩公共采购管理局 PPA",
-        "originalTitle": "Ogero LTE, DWDM, Submarine & IMS Cloud EPC Huawei maintenance support",
-        "title": "Ogero 暂定选择BMB smart维护现有华为通信网络组件",
-        "kind": "官方披露",
-        "summaryZh": "12月24日PPA公布直接采购暂定结果，BMB smart获选维护Ogero既有华为LTE、DWDM、海缆及IMS Cloud EPC，26026合同草案未税152.5万美元、含税169.275万美元，等待期至2027年1月12日，尚无双方签署记录。",
-        "dateVerified": true,
-        "analysis": {
-          "sector": "运营商与网络",
-          "facts": "12月24日PPA公布直接采购暂定结果，BMB smart获选维护Ogero既有华为LTE、DWDM、海缆及IMS Cloud EPC，26026合同草案未税152.5万美元、含税169.275万美元，等待期至2027年1月12日，尚无双方签署记录。",
-          "impact": "既有设备维保及服务连续性，反映Ogero存量网络，不是新增设备订单、华为直接收入或开放招标。",
-          "outlook": "后续以正式签署、实际服务验收及另行发布的网络更新计划为准。",
-          "watch": "核对合同26026正式签署和单独升级采购，不重复计入新设备机会。",
-          "basis": "来源正文",
-          "origin": "编辑核验研判",
-          "confidence": "待后续验证"
-        },
-        "supportingSources": [
-          {
-            "source": "未签合同草案第2页",
-            "url": "https://pe.ppa.gov.lb/storage/tenders/files/CvJ55W1NoU5gcmUF71JdTUh6MRrJK1dxsZGx-1798110150.pdf#page=2"
-          }
-        ],
-        "focusCategory": "友商"
       }
     ]
   },
@@ -10108,11 +10019,11 @@
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "country": "JO",
       "source": "Forbes Middle East",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0xGNTNNQWtubTVKTUE2MDVKSDhEQjU4X3ZYOUlGVVZEemVRZnFrRHBEeHpTSTRZMEhnU19xZnhyOXAxQTNjVnhsYXVVOVl5bTI3VzhFVkZWLVA4bVZQc3ozTDVWazc3blBuVzhIZTQzV0xYa0JYMmdOVzl4T0szc2lwWDBTT0ZqVDU3NWFTeVVlUVpGd3JQVkFWZzRFUFJaS0hES3NlUi05THc4NmhKdGk2QQ?oc=5",
-      "originalTitle": "Saudi Telecom Agrees To Buy Jordan’s Umniah In $575M Deal - Forbes Middle East",
+      "originalTitle": "Saudi's stc To Acquire 96% of Jordan’s Umniah For $575M - Forbes Middle East",
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     },
     {
@@ -10201,6 +10112,110 @@
       "source": "TRT World",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GbVZYM243dFJYRTBDWkpuT3JsSjhlQkd0WXFYdzd0aUhzdTk2UHJVNHRWeWdTWXZCZXZjdlNtQk04M0tEMWd1X0hfMmpsMUxjLXJyeFMzU3c?oc=5",
       "originalTitle": "Bangladesh banks suspend digital services amid cyberattacks, theft of customer funds - TRT World",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "JO",
+      "source": "SatellitePro ME",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1pBYlAzVTlJdXVkZnlhMzc5U3JTSnhKS1d6U3N0clNRUHlMU2pkdWhWb3ZLc3prcldQTXI5QTB6R3FjQXBlVmE5OUxUQ0ozc2NzMjNyVXhEUUlLU09fc1lzSlpCR3JfOGJQcFVaTmNnenUzNjVHQ3BVZFJ0d1l1d0hHeU55Uzk2TFdOMXBzcktBVEU?oc=5",
+      "originalTitle": "STC Group to acquire 96% stake in Jordan’s Umniah for $575m - SatellitePro ME",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "LB",
+      "source": "WTVB",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPclpSSF9icFNhMXVReUM2OTkwYnJDeU1feGhYeGc0M1c3MVNYZVRDa1hITmpFUGlOVjlxZWxVYm1YVjgyQ1dPVS1PdEctM0hRbFNwRVM5anVFaXZUZmc0V3YzeUlvTFpGOXYtZmp4UDNYSVdSR0R1MjBJZ3N2TFZXM2oyUF9wZ3Ba?oc=5",
+      "originalTitle": "Israel’s central bank governor to step down early in March after eight years - WTVB",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "IQ",
+      "source": "CEOWORLD magazine",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSWduNDN5VTVuTTVUdVBTZUt2QXg2SUs5UFhiTHFadG1KbHF2THNabEdLcjZlOThoQUxjME9DT1htVWlzR3JSSDV2ZUpRZzBwX0p0RUtFd0R2bjdHcjJ5Y2lIVEhoMFIyeENBQWpmc09tTFpaUW03UzFEVmhFdGdUb0V5MTBacXZmc1Z2ZVpZbmNJcVQ0VUNWQ20zeHdoNm5uSlNnX0tn?oc=5",
+      "originalTitle": "Iraq’s Foreign Reserves Rise to IQD 111.42 Trillion as Investments Gain. - CEOWORLD magazine",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "Zawya",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcFY3SkJBTUpsU3JfU1hwTEduMmdOTW1ucDAyZF9DckRQd1YyU3RnblFodS01UUU0X2hYSmFwc2xLZ1JIenRKeHJNcGl5b1c1QWNzN1lETm9YV09iRVBKYVJUS0QzN1o3cUtQZVhvM0dfM0RwZDlSWjUwR2lZandHdGdTbU94QmdrMWRzSUNxU3cyMWsxVlByZ3ItcnZORUc1bkxKSHJNSTNRaXd2aENYelpaM1NMOHJUME02N3R5Q2lLSDZ4b1pvb0xaSjZ0VDY4N2RHbjFWWWxFbVU5Y1hueHRzOVZXSkVhUTZHeHAySy05NHN6cFFVNUxldEdORGhQUVE?oc=5",
+      "originalTitle": "Stc group expands its regional operations through the acquisition of Jordan’s Umniah Telecommunications Company - Zawya",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "Arageek",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRU9ETmZadlZ3a0dtNXZXZ3ByWHBqWFB6OXBpSGxzUmFwbEE3dmJBZkozM1hHLTZsWjJpVEpoMDZfaXl3djlMV19sVng2dkZ5aXpuUkd5bWJZNXFVa1NLRzE3ZUl3ejkxeGUzWUhHemI3QVdyVEtQejExemJtSlM1X1hoYzRDczdaTFlRMmpDTzNSVE1xMnc?oc=5",
+      "originalTitle": "stc Group Agrees to Buy 96% of Jordan’s Umniah From Beyon for $575M - Arageek",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "Ammon News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzZmJ5Um9QRjBCc1Z5QXNaamw1cjBTWmowTURkUWprOE5tZDAzTVB6MW41OUhSQWppNGJkUUc3aDI4OFU1SXcwdUtGc2pKR2M?oc=5",
+      "originalTitle": "Central Bank announces expanded overseas access to banking, financial apps starting Jan. 10 - Ammon News",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUGRFaDljNTdRTHRLNGV5aDNTd0pMQnhRR293dDhjYmtpMWd0U19Fcko5cTNEenJDZzMzV2l5YV9zS1hXLWNtOTJkZTNZRGFpRDVoLTdEU29ndENsYV82RkswZE1pYnRpc2dqSk5GS1pQX0hGdmhvQTlPSkdZV1R4M0xjcTB6ZHFWQUJkdzhua3pUUGlZZFdXcU9DYUNycFg1YVAwWnVRa3dnR0k2MWR0QmFveTBaMHRUMTNKRHRPa1dTQUlscXhuMA?oc=5",
+      "originalTitle": "Cabinet Reappoints Adel Al-Sharkas as Central Bank Governor for Second Five-Year Term - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qcjlPcUdubWlxTzB2eUNLeW9UUFdqNV8zUTBNSTRRSmlkNUdXV1FidHpxV1VzbGZCSjhrUUJHSmdoQmRfS2pFYmJn?oc=5",
+      "originalTitle": "stc Expands Regional Operations Through Acquisition of Jordan’s Umniah Telecommunications Company - وكالة الأنباء السعودية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTTFQVEVHNFZxc1ZHb1VxYVhETzI0SlpLYl90WV9ObWpJY3MwNkFuUXVhTThqWW1BTy02akpUTEtYRzdzY29LZV82N2p6SjhXRmlyVXZxaWRCS1hhNF9BdGU3YUJveUtHdnV6aWdqMmxQUlJ0YkVIdHNlNmhSR1VjRVFYcEJCb005Si0tU2pVam1iWmVDcW9sbjUzLTFVQ00xeTRSU2R4MXJ5bUNLYUdGczVJaTlkWjg0ZVBzdDd6ZTNzZU12UTQ1MmNn?oc=5",
+      "originalTitle": "15 Digital Economy, Cybersecurity and Communications Achievements Recorded in August - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVRaemdUMjdDR01xMWNObjJ1RzBRbUJZSnZmek52dUFia0tJeV9uYVlFSWhneFVxaGRHYjYyRGdWcm04NnB6b2ozZWxhVEx0U00ybGFWNHNjRUIzczR4eXZuaUhaTnZBTERReG05VU53RTVZdkYwenNNM1FDV0xVc0xOUmlxY2t1TW9DLV9LdmhSVkMxMTdIWXZQaFlGUjZDMXgtS3JhZWNCVnhNT1d4Q3VBNW5ZcV92QWhpR2hQYy13RkVw?oc=5",
+      "originalTitle": "Orange Jordan Organizes Three Networking Meetups to Support Startups Across Kingdom - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "Philstar.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWJUV0lrSGdNMVJLTFFjaFl6YmVldExEWDgzLTN3aHh3RGFHLUJyZVR2S0NkQ092M19RQTVWN1FwUF9IcXF3eXk1NXpNQlluREt3Q2dtdkpDMWZJa3I2S0JPN3pEX2NWYUo0WW54NHg2bEoyeXlMNDJUcnkzZGtwNWJiZGlQR1JYV19yQ0dqS0hEZ1Z0d2fSAZwBQVVfeXFMT1VGa2N5MFh1aGdrWjBoVy0wX3NvZ0dYWGJadFFaakt0bkd5X0oyc191ODItOVRGRWVRTjlBd0NsWEZldFU3a3IwNlBNNjFFM0NiTFVzc2Q2VXJLX1psMXIxQnkxTlVNV3ZKdnQ5MTdja0hPaWxsOGptVktGaFJBWlhFYS04ODFwTDQ3SGlJY0d1VjBKa1ZTNkp4eGE1?oc=5",
+      "originalTitle": "Tropang 5G brace for Road Warriors fightback - Philstar.com",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-26",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORUNRT1hjSnBObDQxb0N0aXZ3Q1gwUlRvdllLYWs1QUlpQnE0d1ZRM1VtMjM2QU0xdVVDMTdlbncwYkowOGV0akM5VG9PVThOYkFKWEhMajRRUFByM3dFVVNyUWxvV1ZfQUxJN0prMWhhR2tMSGIxUG8wMWNkMGMxalZhdkZWTmR0SWZnRWtJRTdVQk1EeHg3ZW96WUNicG11RVlMekZTNXVBRkNMMWJDOHFlYkk5Y0Rn?oc=5",
+      "originalTitle": "AI, Cybersecurity Take Center Stage at Chemical Process Safety Forum - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-22",
+      "country": "IQ",
+      "source": "United Nations Development Programme",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOHJGTXdTYXhkc0VVTG9Kd3FaNFZvYk9adU93ODVOUVZpSGJFOW1vcmtxTFA1MkpKUDBNUmRLd05DeDU4c2laSU5EYS1uemhlMkZLb2xjN0p3b2UzQzF3TkhnSU9acllrcU1VQktudmRVTjZwamgtT3B4aWtUQWJjY3dGeHl0RXlVVDJ0ZmlHRE4wVk1uR3FwWEprQnVqZnZ4Z3d3Vk04Mk9rdUNtcUFNdnEwNE1qNE9YMWFaSkxKcUtZZFltZFNqRzc2TQ?oc=5",
+      "originalTitle": "Advancing human development in Libya through digital transformation and sustainability - United Nations Development Programme",
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     }
   ]
