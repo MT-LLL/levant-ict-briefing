@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T17:05:08+03:00",
+  "updatedAt": "2026-12-28T18:55:33+03:00",
   "days": {
     "2026-12-28": {
       "items": [
@@ -80,6 +80,52 @@
           "title": "",
           "kind": "官方披露",
           "dateVerified": true
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333828",
+          "originalTitle": "وزارة النفط تنظم ورشة تخصصية لإدارة المخاطر والفرص وتعزيز كفاءة الأداء المؤسسي",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-28",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网",
+          "url": "https://pcm.gov.lb/news/45423/",
+          "originalTitle": "الرئيس سلام يترأس الاجتماع الوزاري الدوري",
+          "title": "",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-28",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网",
+          "url": "https://pcm.gov.lb/news/45427/",
+          "originalTitle": "الرئيس سلام يستقبل النائب الدكتور اسامة سعد",
+          "title": "",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-28",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网",
+          "url": "https://pcm.gov.lb/news/45430/",
+          "originalTitle": "الرئيس سلام يستقبل سفير لبنان لدى فرنسا ربيع الشاعر",
+          "title": "",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-28",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网",
+          "url": "https://pcm.gov.lb/news/45432/",
+          "originalTitle": "الرئيس سلام يستقبل النائب فيصل كرامي",
+          "title": "",
+          "kind": "官方披露"
         }
       ],
       "quarantinedCount": 2,
@@ -269,7 +315,17 @@
           "title": "巴士拉工程师工会：在鲁迈拉油田解雇Kent公司350多名工程师是不可接受的",
           "kind": "官方披露",
           "dateVerified": true,
-          "summaryZh": "巴士拉工程师工会主席艾哈迈德·贾米勒·马利基强烈反对Kent公司在鲁迈拉油田解雇350多名工程师，称此举严重打击当地家庭。他要求石油部、巴士拉石油公司、油田运营方及地方政府紧急介入、叫停决定并保障工程师合法权益，表示工会将诉诸法律途径维权。"
+          "summaryZh": "巴士拉工程师工会主席艾哈迈德·贾米勒·马利基强烈反对Kent公司在鲁迈拉油田解雇350多名工程师，称此举严重打击当地家庭。他要求石油部、巴士拉石油公司、油田运营方及地方政府紧急介入、叫停决定并保障工程师合法权益，表示工会将诉诸法律途径维权。",
+          "analysis": {
+            "sector": "行业数字化",
+            "facts": "巴士拉工程师工会称Kent公司在鲁迈拉油田解雇350多名工程师，工会反对并要求石油部、巴士拉石油公司及运营方紧急介入叫停，称将诉诸法律途径。",
+            "impact": "伊拉克最大油田服务商大规模裁员，反映上游油服成本收缩压力；若属实且扩散，能源行业数字化预算与项目节奏可能趋紧，我们在油气ICT方案的报价与付款条件需评估客户现金流风险。",
+            "outlook": "若石油部或运营方介入后裁员规模缩减，影响或限于个案；若成本压缩延续至明年，鲁迈拉油田数字化投入可能延后，但目前无任何官方确认或预算变动信息。",
+            "watch": "跟踪石油部与巴士拉石油公司是否正式回应、Kent及油田运营方后续人员调整公告、鲁迈拉产量与投资计划及新一期油服招标节奏。",
+            "basis": "来源正文",
+            "origin": "AI研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-27",
@@ -290,7 +346,17 @@
           "title": "巴士拉投资局主席与中国总领事探讨中国企业进入工业领域事宜",
           "kind": "官方披露",
           "dateVerified": true,
-          "summaryZh": "巴士拉投资局主席阿拉·阿卜杜勒·侯赛因·萨勒曼与中国驻巴士拉总领事举行会谈，探讨中国企业进入该省工业领域投资。萨勒曼称工业将是明年重点，欢迎总领馆正式推荐的中国企业。中方表示巴士拉投资与基建发展显著，中国经济增长约5%，期待实现共同发展。"
+          "summaryZh": "巴士拉投资局主席阿拉·阿卜杜勒·侯赛因·萨勒曼与中国驻巴士拉总领事举行会谈，探讨中国企业进入该省工业领域投资。萨勒曼称工业将是明年重点，欢迎总领馆正式推荐的中国企业。中方表示巴士拉投资与基建发展显著，中国经济增长约5%，期待实现共同发展。",
+          "analysis": {
+            "sector": "宏观与营商",
+            "facts": "巴士拉投资局主席与中国驻巴士拉总领事会谈，探讨中国企业进入该省工业领域投资；伊方称工业将是明年重点，欢迎经总领馆正式推荐的中国企业。",
+            "impact": "巴士拉将工业列为明年重点并主动对接中企，为中资参与当地工业投资打开官方通道；若工业园或制造项目落地，园区网络、工业互联等ICT配套需求可能随之产生，但目前仅为会谈意向。",
+            "outlook": "若明年巴士拉出台具体工业招商清单或授予投资许可，中资产业链进入将带动配套ICT机会；若无后续项目文件，本次会谈不构成实际商机。",
+            "watch": "跟踪巴士拉投资局发布的工业投资项目清单与许可公告、后续中伊官方互访或签约、总领馆推荐企业名单及首批落地项目。",
+            "basis": "来源正文",
+            "origin": "AI研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-27",
@@ -308,7 +374,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333618",
           "originalTitle": "الزيدي يرأس اجتماعاً لمتابعة مبادرات وطن ومليون أرض زراعية والطاقة الشمسية وخطط زيادة إنتاج النفط والغاز",
-          "title": "",
+          "title": "扎伊迪主持会议，跟进“祖国”倡议、百万亩农地、太阳能及油气增产计划",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -338,11 +404,12 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45386/",
           "originalTitle": "الرئيس سلام يتصل بنظيره الأردني الدكتور جعفر حسّان",
-          "title": "",
-          "kind": "官方披露"
+          "title": "萨拉姆总理致电约旦首相亲王贾法尔·哈桑",
+          "kind": "官方披露",
+          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆致电约旦首相贾法尔·哈桑，感谢其迅速回应其提议，即研究开通安曼与黎巴嫩库莱阿特勒内·穆阿瓦德机场之间航班的可能性，并已指示约旦皇家航空公司于清晨派出一架飞机（原文截断）。"
         }
       ],
-      "quarantinedCount": 17,
+      "quarantinedCount": 19,
       "checkedAt": "2026-12-27T11:42:05+00:00",
       "metrics": [
         {
@@ -646,7 +713,17 @@
               "source": "民防部门声明（Alssaa转述）",
               "url": "https://alssaa.com/post/show/75434-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D8%AE%D9%85%D8%AF-%D8%AD%D8%B1%D9%8A%D9%82%D8%A7-%D9%83%D8%A7%D8%AF-%D9%8A%D9%85%D8%AA%D8%AF-%D8%A5%D9%84%D9%89-%D8%A3%D9%86%D8%A7%D8%A8%D9%8A%D8%A8-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D9%81%D9%8A-%D8%A8%D9%8A%D8%AC%D9%8A"
             }
-          ]
+          ],
+          "analysis": {
+            "sector": "数字能源与基础设施",
+            "facts": "拜伊吉炼油厂附近发生火情并已扑灭，民防称火起于油废料池，石油部称发生于管线维护期间，未报告人员伤亡或设备损坏；起火点表述不一，原油运输或出口是否中断未获核实。",
+            "impact": "按官方口径本次事件无设备损坏、无供应中断，对油气行业ICT需求无直接信号；仅提示伊拉克核心能源设施现场安全与监控仍是行业数字化议题，但本次事件不构成需求证据。",
+            "outlook": "若后续官方损害评估或运营通报修正‘无损坏’结论，才可能涉及炼厂监测或应急通信话题；目前无任何待落实的ICT关联事项，维持观察即可。",
+            "watch": "跟踪石油部及民防后续正式通报，核实起火点与管线、出口作业是否受影响的官方结论。",
+            "basis": "来源正文",
+            "origin": "AI研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-26",
@@ -829,7 +906,7 @@
       "newsCollectedAt": "2026-12-26T18:02:32.736644+00:00",
       "newsSourcesOk": 26,
       "newsSourcesTotal": 27,
-      "quarantinedCount": 4
+      "quarantinedCount": 5
     },
     "2026-12-25": {
       "items": [
@@ -1695,9 +1772,10 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1332582",
           "originalTitle": "رئيس خلية الإعلام الأمني : تعرض ناقلة نفط في ميناء البصرة لاستهداف من مقذوف مجهول",
-          "title": "",
+          "title": "安全媒体小组负责人：巴士拉港一艘油轮遭不明抛射物袭击",
           "kind": "官方披露",
-          "dateVerified": true
+          "dateVerified": true,
+          "summaryZh": "伊拉克安全媒体小组负责人萨阿德·马安中将周二证实，巴士拉港一艘油轮遭到不明来源的抛射物袭击。"
         },
         {
           "date": "2026-12-22",
@@ -2128,7 +2206,17 @@
           "url": "https://moc.gov.iq/news/ozyr-alatsalat-ybhth-maa-alsfyr-alrosy-taazyz-altaaaon-oalshrak-fy?lang=en",
           "originalTitle": "The Minister of Communications discusses with the Russian Ambassador the enhancement of cooperation and partnership in the fields of communications and information technology",
           "title": "通信部长与俄罗斯大使讨论加强通信和信息技术领域的合作与伙伴关系",
-          "kind": "官方披露"
+          "kind": "官方披露",
+          "analysis": {
+            "sector": "政务与监管",
+            "facts": "伊拉克通信部长穆斯塔法德·萨纳德会见俄罗斯驻伊大使，双方讨论加强通信与信息技术领域双边关系、发展伙伴关系及交流经验；新闻未提及具体协议、项目或金额。",
+            "impact": "显示伊拉克在ICT领域保持多元伙伴接触，俄罗斯介入方向（如网络安全、政务系统）与现有中资参与领域存在重叠；但目前仅为会谈表态，对华为在伊业务无已确认的实际影响。",
+            "outlook": "若后续升级为备忘录、工作组或具体项目，可能在政务数字化或安全标准上引入俄方案，影响竞争格局；若无正式文件落地，则停留在外交层面，影响有限。",
+            "watch": "跟踪通信部官网是否发布谅解备忘录、合作协议或联合项目公告，以及俄罗斯企业在伊招标中的实际出现。",
+            "basis": "来源正文",
+            "origin": "AI研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-21",
@@ -10216,6 +10304,30 @@
       "source": "United Nations Development Programme",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOHJGTXdTYXhkc0VVTG9Kd3FaNFZvYk9adU93ODVOUVZpSGJFOW1vcmtxTFA1MkpKUDBNUmRLd05DeDU4c2laSU5EYS1uemhlMkZLb2xjN0p3b2UzQzF3TkhnSU9acllrcU1VQktudmRVTjZwamgtT3B4aWtUQWJjY3dGeHl0RXlVVDJ0ZmlHRE4wVk1uR3FwWEprQnVqZnZ4Z3d3Vk04Mk9rdUNtcUFNdnEwNE1qNE9YMWFaSkxKcUtZZFltZFNqRzc2TQ?oc=5",
       "originalTitle": "Advancing human development in Libya through digital transformation and sustainability - United Nations Development Programme",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1NUYzFfQjdEbjZfZERnaFhQLUgyZVlsV1lveVZINjJzR2R6bXc4Q1FVbkEzNXB0cUkxcVdDTFBqUFNmcjd6UktBWVVXcW9HSzB2VDJfcWlTcG9fQ3RKakVrTjhPTDhyclJjZEdkdjRGeXh3OTNUV1FCNVY4TTJBa3Y4U2twWEh5MzFiN1hvNnVpNDNJOU5TSmFKQ1c2TnBkRHJ4bWI3aWp4RWNONWR0aVp0YzZteVp5VW1VT3F3?oc=5",
+      "originalTitle": "Jordan outlines 'proactive' postal regulation model at Arab Postal Forum 2026 - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUmNHOE9ua1hYd0lsVGt0dFNtWk1QYUlxR2w3ZWxuVmk0a3IzVVRGcHZUeHItOW9rUFZZWjhpQTNuYnczaW80X0dwMUZzYW50YkR0Vlh6Rk03Y2RuQzFIczZhbDhKVzA1Q3BTa3lGc01rQVBoUkwzMXVnUkxrUlVGRmkzTGtXXzBScEVYaGwyMEtydW11Y3NUYUM3SzAzOXdtcWs2bA?oc=5",
+      "originalTitle": "Senate Reviews Finance Committee Report on 2027 Budget, 19 Recommendations - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-26",
+      "country": "JO",
+      "source": "Jordan News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVVN1MnZFVnFhNWx6TmVTdWNGV0NROFNiWWRydGdrYm1CUFVyLS1odlFGODlhMzZIUFhCaG9jRDNkekdIby1nVlloQjN2dFJCNGYyUVVfNDBuOFRTcGw5X3lvME9fcGdYWDBhVTljWm16Z19IRXRKTGtOUFNJbHdqNjJoMTVOQVNxaUtXYkk2RWtOaWtkZk5ZNFgyOUxOR19zT1BHdGgtWDRIUEtLRmEyZ1lENDgxTk1sMmVwQlptV3FzazduRVQxRGdDQndXdGs?oc=5",
+      "originalTitle": "Jordan’s Economy Maintains Growth and Positive Momentum in 2026 Despite Challenges - Jordan News",
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     }
   ]
