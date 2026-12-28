@@ -74,15 +74,20 @@ def event_rows(rows):
         result.append(winner)
     return result
 
+def normalize_role_title(row):
+    # Arabic "al-ra'is" can refer to the cabinet head. Only fix the
+    # verified Lebanese cabinet-source mistranslation; Aoun remains president.
+    if host(row)=="pcm.gov.lb" and "萨拉姆总统" in row.get("title",""):
+        return {**row,"title":row["title"].replace("萨拉姆总统","萨拉姆总理")}
+    return row
+
 def sanitize(rows,as_of):
     good=[];quarantine=[]
     for r in rows:
         why=reason(r)
         if why:quarantine.append({**{k:r.get(k) for k in ("date","country","source","url","originalTitle")},"reason":why})
         else:
-            # Site source identifies prime minister, not head of state.
-            if host(r)=="pcm.gov.lb" and "萨拉姆总统" in r.get("title",""):
-                r={**r,"title":r["title"].replace("萨拉姆总统","萨拉姆总理")}
+            r=normalize_role_title(r)
             if r.get("date","")>=START and r.get("analysis",{}).get("basis")=="标题":r={k:v for k,v in r.items() if k!="analysis"}
             good.append(r)
     old=[r for r in good if r["date"]<START];new=[r for r in good if r["date"]>=START]

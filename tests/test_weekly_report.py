@@ -232,3 +232,19 @@ class NewsQualityTests(unittest.TestCase):
         from news_quality import sanitize
         a={**row("2026-12-23","萨拉姆总统呼吁召开紧急会议"),"country":"LB","url":"https://pcm.gov.lb/news/45284/","analysis":{"basis":"标题"}}
         good,bad=sanitize([a],date(2026,12,26));self.assertEqual(good[0]["title"],"萨拉姆总理呼吁召开紧急会议");self.assertNotIn("analysis",good[0])
+
+    def test_fresh_pcm_translation_is_corrected_before_ledger_archive_and_email(self):
+        from types import SimpleNamespace
+        day="2026-12-27"
+        raw={**row(day,""),"country":"LB","url":"https://pcm.gov.lb/news/45373/",
+             "originalTitle":"الرئيس سلام والرئيس عون يدينان قطع الطرق","dateVerified":True}
+        fake=SimpleNamespace(valid=w.is_zh,request_batch=lambda *args:{
+            raw["originalTitle"]:"萨拉姆总统和奥恩总统谴责道路封锁"})
+        with tempfile.TemporaryDirectory() as t,patch.object(w,"LEDGER",Path(t)/"ledger.json"),patch.object(w,"candidates",return_value={raw["url"]:raw}),patch.object(w,"localizer",return_value=fake),patch.object(w,"enrich"),patch.object(w,"translate_source_summaries"),patch.object(w,"observed_metrics"),patch.dict("os.environ",{"LLM_API_KEY":"fake","LLM_BASE_URL":"https://api.moonshot.cn/v1"}):
+            ledger=w.update_daily(date(2026,12,28),record_snapshot=False)
+        title=ledger["days"][day]["items"][0]["title"]
+        self.assertEqual(title,"萨拉姆总理和奥恩总统谴责道路封锁")
+        rep=w.make_report(ledger,date(2026,12,28))
+        for rendered in (w.render(rep),mail.build_email_html(rep["issue"],"https://example.org/report",False,rep)):
+            self.assertIn(title,rendered)
+            self.assertNotIn("萨拉姆总统",rendered)

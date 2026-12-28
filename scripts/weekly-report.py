@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 from editorial_analysis import reject, enrich, normalize, translate_source_summaries
 from weekly_focus import current_focus, ranked, relevant
-from news_quality import reason, sanitize, event_rows, START
+from news_quality import reason, sanitize, event_rows, normalize_role_title, START
 
 ROOT = Path(__file__).resolve().parents[1]
 BAGHDAD = ZoneInfo("Asia/Baghdad")
@@ -180,6 +180,8 @@ def update_daily(as_of,offline=False,record_snapshot=True):
     quarantine.update({r["url"]:r for r in removed})
     for r in cleaned:quarantine.pop(r["url"],None)
     translate(cleaned,offline,as_of,final_week=not record_snapshot)
+    # Fresh translations must pass the same narrow role correction as retained titles.
+    cleaned=[normalize_role_title(r) for r in cleaned]
     cleaned=event_rows([r for r in cleaned if r["date"]>=START]) + [r for r in cleaned if r["date"]<START]
     for v in days.values():v["items"]=[]
     for r in cleaned:
