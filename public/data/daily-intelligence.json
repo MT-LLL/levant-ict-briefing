@@ -1,7 +1,237 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T18:55:33+03:00",
+  "updatedAt": "2026-12-29T16:28:45+03:00",
   "days": {
+    "2026-12-29": {
+      "items": [
+        {
+          "date": "2026-12-29",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3440",
+          "originalTitle": "البنك المركزي العراقي يحتفي بموظفيه المميزين",
+          "title": "伊拉克中央银行表彰其优秀员工",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "IQ",
+          "source": "伊拉克中央银行 CBI",
+          "url": "https://cbi.iq/news/view/3441",
+          "originalTitle": "محافظ البنك المركزي العراقي يترأس اجتماع متابعة الاستراتيجية الوطنية للشمول المالي (2025 - 2029)",
+          "title": "伊拉克中央银行行长主持国家金融包容战略（2025-2029）跟进会议",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41511",
+          "originalTitle": "الجهاز المركزي للتقييس والسيطرة النوعية يكشف معملاً مخالفاً لإنتاج زيوت السيارات في الديوانية",
+          "title": "中央标准化和质量控制局在迪瓦尼耶发现一家违规生产汽车机油的工厂",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41522",
+          "originalTitle": "الجهاز المركزي للتقييس والسيطرة النوعية يضبط آلاف العبوات والملصقات المقلّدة",
+          "title": "中央标准化和质量控制局查获数千个假冒包装和标签",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "IQ",
+          "source": "伊拉克规划部",
+          "url": "https://mop.gov.iq/archives/41524",
+          "originalTitle": "الجهاز المركزي للتقييس يكشف مخالفات في معامل إنتاج الدبس ومحال الذهب في بابل",
+          "title": "中央标准化局揭露巴比伦省糖浆生产厂和金店的违规行为",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333946",
+          "originalTitle": "العدل: ماضون في تنفيذ مشروع التحول الرقمي وتبسيط الإجراءات",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-29",
+          "country": "JO",
+          "source": "约旦通讯社 Petra",
+          "url": "https://www.petra.gov.jo/en/news/digital-transformation-accelerates-in-2026-as-90-of-government-services-go-digital",
+          "originalTitle": "Digital Transformation Accelerates in 2026 as 90% of Government Services Go Digital",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-29",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网",
+          "url": "https://pcm.gov.lb/news/45465/",
+          "originalTitle": "الرئيس سلام يستقبل وفدا من البقاع الغربي وراشيا",
+          "title": "",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "IQ",
+          "source": "@moheiq",
+          "url": "https://t.me/moheiq/15045",
+          "originalTitle": "مجلس الوزراء يقرر تعطيل الدوام الرسمي ليومي الأحد والاثنين من الأسبوع المقبل الموافقين 3 و 4 كانون الثاني 2027 بمناسبة إ",
+          "title": "",
+          "kind": "社媒"
+        }
+      ],
+      "quarantinedCount": 5,
+      "checkedAt": "2026-12-29T13:27:49+00:00",
+      "metrics": [
+        {
+          "label": "布伦特",
+          "date": "2026-12-22",
+          "value": 93.05,
+          "unit": "美元/桶",
+          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
+          "status": "verified"
+        },
+        {
+          "label": "亨利港天然气",
+          "date": "2026-12-22",
+          "value": 2.7,
+          "unit": "美元/MMBtu",
+          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
+          "status": "verified"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-29",
+          "value": 89500.0,
+          "unit": "每1美元兑本币",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "verified"
+        },
+        {
+          "label": "JOD/USD",
+          "date": "2026-12-29",
+          "value": 0.709,
+          "unit": "每1美元兑本币",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "verified"
+        },
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-27",
+          "value": 1520.0,
+          "unit": "每1美元兑本币",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
+          "status": "verified"
+        },
+        {
+          "label": "CNY/USD",
+          "date": "2026-12-28",
+          "value": 6.683057,
+          "unit": "每1美元兑本币",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "status": "verified"
+        }
+      ],
+      "checks": [
+        {
+          "label": "profile",
+          "status": "ok",
+          "note": "世界银行 16/16 项指标成功检查；每项保留观测年份，本土策略研判按原核验日期。"
+        },
+        {
+          "label": "macro-markets",
+          "status": "ok",
+          "note": "油气及汇率 6/6 个官方系列有效，未核实源使用保留值。"
+        },
+        {
+          "label": "ports",
+          "status": "unavailable",
+          "note": "本轮采集未完成，保留已发布资料。"
+        },
+        {
+          "label": "hormuz",
+          "status": "partial",
+          "note": "霍尔木兹船舶通行与航运公告独立采集；部分来源异常时保留原观测期。"
+        },
+        {
+          "label": "freight",
+          "status": "partial",
+          "note": "运价 1/2 个官方发布入口已检查，不复制授权点位。"
+        },
+        {
+          "label": "operator-financials",
+          "status": "partial",
+          "note": "运营商 2/5 个已接入披露目录正常，原财报期间不变。"
+        },
+        {
+          "label": "insights",
+          "status": "ok",
+          "note": "已完成本轮清单检查。"
+        },
+        {
+          "label": "people",
+          "status": "partial",
+          "note": "职务官方依据 10/17 可读；任免与在任日期仍以人工核验为准。"
+        },
+        {
+          "label": "sources",
+          "status": "partial",
+          "note": "账号归属本轮复证 31/47；Telegram 公开预览 7/7 可采集；其它平台仅列入口。"
+        },
+        {
+          "label": "customers",
+          "status": "partial",
+          "note": "官方信源 5/9 正常；67/68 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "competitors",
+          "status": "partial",
+          "note": "官方信源 1/6 正常；94/94 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "compliance",
+          "status": "partial",
+          "note": "官方信源 4/8 正常；36/36 条已有中文，已归类内容同步到子模块。"
+        }
+      ],
+      "newsCollectedAt": "2026-12-29T13:28:02.854749+00:00",
+      "newsSourcesOk": 25,
+      "newsSourcesTotal": 27,
+      "observations": [
+        {
+          "label": "JOD/USD 低值",
+          "date": "2026-12-29",
+          "value": 708,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "JOD/USD 高值",
+          "date": "2026-12-29",
+          "value": 710,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-29",
+          "value": 89500.0,
+          "unit": "",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "官方历史观测"
+        }
+      ]
+    },
     "2026-12-28": {
       "items": [
         {
@@ -93,6 +323,26 @@
         },
         {
           "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333887",
+          "originalTitle": "وزير الخارجية يتلقى اتصالاً هاتفياً من الأمين العام لمنظمة التعاون الإسلامي ويؤكد دعم العراق لجهود المنظمة",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-28",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1333894",
+          "originalTitle": "الإطار التنسيقي يبحث تنويع صادرات النفط وملف الانتخابات وسبل الارتقاء بمستوى الخدمات",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-28",
           "country": "LB",
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45423/",
@@ -126,9 +376,18 @@
           "originalTitle": "الرئيس سلام يستقبل النائب فيصل كرامي",
           "title": "",
           "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-28",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网",
+          "url": "https://pcm.gov.lb/news/45445/",
+          "originalTitle": "يهمّ رئاسة مجلس الوزراء أن تؤكّد أنّ رئيس مجلس الوزراء الدكتور نواف سلام لم يُدلِ بأيّ تصريح",
+          "title": "",
+          "kind": "官方披露"
         }
       ],
-      "quarantinedCount": 2,
+      "quarantinedCount": 3,
       "checkedAt": "2026-12-28T14:04:02+00:00",
       "metrics": [
         {
@@ -247,11 +506,35 @@
       "newsSourcesTotal": 27,
       "observations": [
         {
+          "label": "JOD/USD 低值",
+          "date": "2026-12-28",
+          "value": 708,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "JOD/USD 高值",
+          "date": "2026-12-28",
+          "value": 710,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
           "label": "LBP/USD",
           "date": "2026-12-28",
           "value": 89500.0,
           "unit": "",
           "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "CNY/USD（ECB 交叉参考）",
+          "date": "2026-12-28",
+          "value": 6.683057,
+          "unit": "",
+          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
           "status": "官方历史观测"
         }
       ]
@@ -409,7 +692,7 @@
           "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆致电约旦首相贾法尔·哈桑，感谢其迅速回应其提议，即研究开通安曼与黎巴嫩库莱阿特勒内·穆阿瓦德机场之间航班的可能性，并已指示约旦皇家航空公司于清晨派出一架飞机（原文截断）。"
         }
       ],
-      "quarantinedCount": 19,
+      "quarantinedCount": 23,
       "checkedAt": "2026-12-27T11:42:05+00:00",
       "metrics": [
         {
@@ -1715,7 +1998,7 @@
           "status": "官方历史观测"
         }
       ],
-      "quarantinedCount": 16
+      "quarantinedCount": 17
     },
     "2026-12-22": {
       "items": [
@@ -2139,7 +2422,7 @@
           "status": "官方历史观测"
         }
       ],
-      "quarantinedCount": 14
+      "quarantinedCount": 16
     },
     "2026-12-21": {
       "items": [
@@ -3853,6 +4136,22 @@
       ],
       "observations": [
         {
+          "label": "JOD/USD 低值",
+          "date": "2026-12-14",
+          "value": 708,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "JOD/USD 高值",
+          "date": "2026-12-14",
+          "value": 710,
+          "unit": "fils / USD",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
           "label": "布伦特",
           "date": "2026-12-14",
           "value": 84.28,
@@ -3874,22 +4173,6 @@
           "value": 1520.0,
           "unit": "",
           "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "JOD/USD 低值",
-          "date": "2026-12-14",
-          "value": 708,
-          "unit": "fils / USD",
-          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "JOD/USD 高值",
-          "date": "2026-12-14",
-          "value": 710,
-          "unit": "fils / USD",
-          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
           "status": "官方历史观测"
         },
         {
@@ -3952,14 +4235,6 @@
       ],
       "observations": [
         {
-          "label": "IQD/USD",
-          "date": "2026-12-13",
-          "value": 1520.0,
-          "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
-          "status": "官方历史观测"
-        },
-        {
           "label": "JOD/USD 低值",
           "date": "2026-12-13",
           "value": 708,
@@ -3973,6 +4248,14 @@
           "value": 710,
           "unit": "fils / USD",
           "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "官方历史观测"
+        },
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-13",
+          "value": 1520.0,
+          "unit": "",
+          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
           "status": "官方历史观测"
         }
       ],
@@ -4017,6 +4300,15 @@
           "country": "JO",
           "source": "约旦投资部 Invest Jordan",
           "url": "https://invest.jo/en/news/during-french-arab-economic-summit-minister-investment-highlights-investment-partnership",
+          "originalTitle": "During the French-Arab Economic Summit, Minister of Investment Highlights Investment Partnership Opportunities",
+          "title": "约旦投资部长在法国—阿拉伯经济峰会上推介投资合作机会",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-11",
+          "country": "JO",
+          "source": "约旦投资部 Invest Jordan",
+          "url": "https://invest.jo/index.php/en/news/during-french-arab-economic-summit-minister-investment-highlights-investment-partnership",
           "originalTitle": "During the French-Arab Economic Summit, Minister of Investment Highlights Investment Partnership Opportunities",
           "title": "约旦投资部长在法国—阿拉伯经济峰会上推介投资合作机会",
           "kind": "官方披露"
@@ -4572,6 +4864,15 @@
         {
           "date": "2026-12-06",
           "country": "JO",
+          "source": "约旦投资部 Invest Jordan",
+          "url": "https://invest.jo/index.php/en/news/minister-investments-remarks-bureaucracy-were-made-context-highlighting-measures-taken",
+          "originalTitle": "Minister of Investment's Remarks on Bureaucracy Were Made in the Context of Highlighting Measures Taken to Overcome It",
+          "title": "约旦投资部长称，提及官僚作风是为了说明已采取的改进措施",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-06",
+          "country": "JO",
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLVJvd3FNcm9uYl9OS2tQbVRJcVFWcmlWaW1ib1NDZ1ZwWnA4VjE3VzlDc2NfSy1tRFZ0b0V3RU1wanZmeklrcFhxamtDNHR1c1Q5cTdkZnA5dDdyMm40eVRzU0dTeVVJQXR5OG9nZVZLTkFwRDBIbHQ2TVE4RkltX0RtTjVKRW9mS2NQM1g3dWhESzBSVW1TeWRJSDV5c1Naa1VkSnVKdG1yNnhMT3E5SU8zMDNzSXl1ZXhtajBKNGdWaDdxZjNzNFlfSlY1VFE?oc=5",
           "originalTitle": "Telecommunications Regulator Bans Automatic Price Hikes on Renewed Prepaid Mobile Plans - وكالة الانباء الاردنية",
@@ -4839,6 +5140,24 @@
           "originalTitle": "Minister of Investment Inspects New Investments and Expansion Projects at King Hussein Bin Talal Development Area in Mafraq Governorate",
           "title": "约旦投资部长视察迈夫拉克省侯赛因·本·塔拉勒国王开发区的新投资和扩建项目",
           "kind": "官方披露"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "JO",
+          "source": "约旦投资部 Invest Jordan",
+          "url": "https://invest.jo/index.php/en/news/dr-tareq-abu-ghazaleh-investment-across-all-governorates-kingdom-strategic-objective-and-key",
+          "originalTitle": "Dr. Tareq Abu Ghazaleh: Investment Across All Governorates of the Kingdom Is a Strategic Objective and a Key Pillar of Our Approach",
+          "title": "塔里克·阿布·加扎莱：推动全国各省投资是约旦的战略目标和工作重点",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-11-30",
+          "country": "JO",
+          "source": "约旦投资部 Invest Jordan",
+          "url": "https://invest.jo/index.php/en/news/minister-investment-inspects-new-investments-and-expansion-projects-king-hussein-bin-talal",
+          "originalTitle": "Minister of Investment Inspects New Investments and Expansion Projects at King Hussein Bin Talal Development Area in Mafraq Governorate",
+          "title": "约旦投资部长视察迈夫拉克省侯赛因·本·塔拉勒国王开发区的新投资和扩建项目",
+          "kind": "官方披露"
         }
       ],
       "observations": [
@@ -5084,6 +5403,15 @@
           "country": "JO",
           "source": "约旦投资部 Invest Jordan",
           "url": "https://invest.jo/en/node/198",
+          "originalTitle": "Abu Ghazaleh: Banking Sector Is a Key Partner in Enabling Jordanian Companies to Benefit from Syria's Reconstruction Projects",
+          "title": "阿布·加扎莱：银行业是协助约旦企业参与叙利亚重建项目的重要伙伴",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-11-24",
+          "country": "JO",
+          "source": "约旦投资部 Invest Jordan",
+          "url": "https://invest.jo/index.php/en/node/198",
           "originalTitle": "Abu Ghazaleh: Banking Sector Is a Key Partner in Enabling Jordanian Companies to Benefit from Syria's Reconstruction Projects",
           "title": "阿布·加扎莱：银行业是协助约旦企业参与叙利亚重建项目的重要伙伴",
           "kind": "官方披露"
@@ -9571,80 +9899,24 @@
         }
       ],
       "quarantinedCount": 0
-    },
-    "2026-09-29": {
-      "items": [
-        {
-          "date": "2026-09-29",
-          "country": "IQ",
-          "source": "Telecompaper",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzIwRkg2bjZ5NjQ1YTJBSVI2V2FkWWRwMHJiN3JqSmRXSVhmeXRKQnVBcDRXWmo2N2ZocklSNF9UTVZsdEJUX3RlTXJSUnl3SU5ERUs3dmtKMGJ5VERYSnBMampWYnRrM1lKNEk0NldSc1pSY1d3am5DR0xuY1NnTUJqcXRHdFJuQjVIY1lUa3RrSXBfWWV4eXpVcUZ4VktQOUhlVTByUFd1RHJHX2YwZXBnWXFaTUxq?oc=5",
-          "originalTitle": "Korek Telecom says Baghdad court annuls regulator's settlement cancellation - Telecompaper",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-29",
-          "country": "LB",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmZVpYS1piUl83bUtjT3pISkl6Q1BEZFloTTV4cHR2Zm9yVEwwN0Uta1hVTHFfMEhYb0tSY0VQQjZHSzVic3ZVNUtSUGNsaWhrZzBF?oc=5",
-          "originalTitle": "Israel Obliterates South Lebanon’s Architectural Heritage - شبكة تواصل الإخبارية",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-09-29",
-          "country": "LB",
-          "source": "dailybeirut.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1k2eVEwUnN0azN6MGkwQ1ZuSzhCSDRoaXJ1djBvYXZxYVVTd1JCN3ROa0UwdkFBMnVENnhVTmFEUm4yMzNhUzMweHRmdlIwMl8ydU5jUzJQdDRsZE5rbExYQUlRdGFLRVNFeG1fSXIya0J5QjlNaTkycVJGYkNPUVYtZlZ5bUJq?oc=5",
-          "originalTitle": "Land Transport Unions Suspend Tomorrow's Strike - dailybeirut.com",
-          "title": "",
-          "kind": "新闻"
-        }
-      ],
-      "observations": [
-        {
-          "label": "布伦特",
-          "date": "2026-09-29",
-          "value": 113.96,
-          "unit": "美元/桶",
-          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "亨利港天然气",
-          "date": "2026-09-29",
-          "value": 3.18,
-          "unit": "美元/MMBtu",
-          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "IQD/USD",
-          "date": "2026-09-29",
-          "value": 1320.0,
-          "unit": "",
-          "url": "https://cbi.iq/static/uploads/up/file-179845377962146.xlsx",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "CNY/USD（ECB 交叉参考）",
-          "date": "2026-09-29",
-          "value": 6.703391,
-          "unit": "",
-          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "status": "官方历史观测"
-        }
-      ],
-      "quarantinedCount": 0
     }
   },
   "currentFocus": {
     "issue": "2026-W53",
     "start": "2026-12-28",
     "end": "2027-01-03",
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "highlights": [
+      {
+        "date": "2026-12-29",
+        "country": "IQ",
+        "source": "伊拉克中央银行 CBI",
+        "url": "https://cbi.iq/news/view/3441",
+        "originalTitle": "محافظ البنك المركزي العراقي يترأس اجتماع متابعة الاستراتيجية الوطنية للشمول المالي (2025 - 2029)",
+        "title": "伊拉克中央银行行长主持国家金融包容战略（2025-2029）跟进会议",
+        "kind": "官方披露",
+        "focusCategory": "经济"
+      },
       {
         "date": "2026-12-28",
         "country": "IQ",
@@ -9867,7 +10139,7 @@
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-27",
       "country": "LB",
       "source": "Britannica",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83TDFpU0YtTGNGaGs5em0xNEh4Y2NvckdFbXMtenVkelZrN2hWOWY5ZHIxWW9id2s0dUFFVzRMUV94M0VRVnRFY05sa2c0TFluck5zR0F1MVBDSXBwNTZMdVhn?oc=5",
@@ -10328,6 +10600,110 @@
       "source": "Jordan News",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVVN1MnZFVnFhNWx6TmVTdWNGV0NROFNiWWRydGdrYm1CUFVyLS1odlFGODlhMzZIUFhCaG9jRDNkekdIby1nVlloQjN2dFJCNGYyUVVfNDBuOFRTcGw5X3lvME9fcGdYWDBhVTljWm16Z19IRXRKTGtOUFNJbHdqNjJoMTVOQVNxaUtXYkk2RWtOaWtkZk5ZNFgyOUxOR19zT1BHdGgtWDRIUEtLRmEyZ1lENDgxTk1sMmVwQlptV3FzazduRVQxRGdDQndXdGs?oc=5",
       "originalTitle": "Jordan’s Economy Maintains Growth and Positive Momentum in 2026 Despite Challenges - Jordan News",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-29",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVVBjYkpBNlZicXE5bFNWbWc5c3ZBR0hGazFOZmotcWlXZDFyUW5wMkhDeXRXYWw3cGN5N3dKZ3E4TWptOHpFdnZla2tueG9GRW9VWmpkaTZYUnVqeWVWa1JwNXNpbkx4bVJWQm1jMDVHNVRkU3FWYjJ2ZUdrdnlldzZvLTFsYzUtZmlYU2ZrQ0lRU3MtemU3X0xMWlBpMkIyY1E?oc=5",
+      "originalTitle": "Central Bank Launches WeChat Pay Across 114,000 Jordanian Points of Sale - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-29",
+      "country": "IQ",
+      "source": "Developing Telecoms",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX3JjQ21uaXRxTS1tVU1wbzEyODJ1VVVVLTNBM1lyWG9TYk5CaGhjVmk4emx5V2NsTDZIckV1Zy1lel9zWWU4eGtiNFpkbS1UQ0hORkdpZW52dzJzSUs4WDJYT0cyclpCR1FvM254akFhaHlnVFhudk9mLUVzcmppdnYwbGNlbE13XzF4a1ViYWgwbVFRWFRrYjlHcFkzVnRXZ1FQNmpnRVlFd2E5NmM1di0wS1ZhMW1TRUdFUmE5WGVaQmZrMTRNcFpXREJkc2wxR3ZZ?oc=5",
+      "originalTitle": "Mexico’s CRT plans consultation ahead of new spectrum awards - Developing Telecoms",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-29",
+      "country": "IQ",
+      "source": "IraqiNews",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPanhFVnRGUjQ1bklFRkhTLVpnSHJmZXJISmgwazlGdnZjSXpxbGV6clVkTkJmT1RJR0lhUXMtQTZ0a1RkYXp2NTZTM21Fb2Zaemc5dnIyQTk1dHVwYmt6X21HczdISGVid1hDeS1Faklfd21Dam5SVjlqa3FhUXZKVkZqR0RTbE13ejJkVnpPemRMZ0VKcm9kWnNlSzhrQQ?oc=5",
+      "originalTitle": "Iraq’s e-commerce market hits $4 billion as digital payments expand - IraqiNews",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-29",
+      "country": "LB",
+      "source": "Arageek",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZTNpRkVWdUlEVzBoLVBSX29NNkpiX0lJNkNDN0JGRmJuV1VzaXk2ODRfMnZxQ1YxWUtjazMxdXFibG1yR2ZnS0pLUExvSHNUaWJEYWFmdFhWNWdjWmlDX2h1Uk1sUG9Fd0M2OUZRSmtQTThwckxBNV94M3R2T3pma19DWS0tNy1yaDBIU1MtbWhFRlpEbXFQejBGc0lqNU1WamVuWHUyMVk?oc=5",
+      "originalTitle": "BY Venture Partners Spurs Lebanese Tech Growth with New Angel Investor Network - Arageek",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-29",
+      "country": "LB",
+      "source": "PressTV",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSi1VUWxUeFc3ZnJFMXVBVm1MaklXSjVUZmR3M1VON1hOOE1mY0Z1a1lISWFmaXNaRWMwU0JLall2Q1JhVXRKaTNnQnpQck1ZbHpxdVVRWk1rbHZ6TU9ib2xaQ1hORVJ5YmNuQnV0aGQtNFVLV3E4Q3cxYzY5Zkh6MnRDQVY0MXotajloNjBDYUkwSlJhTG5XejlxbGY3MHkxMWc1MjBoelkteWk2elpUemhJN1g0WEo3ejVB?oc=5",
+      "originalTitle": "IRGC: Trump has ‘lost touch with reality’ as costs of war on Iran mount - PressTV",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "LB",
+      "source": "aljadeed",
+      "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxONkUxRWVvYWpZd0VtYnFZUjhqcGdxWS01QndkdVZYQVVxNzkwamx3VjAwb3ptZmZuR2tlalIyTVBQT2tJRFlmLTB0SzZQSlh5UjRveWc2Y3NYUEd0UDVhblZ0OWdRWkJMaGVfNkhsTV9oQXNycXF3WmUxY2R0dFd0aXE5RVF0d1l3SzhvbU5FaWZaUGRCUTNLXzZhR3k4RVN2MGZCQUxjZmpOYm5IVlhyZXZTMDJOdi1lTDJZR25OWTdYX251Qm1CYzkzWF9WUUhfS1dwVldMeHN4aldmX3JTUTQwUklyR2JvR2haam4yeUR4QW9qZjBDUFdaa0hjSUE0bEJkNnlxS2QzdzlTZFJlWW41akw3bmhTR1ZsMzB2MDVjRGxMMjhyNGZDSjkzZ3EtU0NoTzZEUVIwVHh5WVQtZHMzcFI1TktiVmJWSk9NZ2R2emJlYlhscmFKS050MWZvcHFzSGhTMm02bUE4VDk2TmdvYUhwY2oxbnF6WVBsRTFVbDg3dEdnLUZYTTYxMVFnWEpLd05KZ1RJNlVFd0Z1LWhBZ2llMW56S2c3ZGh2X3lDVjU0S19JclpCZjlPM041TjFleEJ1M2VZeWVqc2FYZGtmWmFZbGRkZlBEcHVoVEE5djR6WnV6azg5UWp1THQ4NHJfaUoxQ19RU3JlN0tpenQzWWZYekt1SGJKel81VzZTNDUyQnM4ME9pQkdrTnhuOFMySEZGWlNMZzk1TnBkZWNNSW45QQ?oc=5",
+      "originalTitle": "المشهد السياسي | حزب الله يُحضّر للتصعيد.. واتصالات على خط بري –... - aljadeed",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmpaajJYbnJvVXpCZG1KSjFDaG1oSFBNSnJVbng4c2xheF9IMXJmSGF2aDBnYU9fY1l2MDlHUjV1bE1Dc1VwVmJIOEw5QkNtSmhYbzZBNllpbUtMUFdrbG1aQnFfRmcyQ1FnUkYyNWNDRFp2dXk2SDRFYUdrbHI1ZEF2ZFNVRVppRXV4dzhmdWd6bTZrSXAzZUlya0lRVjBITUxpZXFvbkIteXVMblRkaFA1UQ?oc=5",
+      "originalTitle": "AI, Cybersecurity Take Center Stage at Chemical Process Safety Forum - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVDF2VHp4bmNDd3lhYXE3Q21TTXZJSHVvR2pjYjFvdEI5UklpLWllTy1XbExENGlEVmNhU09fc3hvT1FLNVJhM2c2LWZvV2IwSkpLSC1SOEl0N3pUNmdJS3doLVBGUVhSSGl0dEZBNlROcVZ5ampKamRGc0xBWnVkRTFkNkhtWkJ6N2xURkZIYy1mcHJvTFRFdW0wcjFTYWFZOUdXNW5hYnlSX1BRa0xneWtaT05NN29zSmt2WWlqOW9ZZFlUeUx5X0w5b1Vzamc?oc=5",
+      "originalTitle": "Cabinet Reappoints Adel Al-Sharkas as Central Bank Governor for Second Five-Year Term - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUQyYXlxWXBvaDFob3ZpRWlNb1NWdlJPdUtHZUpoc3R6V2JlOUxRS0RNQVNsRnhyc1V1OVFoNF8wME9Xdi1kSG1CaGIxVnUwWEZLejhXQmFwMG84Sm93Nk03VjF2emwydmgyTG9iRjVTNG0zbnFDdF92WTB6LVdmaUdfUGtIMEM0Z25HWWhlSi1zekZqTnRKTW5VZXlaSjM5Zy1RTmF4MHVkSnQxb0hV?oc=5",
+      "originalTitle": "PSUT Wins Arab Cybersecurity Championship for 2nd Consecutive Year - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-23",
+      "country": "IQ",
+      "source": "Developing Telecoms",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUU1OVkxrOURvUkVxSnpNczRMbW02VFFtc0lHM3oybm9hTU42NDNkd1dTMzhzTXc3Z19wR09YZU5HbVhvZXNCbG9IRVBPSWotSjU3SFhRR1Nxbk9KOG9WbkRvMXB0MVZPMXNIQ3FtbW5jQW9zVGlyeF91Rlg1MExfczFxckltSVNBT1k4ZFRyTEo2M2Y4QmNyYm9SWHJwdy1PQ0F2QUtxN3BCeVJ4dnJ2YXFfcHNqclU?oc=5",
+      "originalTitle": "Flo Networks abandons bid for Mexico's Axtel - Developing Telecoms",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-23",
+      "country": "IQ",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1IyZFQ3eThtSlhacHV3MFdGQzlkU0JPbE9Xdlhqb0FoUTZFcWtzMXl3d3Vacm9YaUdkdVRFWWllVVU2TWtHN2dNOHdVTWExd0w1Y25fUDdrdzFFR2FJMnlSUVllUFNHN1JlMGVJcXdrOFZ1eUFpNnBLVlNrWm45bGRUUkJ1NXIxNi1tdmRjbmpMYnpUSmprZFJn0gFWQVVfeXFMTkc3WkxCRU5JZlYwMEdvM0c0dDF0LUliMnJOV3FJLUZfb2I4aFhzLWowZXVySnlpVkhGZXFnRVFzcE9lMWpBSGdyb3FDVk9uUm15WXBpR3c?oc=5",
+      "originalTitle": "Iraq Telecom Wins $108K In Atty Fees In $1.6B Award Feud - Law360",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-22",
+      "country": "IQ",
+      "source": "حکومەتی هەرێمی کوردستان",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUXBCMUUyNU5ET012b0I3ZU1YQ3VQc2FvWXgxcVlpYTJiTjVERFlmU1lHclJqb3NDY1NYaVhSUWxxMi1WSFRqMWlGVEF4SDFtUzVPVGg4TlRSWHQ4LVlsTm1YVUkwellmZlpZSldRTEtmZ29wVENEVnIzeGxMaHREWjRyWTU4NHpJbVhUeTdOWXJVMEpJZnRHNlFUX05rM2xieVVXZ1p6bGpIbDBCNzBfaHBzRXN5LV9HazRRMDBFMjB0dExLalNzWU8tcGk5dElRXzA4ZXBNcEZtZUZfLWFRcXlXU1k4UzBjODdENmRIRjRIbUFfQldaRVFobFhQQQ?oc=5",
+      "originalTitle": "Kurdistan Region to Showcase Its Digital Transformation Experience at Atlantic Council Conference in Washington, D.C - حکومەتی هەرێمی کوردستان",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-22",
+      "country": "IQ",
+      "source": "NBC 15 WPMI",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNV3FodVpFMkdkUWdzWXIxU1hTclg3TkJ3NVpCRXFremRGUTVKRUdrNmYwVEpIODh3UVNGWHVXOVhoSnBJUWZfMm9uNG9iX3JlaTRwdWoyMlRJdHhaZ0c2YmtRbGV0SWN3ZEN0aUd4YXVNU2xieUNUOU10UVVLVmdBbjdjMW9mc01ld1VmZ3VJU2QtcWxwRnNPZE5YSUFBOU5SY1pWZmNvOE45czB0b2otdTIzRzVRVmRWb2tzendiR0JXSkc0UEtzU0RVWHd3TjBlM0lBWkc2ZlJRTEs2MkxjNlZrRmVmbHdlTUpGRmNZdGs0WFJqSTl0dEZDcTc0MWhsUHd3LVVuYnM2dHZHSEdqcUxFTlhKREdLNmgtS3lyb3Z0RDVjSUxWbHJKNzJMbUdKOFE?oc=5",
+      "originalTitle": "State of disaster declared in Kansas following massive cyberattack - NBC 15 WPMI",
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     }
   ]
