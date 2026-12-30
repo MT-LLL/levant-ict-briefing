@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-29T13:27:33+00:00",
+  "checkedAt": "2026-12-30T12:42:48+00:00",
   "status": "partial",
   "checked": 17,
   "total": 17,
-  "reachable": 10,
+  "reachable": 11,
   "skipped": 0,
   "invalidEvidenceRows": 0,
   "roleSnapshotCheckedOn": "2026-12-19",
@@ -37,8 +37,8 @@
     },
     {
       "url": "https://ftc.mof.gov.iq/blog/index.php?entryid=102",
-      "http": null,
-      "status": "network_error"
+      "http": 200,
+      "status": "reachable"
     },
     {
       "url": "https://mop.gov.iq/archives/41145",
