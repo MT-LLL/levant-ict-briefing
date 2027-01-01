@@ -1,7 +1,160 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T16:01:09+03:00",
+  "updatedAt": "2027-01-01T16:35:52+03:00",
   "days": {
+    "2027-01-01": {
+      "items": [
+        {
+          "date": "2027-01-01",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1334480",
+          "originalTitle": "النفط يرتفع بـ 7 في المئة عند ‌التسوية",
+          "title": "油价在结算时上涨7%",
+          "kind": "官方披露",
+          "dateVerified": true,
+          "summaryZh": "国际油价周四结算上涨7%。布伦特原油期货上涨6.01美元（涨幅7.1%），收于每桶90.3美元；美国西得克萨斯中质原油期货上涨4.51美元（涨幅5.9%），收于80.87美元。两种原油均录得2021年以来最大年度涨幅。"
+        },
+        {
+          "date": "2027-01-01",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1334526",
+          "originalTitle": "وزير الاتصالات: العراق يتخطى حاجز 9 تيرابت في حركة البيانات الدولية",
+          "title": "通信部长：伊拉克国际数据流量突破9太比特大关",
+          "kind": "官方披露",
+          "dateVerified": true,
+          "summaryZh": "伊拉克通信部长穆斯塔法·桑德周五宣布，伊拉克国际数据流量突破9太比特，创历史新高，六个月内容量增长50%。部长称增长归因于光纤入户网络扩展、新套餐推出及智能手机普及等。通信部已与三家国际公司签约，计划2027年头三个月将网络容量提升至12太比特以上。"
+        },
+        {
+          "date": "2027-01-01",
+          "country": "LB",
+          "source": "黎巴嫩部长会议官网",
+          "url": "https://pcm.gov.lb/news/45869/",
+          "originalTitle": "الرئيس سلام يطمئن على جرحى الجيش وقوى الأمن الداخلي ويشيد بشجاعتهم وتفانيهم في أداء واجبهم الوطني",
+          "title": "萨拉姆总理慰问军队与国内治安部队伤员，赞扬他们在履行国家职责中的勇气与奉献精神",
+          "kind": "官方披露",
+          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆在国防部长米歇尔·曼萨陪同下，前往贝鲁特美国大学医院，探望昨晚在重新开通道路执行任务时受伤的黎巴嫩军队和国内治安部队官兵。"
+        }
+      ],
+      "quarantinedCount": 1,
+      "checkedAt": "2027-01-01T13:31:32+00:00",
+      "metrics": [
+        {
+          "label": "布伦特",
+          "date": "2026-12-29",
+          "value": 88.09,
+          "unit": "美元/桶",
+          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
+          "status": "verified"
+        },
+        {
+          "label": "亨利港天然气",
+          "date": "2026-12-29",
+          "value": 2.62,
+          "unit": "美元/MMBtu",
+          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
+          "status": "verified"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-29",
+          "value": 89500.0,
+          "unit": "每1美元兑本币",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "verified"
+        },
+        {
+          "label": "JOD/USD",
+          "date": "2026-12-30",
+          "value": 0.709,
+          "unit": "每1美元兑本币",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "verified"
+        },
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-30",
+          "value": 1520.0,
+          "unit": "每1美元兑本币",
+          "url": "https://cbi.iq/static/uploads/up/file-179870852911668.xlsx",
+          "status": "verified"
+        },
+        {
+          "label": "CNY/USD",
+          "date": "2026-12-31",
+          "value": 6.666509,
+          "unit": "每1美元兑本币",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "status": "verified"
+        }
+      ],
+      "checks": [
+        {
+          "label": "profile",
+          "status": "ok",
+          "note": "世界银行 16/16 项指标成功检查；每项保留观测年份，本土策略研判按原核验日期。"
+        },
+        {
+          "label": "macro-markets",
+          "status": "ok",
+          "note": "油气及汇率 6/6 个官方系列有效，未核实源使用保留值。"
+        },
+        {
+          "label": "ports",
+          "status": "ok",
+          "note": "港口 AIS 数据按官方最新日汇总；不以模型估计代替吞吐实绩。"
+        },
+        {
+          "label": "hormuz",
+          "status": "ok",
+          "note": "霍尔木兹船舶通行与航运公告独立采集；部分来源异常时保留原观测期。"
+        },
+        {
+          "label": "freight",
+          "status": "partial",
+          "note": "运价 1/2 个官方发布入口已检查，不复制授权点位。"
+        },
+        {
+          "label": "operator-financials",
+          "status": "partial",
+          "note": "运营商 1/5 个已接入披露目录正常，原财报期间不变。"
+        },
+        {
+          "label": "insights",
+          "status": "ok",
+          "note": "已完成本轮清单检查。"
+        },
+        {
+          "label": "people",
+          "status": "partial",
+          "note": "职务官方依据 11/17 可读；任免与在任日期仍以人工核验为准。"
+        },
+        {
+          "label": "sources",
+          "status": "partial",
+          "note": "账号归属本轮复证 31/47；Telegram 公开预览 7/7 可采集；其它平台仅列入口。"
+        },
+        {
+          "label": "customers",
+          "status": "partial",
+          "note": "官方信源 4/9 正常；67/70 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "competitors",
+          "status": "partial",
+          "note": "官方信源 1/6 正常；95/95 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "compliance",
+          "status": "partial",
+          "note": "官方信源 3/8 正常；35/36 条已有中文，已归类内容同步到子模块。"
+        }
+      ],
+      "newsCollectedAt": "2027-01-01T13:31:49.712359+00:00",
+      "newsSourcesOk": 21,
+      "newsSourcesTotal": 27
+    },
     "2026-12-31": {
       "items": [
         {
@@ -11,6 +164,15 @@
           "url": "https://cbi.iq/news/view/3444",
           "originalTitle": "سحب إجازة شركتي السحاب والشفق للتوسط ببيع وشراء العملات الأجنبية",
           "title": "吊销萨哈卜公司与沙法克公司从事外币买卖中介业务的执照",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-31",
+          "country": "IQ",
+          "source": "伊拉克通信部",
+          "url": "https://moc.gov.iq/news/the-technical-deputy-minister-of-the-ministry-of-communications-2?lang=en",
+          "originalTitle": "The Technical Deputy Minister of the Ministry of Communications receives the Head of the Executive Body of the Media and Communications Commission to discuss the Ministry's draft law and enhance sectoral coordination",
+          "title": "通信部技术副部长接见媒体与通信委员会执行机构负责人，讨论该部法律草案并加强部门间协调",
           "kind": "官方披露"
         },
         {
@@ -28,7 +190,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1334304",
           "originalTitle": "تراجع أسعار النفط بأكثر من 2 بالمئة",
-          "title": "",
+          "title": "油价下跌超过2%",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -38,7 +200,48 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1334376",
           "originalTitle": "وزير التعليم يفتتح مشاريع أكاديمية وخدمية ومنظومة للطاقة الشمسية في جامعة كركوك",
-          "title": "",
+          "title": "教育部长为基尔库克大学学术与服务项目及太阳能系统揭幕",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2026-12-31",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1334400",
+          "originalTitle": "الأمن الوطني: القبض على 10 متهمين بعمليات لمكافحة تهريب النفط في 5 محافظات",
+          "title": "国家安全部门：在5个省份的反石油走私行动中逮捕10名嫌疑人",
+          "kind": "官方披露",
+          "dateVerified": true,
+          "summaryZh": "伊拉克国家安全局周四宣布，在巴士拉、迪瓦尼耶、济加尔、纳杰夫和巴比勒五省开展反石油走私行动，逮捕10名嫌疑人，查获一处非法柴油加工厂、一个为输油管道打掩护的车库、一套隐藏于战略输油管线的走私装置及多辆运油车和设备。"
+        },
+        {
+          "date": "2026-12-31",
+          "country": "JO",
+          "source": "约旦通讯社 Petra",
+          "url": "https://www.petra.gov.jo/en/news/govt-communication-ministry-records-key-media-digital-achievements-in-2026",
+          "originalTitle": "Gov't Communication Ministry Records Key Media, Digital Achievements in 2026",
+          "title": "政府通信部录得2026年主要媒体与数字成就",
+          "kind": "官方披露",
+          "dateVerified": true,
+          "analysis": {
+            "sector": "政务与监管",
+            "facts": "约旦政府通信部总结2026年成果：内阁批准《政府发言人条例》，并推动出台《数字媒体条例》，明确数字媒体活动的权责、许可、认证与内容监测标准；另培训51名发言人掌握传播与人工智能技能。",
+            "impact": "数字媒体许可与内容监测框架落地，意味着约旦数字内容生态进入强监管周期，在约运营的平台、媒体及云服务商需评估合规义务；AI纳入政府传播培训，反映公共部门数字技能需求上升。",
+            "outlook": "若《数字媒体条例》实施细则出台并启动许可与监测执法，可能催生内容合规工具与政府数字化培训需求；但条例具体条款与执行机构尚未披露，影响范围待确认。",
+            "watch": "跟踪《数字媒体条例》正式文本、许可与监测实施细则及负责机构；关注政府发言人AI培训后续是否扩展为更大规模公共部门数字能力建设采购。",
+            "basis": "来源正文",
+            "origin": "AI研判",
+            "confidence": "待后续验证"
+          }
+        },
+        {
+          "date": "2026-12-31",
+          "country": "JO",
+          "source": "约旦通讯社 Petra",
+          "url": "https://www.petra.gov.jo/en/news/jordan-steps-up-investment-efforts-in-2026-attracting-major-projects-and-expanding-economic-partnerships",
+          "originalTitle": "Jordan Steps Up Investment Efforts in 2026, Attracting Major Projects and Expanding Economic Partnerships",
+          "title": "约旦在2026年加大引资力度，吸引重大项目并拓展经济伙伴关系",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -48,8 +251,9 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45837/",
           "originalTitle": "الرئيس سلام يستقبل الامين العام لمجلس الوزراء القاضي محمود مكيّه على رأس وفد من رؤساء الوحدات في رئاسة مجلس الوزراء",
-          "title": "",
-          "kind": "官方披露"
+          "title": "萨拉姆总理接见内阁秘书长马哈茂德·麦基耶法官及其率领的内阁总理府各单位负责人代表团",
+          "kind": "官方披露",
+          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆接见内阁秘书长马哈茂德·麦基耶法官及其率领的总理府各单位负责人代表团，代表团此行系节日祝贺访问。萨拉姆还以同样目的接见了最高国防委员会秘书长。"
         },
         {
           "date": "2026-12-31",
@@ -57,11 +261,22 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45843/",
           "originalTitle": "الرئيس سلام يستقبل الرئيس ميشال سليمان",
-          "title": "",
-          "kind": "官方披露"
+          "title": "萨拉姆总理接见米歇尔·苏莱曼总统",
+          "kind": "官方披露",
+          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆接见前总统米歇尔·苏莱曼。苏莱曼会后表示，无论个人层面还是公共层面都有必要进行盘点，并称2026年是灾难之年，期间大片地区遭到占领。"
+        },
+        {
+          "date": "2026-12-31",
+          "country": "IQ",
+          "source": "@moheiq",
+          "url": "https://t.me/moheiq/15048",
+          "originalTitle": "وزير التعليم الدكتور حيدر الحسني مطمئناً الطلبة بشأن حقوقهم: لن يُطالب أي طالب بإعادة مادة سبق أن نجح فيها وفق عملية بول",
+          "title": "教育部长海德尔·哈萨尼博士就学生权益安抚学生：任何学生都不会被要求重修此前已按“波尔”进程通过的课程",
+          "kind": "社媒",
+          "summaryZh": "伊拉克教育部长海德尔·哈萨尼向学生保证其权益：任何学生都不会被要求重修按博洛尼亚进程已通过的课程，自开课以来完成的所有要求和成绩均予认定，学分将按替代学制进行折算。"
         }
       ],
-      "quarantinedCount": 7,
+      "quarantinedCount": 12,
       "checkedAt": "2026-12-31T12:59:12+00:00",
       "metrics": [
         {
@@ -177,7 +392,17 @@
       ],
       "newsCollectedAt": "2026-12-31T12:59:26.252288+00:00",
       "newsSourcesOk": 25,
-      "newsSourcesTotal": 27
+      "newsSourcesTotal": 27,
+      "observations": [
+        {
+          "label": "CNY/USD（ECB 交叉参考）",
+          "date": "2026-12-31",
+          "value": 6.666509,
+          "unit": "",
+          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+          "status": "官方历史观测"
+        }
+      ]
     },
     "2026-12-30": {
       "items": [
@@ -314,7 +539,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1334194",
           "originalTitle": "وزير الدفاع يؤكد أهمية دور القوة البحرية في حماية المياه الإقليمية والمصالح البحرية العراقية",
-          "title": "",
+          "title": "国防部长强调海军在保护领海及伊拉克海洋利益方面的重要作用",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -354,7 +579,7 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45652/",
           "originalTitle": "الرئيس سلام يستقبل وفد لقاء الأربعاء البيروتي",
-          "title": "",
+          "title": "萨拉姆总理接见“贝鲁特周三会晤”代表团",
           "kind": "官方披露"
         },
         {
@@ -363,8 +588,9 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45662/",
           "originalTitle": "الرئيس سلام يستقبل النائب نعمة إفرام",
-          "title": "",
-          "kind": "官方披露"
+          "title": "萨拉姆总理接见议员纳阿迈·伊夫拉姆",
+          "kind": "官方披露",
+          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆接见议员纳阿迈·伊夫拉姆。伊夫拉姆会后表示，很荣幸在黎巴嫩经历艰难而微妙的一年结束之际会见萨拉姆，双方讨论了各项事务，并着重谈及共同构建希望的重要性。"
         },
         {
           "date": "2026-12-30",
@@ -372,7 +598,7 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45664/",
           "originalTitle": "الرئيس سلام يستقبل حاكم مصرف لبنان كريم سعيد",
-          "title": "",
+          "title": "萨拉姆总理接见黎巴嫩中央银行行长卡里姆·赛义德",
           "kind": "官方披露"
         },
         {
@@ -381,8 +607,9 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45666/",
           "originalTitle": "الرئيس سلام يستقبل وزير الدولة لشؤون تكنولوجيا المعلومات والذكاء الاصطناعي الدكتور كمال شحادة",
-          "title": "",
-          "kind": "官方披露"
+          "title": "萨拉姆总理接见信息技术与人工智能事务国务部长卡迈勒·谢哈德博士",
+          "kind": "官方披露",
+          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆会见了信息技术与人工智能事务国务部长卡迈勒·谢哈德博士，双方就该部相关事务进行了讨论。"
         },
         {
           "date": "2026-12-30",
@@ -395,7 +622,7 @@
           "summaryZh": "伊拉克内阁秘书处宣布，为纪念建军节，下周三暂停官方办公。"
         }
       ],
-      "quarantinedCount": 7,
+      "quarantinedCount": 8,
       "checkedAt": "2026-12-30T12:43:13+00:00",
       "metrics": [
         {
@@ -865,7 +1092,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333680",
           "originalTitle": "صحف الاثنين تهتم بالحوارات والتفاهمات بشأن الموازنة وتتحدث عن قرب اقرارها",
-          "title": "",
+          "title": "周一各报关注围绕预算的对话与共识，并称预算即将获批",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -875,7 +1102,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333689",
           "originalTitle": "اسعار النفط تتراجع مع تجدد الآمال بتهدئة الاوضاع في الشرق الاوسط",
-          "title": "",
+          "title": "中东局势缓和希望重燃，油价回落",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -885,7 +1112,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333713",
           "originalTitle": "مختص اقتصادي لـ/نينا/ : ضرورة ايجاد حل جذري دائم لحصة الاقليم في الموازنة",
-          "title": "",
+          "title": "经济专家对NINA表示：必须为地区在预算中的份额找到根本性永久解决方案",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -895,7 +1122,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333780",
           "originalTitle": "لجنة تقييم الهشاشة والاستقرار في العراق تبحث آليات الرقابة الوقائية على الموازنة العامة",
-          "title": "",
+          "title": "伊拉克脆弱性与稳定评估委员会讨论对公共预算的预防性监督机制",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -905,7 +1132,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333802",
           "originalTitle": "الأمين العام لأوبك ووزير الطاقة الأردني يشاركان في منتدى بغداد الدولي للاستثمار في الطاقة",
-          "title": "",
+          "title": "欧佩克秘书长与约旦能源大臣出席巴格达国际能源投资论坛",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -915,7 +1142,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333828",
           "originalTitle": "وزارة النفط تنظم ورشة تخصصية لإدارة المخاطر والفرص وتعزيز كفاءة الأداء المؤسسي",
-          "title": "",
+          "title": "石油部举办风险与机遇管理及提升机构绩效效率专题研讨会",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -925,7 +1152,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333887",
           "originalTitle": "وزير الخارجية يتلقى اتصالاً هاتفياً من الأمين العام لمنظمة التعاون الإسلامي ويؤكد دعم العراق لجهود المنظمة",
-          "title": "",
+          "title": "外长接到伊斯兰合作组织秘书长电话，重申伊拉克支持该组织努力",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -935,7 +1162,7 @@
           "source": "伊拉克国家通讯社 NINA",
           "url": "https://ninanews.com/website/News/Details?Key=1333894",
           "originalTitle": "الإطار التنسيقي يبحث تنويع صادرات النفط وملف الانتخابات وسبل الارتقاء بمستوى الخدمات",
-          "title": "",
+          "title": "协调框架讨论石油出口多元化、选举事务及提升服务水平的途径",
           "kind": "官方披露",
           "dateVerified": true
         },
@@ -945,7 +1172,7 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45423/",
           "originalTitle": "الرئيس سلام يترأس الاجتماع الوزاري الدوري",
-          "title": "",
+          "title": "萨拉姆总理主持例行内阁会议",
           "kind": "官方披露"
         },
         {
@@ -954,7 +1181,7 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45427/",
           "originalTitle": "الرئيس سلام يستقبل النائب الدكتور اسامة سعد",
-          "title": "",
+          "title": "萨拉姆总理接见议员乌萨马·萨阿德博士",
           "kind": "官方披露"
         },
         {
@@ -963,7 +1190,7 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45430/",
           "originalTitle": "الرئيس سلام يستقبل سفير لبنان لدى فرنسا ربيع الشاعر",
-          "title": "",
+          "title": "萨拉姆总理接见黎巴嫩驻法国大使拉比·沙伊尔",
           "kind": "官方披露"
         },
         {
@@ -972,7 +1199,7 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45432/",
           "originalTitle": "الرئيس سلام يستقبل النائب فيصل كرامي",
-          "title": "",
+          "title": "萨拉姆总理接见议员费萨尔·卡拉米",
           "kind": "官方披露"
         },
         {
@@ -981,7 +1208,7 @@
           "source": "黎巴嫩部长会议官网",
           "url": "https://pcm.gov.lb/news/45445/",
           "originalTitle": "يهمّ رئاسة مجلس الوزراء أن تؤكّد أنّ رئيس مجلس الوزراء الدكتور نواف سلام لم يُدلِ بأيّ تصريح",
-          "title": "",
+          "title": "部长会议主席办公室确认：部长会议主席纳瓦夫·萨拉姆博士未发表任何声明",
           "kind": "官方披露"
         }
       ],
@@ -1197,6 +1424,15 @@
         {
           "date": "2026-12-27",
           "country": "IQ",
+          "source": "伊拉克通信部",
+          "url": "https://moc.gov.iq/news/the-technical-deputy-minister-of-the-ministry-of-communications?lang=en",
+          "originalTitle": "The Technical Deputy Minister of the Ministry of Communications discusses digital transformation pathways and the advancement of the communications sector with the Speaker of the Council of Representatives",
+          "title": "通信部技术副部长与众议院议长讨论数字化转型路径及通信行业的发展",
+          "kind": "官方披露"
+        },
+        {
+          "date": "2026-12-27",
+          "country": "IQ",
           "source": "伊拉克规划部",
           "url": "https://mop.gov.iq/archives/41483",
           "originalTitle": "وزارة التخطيط تعقد اجتماعها الثالث لبحث تحويل مشروع طريق التنمية إلى منصة للتكامل الإقليمي",
@@ -1306,7 +1542,7 @@
           "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆致电约旦首相贾法尔·哈桑，感谢其迅速回应其提议，即研究开通安曼与黎巴嫩库莱阿特勒内·穆阿瓦德机场之间航班的可能性，并已指示约旦皇家航空公司于清晨派出一架飞机（原文截断）。"
         }
       ],
-      "quarantinedCount": 28,
+      "quarantinedCount": 32,
       "checkedAt": "2026-12-27T11:42:05+00:00",
       "metrics": [
         {
@@ -1803,7 +2039,7 @@
       "newsCollectedAt": "2026-12-26T18:02:32.736644+00:00",
       "newsSourcesOk": 26,
       "newsSourcesTotal": 27,
-      "quarantinedCount": 7
+      "quarantinedCount": 8
     },
     "2026-12-25": {
       "items": [
@@ -1966,7 +2202,7 @@
       "newsCollectedAt": "2026-12-25T12:02:56.683435+00:00",
       "newsSourcesOk": 24,
       "newsSourcesTotal": 24,
-      "quarantinedCount": 8
+      "quarantinedCount": 9
     },
     "2026-12-24": {
       "items": [
@@ -2276,7 +2512,7 @@
           "status": "官方历史观测"
         }
       ],
-      "quarantinedCount": 15
+      "quarantinedCount": 16
     },
     "2026-12-23": {
       "items": [
@@ -7008,7 +7244,7 @@
           "source": "@mofiraq",
           "url": "https://t.me/mofiraq/5833",
           "originalTitle": "وزارة المالية تبحث مؤشرات الأداء المؤسسي للعام 2025 مع الأمانة العامة لمجلس الوزراء",
-          "title": "",
+          "title": "财政部与部长会议总秘书处讨论2025年度机构绩效指标",
           "kind": "社媒"
         },
         {
@@ -7207,7 +7443,7 @@
           "source": "@moheiq",
           "url": "https://t.me/moheiq/14990",
           "originalTitle": "رئيس الوزراء علي فالح الزيدي يوجه بتخصيص جلسة مجلس الوزراء يوم الثلاثاء المقبل لمناقشة مشروع قانون موازنة 2027 تمهيداً ل",
-          "title": "",
+          "title": "总理阿里·法利赫·扎伊迪指示将下周二的部长会议专门用于讨论2027年预算法案草案，以为其做准备",
           "kind": "社媒"
         }
       ],
@@ -7221,7 +7457,7 @@
           "source": "@iraqcmc",
           "url": "https://t.me/iraqcmc/11145",
           "originalTitle": "رئيس مجلس المفوضين يحضر أفتتاح أعمال منصة سداسية الشباب",
-          "title": "",
+          "title": "委员会主席出席青年六方平台开幕式",
           "kind": "社媒"
         }
       ],
@@ -7269,7 +7505,7 @@
           "source": "@mociraq2023",
           "url": "https://t.me/mociraq2023/1745",
           "originalTitle": "استقبل وزير الاتصالات السيد مصطفى سند السفير المصري لدى العراق السيد أحمد حسين خفاجي وجرى خلال اللقاء بحث سبل تعزيز العل",
-          "title": "",
+          "title": "通信部长穆斯塔法·桑德先生会见埃及驻伊拉克大使艾哈迈德·侯赛因·哈法吉先生，双方在会见中讨论了加强合作的途径",
           "kind": "社媒"
         },
         {
@@ -7278,7 +7514,7 @@
           "source": "SNKRDUNK",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nbmNrMElEMkFlREUtUjZVLUZDOWFNRTJaS0dJdzFUUTc2OVpOd1YzQlVPODk2WXM2M0hyRnZ4N3JrSFVrREt1eWdNT045TDc0a3ZzbnBwbw?oc=5",
           "originalTitle": "Ancient Greenwarden M :Foil [TRC 0457][JP](Commander Deck \"STAR TREK Landing Party\") - SNKRDUNK",
-          "title": "",
+          "title": "远古绿卫者 M：闪卡 [TRC 0457][JP]（指挥官套牌“星际迷航 登陆小队”）- SNKRDUNK",
           "kind": "新闻"
         },
         {
@@ -7287,7 +7523,7 @@
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FSm9OMlBWTzNrVEltWEVsQnVMbl9fYmFkSHdsZW9TVG81X3NINHRjOWtJQXJIajhuQUlLcWNIZUlVajU4c1d5eDkyb3E3a19UZHpTRkJvcklUTXR0Y09WSlhjSEJrUVFaQ2FDakdDOVBObXJHQ1RzcEVtUzk2eVk?oc=5",
           "originalTitle": "Crown Prince attends Tallinn Digital Summit - وكالة الانباء الاردنية",
-          "title": "",
+          "title": "王储出席塔林数字峰会 - 约旦通讯社",
           "kind": "新闻"
         },
         {
@@ -7296,7 +7532,7 @@
           "source": "DataReportal – Global Digital Insights",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54SWl6UTFCV1BSSWVfRnpld240R0pIeW9WenNVd2p5aHNVeFFfdWtTOUt4OTJ1Rms2aGhwY1ZYOTdhY0JQaDJreWYyTWlYWnJpMTE1MkJlN0t4VnU0YXhlR0JkWQ?oc=5",
           "originalTitle": "Digital 2027: Lebanon - DataReportal – Global Digital Insights",
-          "title": "",
+          "title": "数字2027：黎巴嫩 - DataReportal – 全球数字洞察",
           "kind": "新闻"
         },
         {
@@ -7305,7 +7541,7 @@
           "source": "L'Orient Today",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRzVKSjdQdURYbnZ6UUFyX0FWa2xzUzFTZ3dhSWpuSGtlSFdlNWZIYUh5Y1lwTGpMa3B6YmlmM1ZMWktqUTlyT3FleXVoUlFFR2ZOUzB5dVpGOGFDS1NZNzdUNnFadEZ2djNwUy12YXhNdU9tdjlpbnZoU0ltMUx1SkNvWWlibEhaQUNnN3YzeEw4M1BDZzMwQzc5M2l2cGR1QnBwWlhsWGcxSldsZ0xkeE1Zc2pxdw?oc=5",
           "originalTitle": "Temporary interruption of some Touch services over the weekend - L'Orient Today",
-          "title": "",
+          "title": "周末部分Touch服务临时中断 - L'Orient Today",
           "kind": "新闻"
         }
       ],
@@ -7361,7 +7597,7 @@
           "source": "Sixteen:Nine",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd1VuSE9hR0owVHFRZUtyX2FSZnRsYWIyTmhRVWVYWlRoeUQzSm4zQ291TEVRcmVJeEx3b1oyak9lYzY2UDdQNjVxcENLUVVhem9ROTZqam9wQU5Qc1EtMmNnTTJ3T1g4VURXc3JkdWRNMkVPclhKN2RrVHV4WWNUTUl4c0xsUmtOMFdzUTFncE8?oc=5",
           "originalTitle": "Cybersecurity: Google Takes Down Global Android Botnet - Sixteen:Nine",
-          "title": "",
+          "title": "网络安全：谷歌捣毁全球安卓僵尸网络 - Sixteen:Nine",
           "kind": "新闻"
         },
         {
@@ -7370,7 +7606,7 @@
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDRrYkJ1dW8xY3MxUVVkemowNDdwZzRTRThrYUIzeDdGaUZOYXl3dHFlbHI0LU55UnQtWEJPRlV3d0RqYjFSU09YaHJiZWdob01uSVNyWjRnTGktSGFDR3VfUkM2RjFVVVJLWFBqNC1Dd050YjAtZU1uM3cyWXl1c1VwbEFsSTkyOHdISHpXdlNhZFFDSmhuME9xc1hYY0hKNkN3TEI0dkRISGtfbnc?oc=5",
           "originalTitle": "Executive bureau of Arab Council of Cybersecurity Ministers holds fourth meeting - The Jordan News Agency - وكالة الانباء الاردنية",
-          "title": "",
+          "title": "阿拉伯网络安全部长理事会执行局举行第四次会议 - 约旦新闻社 - 约旦通讯社",
           "kind": "新闻"
         },
         {
@@ -7379,7 +7615,7 @@
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkpYY21RamJoLXVZdW1UTWNZekI5TVN0c21YblBvSGczYURjX042V19qVGlicUpBM2FNdUE1YjBxbzVnbVJ5Y19PZnNYU1kzVHE1UHhPLWpYX01ndjNNZEVzYUl2ZDBrNWJMM3p2b2dVNDJaZk8yN1F6TmRJSGZwWUx5UmROZl9FQ2JTX2JNRm1FaVUxd25IaVI0WjFKWjMzZUVCVFIwSjFwTHJKVjZyZWdzckJCdnU0bjZuV0lVaw?oc=5",
           "originalTitle": "Digital Economy, Education ministries launch project to digitize Jordan's school curricula - وكالة الانباء الاردنية",
-          "title": "",
+          "title": "数字经济部与教育部启动约旦学校课程数字化项目 - 约旦通讯社",
           "kind": "新闻"
         }
       ],
@@ -7435,7 +7671,7 @@
           "source": "TechAfrica News",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVjRoWVk3MWJJQzNzRjdvdjFKM1dxLWg1SUxEanRwei1VdU1UTDRIOXBfY3ZybGk1UmxwY2xMN3E5bWN5UUlVTDN0WFJ4eW5vVmxlcVB6dVRrbG50X1NHRGJ0ZXB0VGpPTHdNVTA4TTBIMl92c183cGc4TGVwTXBPS0NqdXliLWxBUXBKR3R5Yw?oc=5",
           "originalTitle": "Mastercard, uwallet and Jordan Post Launch BareedPay Digital Payment Programme - TechAfrica News",
-          "title": "",
+          "title": "万事达卡、uwallet与约旦邮政推出BareedPay数字支付计划 - TechAfrica News",
           "kind": "新闻"
         },
         {
@@ -7444,7 +7680,7 @@
           "source": "وكالة الانباء الاردنية",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNFJSRnpWSjdySFFuT1JoZlFLZlctb0stVVNfNVpidXRvY2gwNVVfTkFuRHgwcWxoWkJEQjIxVlFLUWEwTDBiazd4Z1gzYXlITl9TNXluNWxBbllqcHBDZjlXOU9JdDJrNU9mYmprMWxIRVFWNkpvbllPZVRWanhxTER4Q21BcmF6WnFOOUpQOHZhbFduMnBFRUxpRV84N1FqeGhTX2p2X1lINmVJSEJ5dFJnVlNPVEdsY3NYMTFSSQ?oc=5",
           "originalTitle": "Amman Arab University Hosts International Conference on Digital Transformation, Sustainability - وكالة الانباء الاردنية",
-          "title": "",
+          "title": "安曼阿拉伯大学举办数字化转型与可持续发展国际会议 - 约旦通讯社",
           "kind": "新闻"
         },
         {
@@ -7453,7 +7689,7 @@
           "source": "L'Orient Today",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPU3VNbTl4R2piaXJkenBlcjVsTGdOQ1djVjVQWWNCSnZsdW1VTUo3SEc4eXYwNzlfVy1yMEVuVTNmU3A4UkdLcVd5cjBia2JrZVhKWTRlcW9nVUtmTjVWMzZiM1p2MFhTbFRzMFBlU0dPRW15YTNTVTNOUDRBcnhCWTFnRmptZldJb1VqSW9IQzZqQURaS2JJUS1fNm4yWC1Bb2tYT3RtZjdYT0JaUGh4bkZGdkw2VFZXRDFLSHJ3dFhjUWwybTA4QTg5bDFnb2otTkcwZGJObDgyX25lbEh3bGt0RzB2UDZ5?oc=5",
           "originalTitle": "Midday recap: US strikes on Qeshm Island, opposition bloc to Netanyahu meets, Ogero without electricity - L'Orient Today",
-          "title": "",
+          "title": "午间要闻回顾：美国袭击格什姆岛、反内塔尼亚胡阵营举行会议、Ogero断电 - L'Orient Today",
           "kind": "新闻"
         },
         {
@@ -7462,7 +7698,7 @@
           "source": "L'Orient Today",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTE4wbUxjWk10dGNfVXdwenJfcWR6SHBNa3Q3anFIc01ld3FVYWNhN1o4MXoxMzRZbHBhaFYzQU52SWlCUFlRQ0ZobGFqalEyN2lTdFpqRXI3bV8yMmp4N2JtTE1qUndYM3NJTWJ4X2JpdEhZci1qWldPX2hfcW85XzlIRU9lOWxjREJMY0NySVpVV2NwYTZCZUNDemVmbEF0QlFvOXUxaVVqTHlJSWVCcWhZOGFCeUZwTVhVbDRLWQ?oc=5",
           "originalTitle": "Ogero says EDL cuts electricity to telephone centers in several areas - L'Orient Today",
-          "title": "",
+          "title": "Ogero称EDL切断多个地区电话中心的电力供应 - L'Orient Today",
           "kind": "新闻"
         }
       ],
@@ -7527,7 +7763,7 @@
           "source": "IraqiNews",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QQ2Q0c1BmeE9sTTJYQm9fQTd4Y00xaFZLSEZUYUp4a29uT3ByX3ZSMlEwekd6VFRqTmF4SXViT0g0TzV1TEFtU2sxUS1ZN3VhU2ljc0V5Zm00T0tRcmxiRzFRQUY3blN6ZTBFWWhIdnVPekE?oc=5",
           "originalTitle": "Iraq’s CMC suspends Korek services - IraqiNews",
-          "title": "",
+          "title": "伊拉克CMC暂停Korek服务 - IraqiNews",
           "kind": "新闻"
         },
         {
@@ -7536,7 +7772,7 @@
           "source": "The Hacker News",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmNUSTd2R3VXZ3dzeUlhZTAwRXlhVnZVbUpXZlZMRTQwNWhuQjRTQUFud1RTbWZCcTFOMVY2UFBzZFBmYmtvbkRXUE8zU0VYcmZaY1FiZ3ROSi0xNURBZVhfaE0yQlYwZ3ZmbEpoWjVxNnNjUHU2U2NzaGI5bGd0eTNsUFY?oc=5",
           "originalTitle": "DarkBlinders Compromises Israeli Target and Iraqi Kurdish Government Cloud Environment - The Hacker News",
-          "title": "",
+          "title": "DarkBlinders入侵以色列目标及伊拉克库尔德政府云环境 - The Hacker News",
           "kind": "新闻"
         },
         {
@@ -7545,7 +7781,7 @@
           "source": "@mofiraq",
           "url": "https://t.me/mofiraq/5799",
           "originalTitle": "مصرف الرافدين : غداً فتح باب التقديم على الوجبة الثالثة من سلف الموظفين والمتقاعدين ==============",
-          "title": "",
+          "title": "拉菲丹银行：明天开放第三批员工和退休人员预支款申请",
           "kind": "社媒"
         },
         {
@@ -7554,7 +7790,7 @@
           "source": "@moiiraqi",
           "url": "https://t.me/moiiraqi/73851",
           "originalTitle": "رئيس دائرة العلاقات والإعلام في وزارة الداخلية: ضبط 89 صهريجًا ومداهمة 8 أوكار لتهريب النفط خلال شهر واحد",
-          "title": "",
+          "title": "内政部关系与媒体司司长：一个月内查获89辆油罐车，并捣毁8个石油走私窝点",
           "kind": "社媒"
         },
         {
@@ -10266,115 +10502,13 @@
         }
       ],
       "quarantinedCount": 0
-    },
-    "2026-10-02": {
-      "items": [
-        {
-          "date": "2026-10-02",
-          "country": "IQ",
-          "source": "The National Interest",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4a0o4bll5c0szQ1ZzLUZvOUdlZ3RHS2VYeVVHOFlJR0tqRmVtUG9ZWlFHSFFPTFVpSDJ0cmlPakNTQy1pZ1R4Mko2N1JZN19mNkg2WEoyRjF3NU4zZmhoSUN6STZGUnUxUDRIVEFTXzlXY1d1bVlMV3lfRWdwZw?oc=5",
-          "originalTitle": "Is Technology Redefining Sovereignty? - The National Interest",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-02",
-          "country": "IQ",
-          "source": "IraqiNews",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZm9vekFMNkN6QmlqaUt5X0RRbnA4ZUtielRXeW1YZUtjSWhHcTJna3lVSE9Gby1BTGxwWUZuWEdaNEFDckVrN05UTEFFQ3RjR20yTUFhZ2xqSEFJcEJJU2VLLXg3Rk9wYWYtTzcybDBtODlVYXdYdmpVbkd2MEZjLVpWZGhRY19GMkRlTDdNenpPSW1hSXhScUdCdVA0VlNFWUtwQw?oc=5",
-          "originalTitle": "Zain Iraq launches iPhone 18 Pro sales as authorized Apple distributor - IraqiNews",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-02",
-          "country": "IQ",
-          "source": "Developing Telecoms",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdXh1ZmJQMmY5dFZHeG1yVlB3OGR0cFUyT0VqV2h0eV9QTjRWcXVwQ2xyYUFPTmtnUWU1Y0xwSVpBWkZ4Tm5oZ2dsdkFRRXpmRl9NQVFtZmpmNEtlNGY4aHNwdHhsMkx1dmZoUlloQWJaY29FSW9UZGRjdnIzb0ttZ3BGQ01WakZ1ZWhJTDZNc1F5RFp6NnhjaWxMVHBDenN1RklXTUNKeGhYTUkxYkMxZ19lZmg1cFB6U1hGT2pCM3R1RW50?oc=5",
-          "originalTitle": "Nepal Telecom suffers $5.8m damage from extreme floods - Developing Telecoms",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-02",
-          "country": "IQ",
-          "source": "Telecompaper",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQndraUI3SF9WR2JCcTJGeWJjRVQtVm9wUDJHaDc4X1NMVVVYckM1Zm1vV19ONzNvUnJZUmxsbXVoaDRJd1lTcE5pZHBKcTBNNUhRR2hFM0JYVmtKYTJQX3Z0ekJ3dUEtandjbW11ZXBPRDcwZHMzRmZ6cUluelQ4Z2xQangwQ2Z1UlEwZllBdFhjd19TSFZrSDZETDdyQ3VIOFhmaDRsSk5lY2E0UFlCVGpLSllwcmRIOGZhNTdJT05QYUFtcFBqcUFfWGxLdw?oc=5",
-          "originalTitle": "Iraqi CMC says court ruling reinstates Korek Telecom's debt settlement but upholds shutdown - Telecompaper",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-02",
-          "country": "IQ",
-          "source": "@iraqcmc",
-          "url": "https://t.me/iraqcmc/11034",
-          "originalTitle": "أكّد معالي رئيس الجهاز التنفيذي لهيأة الإعلام والاتصالات، السيد بليغ أبو كلل، خلال كلمته في انطلاق أعمال آيتكس 2026، أن",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-10-02",
-          "country": "IQ",
-          "source": "@mociraq2023",
-          "url": "https://t.me/mociraq2023/1722",
-          "originalTitle": "على هامش فعاليات معرض ومؤتمر العراق الدولي ITEX5-2026 وبرعاية وحضور وزير الاتصالات السيد مصطفى سند وقعت الشركة العامة لل",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-10-02",
-          "country": "JO",
-          "source": "polygon.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX0JTUVFSWWE5V0wwR2k1b3dVeFlYRDI0TTQwamZTbmdHa1JvRWFOZGpsREY4ei1zemJCVFpTZUZYckx2bVJadGhoRmk3UW9Wc1l5a1NLd0lHQ2E1amNZTUM3S2xJaXI1V1NXT0lLeFl1Smo0dVlaZ2FLMVpRYlprQmFRRk9jSG9RYVM5WEgwMm00aVY5?oc=5",
-          "originalTitle": "Evil Dead and Get Out Directors Will Bring Another Internet Horror Sensation to the Big Screen - polygon.com",
-          "title": "",
-          "kind": "新闻"
-        }
-      ],
-      "observations": [
-        {
-          "label": "布伦特",
-          "date": "2026-10-02",
-          "value": 135.51,
-          "unit": "美元/桶",
-          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "亨利港天然气",
-          "date": "2026-10-02",
-          "value": 2.9,
-          "unit": "美元/MMBtu",
-          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "LBP/USD",
-          "date": "2026-10-02",
-          "value": 89500.0,
-          "unit": "",
-          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
-          "status": "官方历史观测"
-        },
-        {
-          "label": "CNY/USD（ECB 交叉参考）",
-          "date": "2026-10-02",
-          "value": 6.704588,
-          "unit": "",
-          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
-          "status": "官方历史观测"
-        }
-      ],
-      "quarantinedCount": 0
     }
   },
   "currentFocus": {
     "issue": "2026-W53",
     "start": "2026-12-28",
     "end": "2027-01-03",
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "highlights": [
       {
         "date": "2026-12-29",
@@ -10416,6 +10550,27 @@
           "confidence": "待后续验证"
         },
         "focusCategory": "政治"
+      },
+      {
+        "date": "2026-12-31",
+        "country": "JO",
+        "source": "约旦通讯社 Petra",
+        "url": "https://www.petra.gov.jo/en/news/govt-communication-ministry-records-key-media-digital-achievements-in-2026",
+        "originalTitle": "Gov't Communication Ministry Records Key Media, Digital Achievements in 2026",
+        "title": "政府通信部录得2026年主要媒体与数字成就",
+        "kind": "官方披露",
+        "dateVerified": true,
+        "analysis": {
+          "sector": "政务与监管",
+          "facts": "约旦政府通信部总结2026年成果：内阁批准《政府发言人条例》，并推动出台《数字媒体条例》，明确数字媒体活动的权责、许可、认证与内容监测标准；另培训51名发言人掌握传播与人工智能技能。",
+          "impact": "数字媒体许可与内容监测框架落地，意味着约旦数字内容生态进入强监管周期，在约运营的平台、媒体及云服务商需评估合规义务；AI纳入政府传播培训，反映公共部门数字技能需求上升。",
+          "outlook": "若《数字媒体条例》实施细则出台并启动许可与监测执法，可能催生内容合规工具与政府数字化培训需求；但条例具体条款与执行机构尚未披露，影响范围待确认。",
+          "watch": "跟踪《数字媒体条例》正式文本、许可与监测实施细则及负责机构；关注政府发言人AI培训后续是否扩展为更大规模公共部门数字能力建设采购。",
+          "basis": "来源正文",
+          "origin": "AI研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "运营商"
       },
       {
         "date": "2026-12-30",
@@ -10462,6 +10617,17 @@
       },
       {
         "date": "2026-12-31",
+        "country": "JO",
+        "source": "约旦通讯社 Petra",
+        "url": "https://www.petra.gov.jo/en/news/jordan-steps-up-investment-efforts-in-2026-attracting-major-projects-and-expanding-economic-partnerships",
+        "originalTitle": "Jordan Steps Up Investment Efforts in 2026, Attracting Major Projects and Expanding Economic Partnerships",
+        "title": "约旦在2026年加大引资力度，吸引重大项目并拓展经济伙伴关系",
+        "kind": "官方披露",
+        "dateVerified": true,
+        "focusCategory": "经济"
+      },
+      {
+        "date": "2026-12-31",
         "country": "IQ",
         "source": "伊拉克规划部",
         "url": "https://mop.gov.iq/archives/41556",
@@ -10482,39 +10648,37 @@
         "focusCategory": "ICT与行业"
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-28",
         "country": "IQ",
         "source": "伊拉克国家通讯社 NINA",
-        "url": "https://ninanews.com/website/News/Details?Key=1334159",
-        "originalTitle": "ضبط موقع لتهريب السجائر والمشتقات النفطية شمال كركوك",
-        "title": "在基尔库克北部查获一个走私香烟和石油制品的窝点",
+        "url": "https://ninanews.com/website/News/Details?Key=1333780",
+        "originalTitle": "لجنة تقييم الهشاشة والاستقرار في العراق تبحث آليات الرقابة الوقائية على الموازنة العامة",
+        "title": "伊拉克脆弱性与稳定评估委员会讨论对公共预算的预防性监督机制",
         "kind": "官方披露",
         "dateVerified": true,
-        "summaryZh": "伊拉克安全部队在基尔库克北部拉希姆阿瓦地区查获一处用于走私香烟和石油制品的仓库，逮捕两名嫌疑人，并缴获走私燃料和香烟。",
         "focusCategory": "经济"
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-28",
         "country": "IQ",
         "source": "伊拉克国家通讯社 NINA",
-        "url": "https://ninanews.com/website/News/Details?Key=1334157",
-        "originalTitle": "المنتجات النفطية تضبط 3 سيارات محمّلة بـ 150 أسطوانة غاز مخالفة لضوابط التعبئة بالفضيلية",
-        "title": "石油产品公司在法迪利亚查获3辆装载150个违反灌装规定的燃气罐的车辆",
+        "url": "https://ninanews.com/website/News/Details?Key=1333713",
+        "originalTitle": "مختص اقتصادي لـ/نينا/ : ضرورة ايجاد حل جذري دائم لحصة الاقليم في الموازنة",
+        "title": "经济专家对NINA表示：必须为地区在预算中的份额找到根本性永久解决方案",
         "kind": "官方披露",
         "dateVerified": true,
-        "summaryZh": "伊拉克石油产品分销公司宣布，其检查部门在国家安全部队配合下，在法迪利亚天然气厂附近查获3辆违规车辆，缴获150只液化气瓶。这些车辆在厂外经管道违规抽气灌装，违反操作规程并危及公共安全。公司已对违规者采取法律措施，并扣押涉事车辆和气瓶。",
         "focusCategory": "经济"
       },
       {
-        "date": "2026-12-29",
-        "country": "LB",
-        "source": "黎巴嫩部长会议官网",
-        "url": "https://pcm.gov.lb/news/45465/",
-        "originalTitle": "الرئيس سلام يستقبل وفدا من البقاع الغربي وراشيا",
-        "title": "萨拉姆总理接见来自西贝卡和拉谢亚的代表团",
+        "date": "2026-12-28",
+        "country": "IQ",
+        "source": "伊拉克国家通讯社 NINA",
+        "url": "https://ninanews.com/website/News/Details?Key=1333680",
+        "originalTitle": "صحف الاثنين تهتم بالحوارات والتفاهمات بشأن الموازنة وتتحدث عن قرب اقرارها",
+        "title": "周一各报关注围绕预算的对话与共识，并称预算即将获批",
         "kind": "官方披露",
-        "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆接见来自西贝卡和拉谢亚的市长及社会人士代表团。会后，拉谢亚穆夫提瓦菲克·穆罕默德·赫加齐代表代表团发言。",
-        "focusCategory": "政治"
+        "dateVerified": true,
+        "focusCategory": "经济"
       },
       {
         "date": "2026-12-30",
@@ -10525,28 +10689,6 @@
         "title": "积聚动能、夯实基础、提升质量，在人工智能时代攀登新高峰",
         "kind": "官方披露",
         "focusCategory": "友商"
-      },
-      {
-        "date": "2026-12-30",
-        "country": "IQ",
-        "source": "@moheiq",
-        "url": "https://t.me/moheiq/15046",
-        "originalTitle": "أمانة مجلس الوزراء تعلن تعطيل الدوام الرسمي يوم الأربعاء المقبل بمناسبة عيد الجيش",
-        "title": "内阁秘书处宣布下周三因建军节暂停官方办公",
-        "kind": "社媒",
-        "summaryZh": "伊拉克内阁秘书处宣布，为纪念建军节，下周三暂停官方办公。",
-        "focusCategory": "政治"
-      },
-      {
-        "date": "2026-12-30",
-        "country": "IQ",
-        "source": "伊拉克国家通讯社 NINA",
-        "url": "https://ninanews.com/website/News/Details?Key=1334093",
-        "originalTitle": "الاربعاء \"... النفط يتراجع مع انحسار تأثير هجمات السفن وارتفاع المخزونات الأميركية",
-        "title": "周三“……随着船只遇袭影响减弱和美国库存上升，油价下跌",
-        "kind": "官方披露",
-        "dateVerified": true,
-        "focusCategory": "经济"
       }
     ]
   },
@@ -11386,9 +11528,9 @@
     {
       "date": "2026-12-29",
       "country": "IQ",
-      "source": "MenaFN",
+      "source": "Mena FN",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2lRSTBoRDR6d0V6ZTNtcGVrZXJCd1hISkYyNENTQWd2cDFDVXVVMEpMaVB2SWRORk05Z3lsbXFxVUFjcThqS2VJU1p2TUNuWEpaZEl2dFhKZGg0Ul95N2lnZ2ZOa0ltX19yZ0hyRnhtNlpSRS01Q3lxSGt5OGkwWkV4ejVOTmlBRFlBVWNBM3BLSDlHTDFWNmZLSnBnQlhEbldCdXdaS3FtN2VSMTRhdTVrakZhcTQ?oc=5",
-      "originalTitle": "Belgium's French Community Faces Public Service Disruption After Cybersecurity Incident - MenaFN",
+      "originalTitle": "Belgium's French Community Faces Public Service Disruption After Cybersecurity Incident - Mena FN",
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     },
     {
@@ -11589,6 +11731,118 @@
       "source": "Yahoo",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmxFUUJvaVRVbTZnb2VHRmVpNzV6bUZ6R3ZWODdiRHd4UUI2cVpleFJJRS1Teko1Mmp3cklpRk9HS0RpTDVKOVZlclhEVGVUVTh5ZjNTSUFHRWIzMm44bjNSLVlWQXFaNHVBckRHMUhTNVEzLVBwX0hGT3FMTHZwbk9UNmRJU0Jq?oc=5",
       "originalTitle": "The Jerusalem Post's Yonah Jeremy Bob reports from the Israeli side of the northern border with Lebanon, December 20, 2027 (YONAH JEREMY BOB) - Yahoo",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2027-01-01",
+      "country": "JO",
+      "source": "Daily Montanan",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KTDk3dVVBVERRQ3VRUzRjMGdRbHc0NmpEQmljV0ptQ3pKekJDc3hQcW1wc3BvREhFLURQOXF3WDRoQVRNRXIyVElKa254cGMwREpDSkNYaHZKcWgtSFdEQnFVbm1sVGd6Uy05MUhFY1cteWJ1TDFENmZRSXlxR1E?oc=5",
+      "originalTitle": "State suffers cybersecurity ‘incident’ - Daily Montanan",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "IQ",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw?oc=5",
+      "originalTitle": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk - Bloomberg.com",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTFMekZ4VTRQN1FEYVRuZGl5UGRCQjBlRjVPLTdhdHBaTUk0QVlZNmlBTXVpY3ZLRWR2Q3JKTE51TGFxdjRVTXUzMm4wLUJsbmpfTmw1azZRNVNFZkszdkN3RnNRS05qMTM0Y0NUbXpVZDFjem1MMlg1TVNiLTFKaHpCWmlLa014djVFZUFWVm03Tk1LNWt3R3BR?oc=5",
+      "originalTitle": "Jordan Completes Digitization of All Eligible Government Services - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVJIc0h2Y20yMVJvdUUyYUZBNXBWZXFmMEN5Q3RTbWt3RnF4a1J3WGxoUVhxS05zU3dEUWdBY2lvcFVuU0ZMRjFHVWtyWVVIMmNlMURBVFVjcWZjcHc0TFN4Ul80aU1Lc3dUVTNSaEYyUHFWUVQtdDFWTGZ2ajhRanB5S2JDM0s5NE1KZlNDc1JNdVpycGI2N3hOTFY5eE1RWWY0SFVTdTRaY3gtczdfZUczUzhiQjFCWVgySzFJQ1M2WWg1LWo1UHdUQTJ2dw?oc=5",
+      "originalTitle": "Jordan Steps Up Investment Efforts in 2026, Attracting Major Projects and Expanding Economic Partnerships - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "JO",
+      "source": "Jordan News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUnNBM2RjT1VYdmNHTGQ1UXk0SER0TjBXdzhDdDM1RjhVX1pEa2FpeWpHa0hIdGRLUG4yUWtfYXc3UFRpeFR0cXVWM2RFZTByZUViQ0xwTU5JcktNUG9uZ2Jma2NKcTZRVXRVNmdKX28zWjJqWXU1RkM1dFB0alhxS1lDTmgyUVN4bmY0RWFLQmZDSklrTUpKbG52cHVGVC01RXFEVmZMbV93UklzLU9UaU5aUU9MbEpWRk1MVmdOSGNMMEpyUGJONGNFMmI?oc=5",
+      "originalTitle": "Jordan's Economy Ends 2026 with Signs of Improvement Despite Regional Challenges - Jordan News",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "IQ",
+      "source": "NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT0dvNHFQRVJVUXdSd0NxRy1fRkRZM1dIUkpFQW9WN3RPTzlONHJoUm55XzJFTjhSUE5kZ2FkMGVCWTlKX2JOazVKUlQ1Q2hDZjJpb1hXdTAwQVR4VV9HakZUWkJIQ0d0b0lBMlR2UXk1Qi1WMlRiUHd0YzhDLXRRZzRIX25Wemtub3Nfdzd6UDZmdDU0RzJOTlowcUJQell1end1WHNoZEZhbE1aN1RXUnpTZWxNanB4U3BCODRoWXhIM2pZNkE4aEkxbHpoMjd1R25r?oc=5",
+      "originalTitle": "Iraq’s Central Bank Releases 3 Billion Dinars In Small Banknotes: 13 outlets compared - NewsCord",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-30",
+      "country": "IQ",
+      "source": "Kurdistan24",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkc3cUY0ZWw5RGVKUVJXY0RKN2VPbVl3WXFXNnhkakV4MWtuZG1UR1lXSUh2OWdQTlE0Tl9nbXJZSlFKV243RU1XbC10MnVUSG5mZ2w3LWVUdzVfSW0xWFc5NHphYTdhY1hFNHpnSURaQ3UwbE1iM050bW11U2phNWszYmRvbnZKVnlQSUlqbmlna2FDVGI4dkN3eXRBcTZyb21BZjJ4NjllX1k?oc=5",
+      "originalTitle": "Iraq's Central Bank Releases 3 Billion Dinars in Small Banknotes - Kurdistan24",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "jawlah.co",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5qUkxMRHJQX3B5SkxPSUUtNHlxUnFwUXB6ZEZMN2gyUHh6YTdPaG53N0lIa29CTk9pYTNRdHZkWQ?oc=5",
+      "originalTitle": "STC acquires 96% of Jordan's Umniah Telecom for about $575 million - jawlah.co",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQURuUjRIN1hZN205S2FFSU5uVjB5c3dYX1cwQWw4VWxjbzVNMmVHQ1p3VE9vamJ5emQ3UGxBX1AzYmxFQkpHWExoWkhkZWxCVGp6azFtNDd3S3c3Z2VHcm9lMkt0bldBVkdrampzTXdRUnpQZG5lNU1HZVBOckFXZW1CTkY1RExMdDhLYk1BUEs1cE9VQ2l2RnduS0JvYnJ1WE43VkRiRWtBcjhGSjFWS0x4VVZRY05Gai1YLXJjYlNJSTdWNWMxMg?oc=5",
+      "originalTitle": "15 Digital Economy, Cybersecurity and Communications Achievements Recorded in August - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0FpSHRlNWRuUEpMWHVvTWtxclVhdThWZlpWOXYxMjFPUlNoYjdndGpvT1NsWllLdDByRGVaVE9mM0F0ZUo5YVNHS3J5YV84RkxyMWF6alAxeHVKQkZYYUZBaC1leXM0UkRzbzRyYkFhcm5DZXA3SUFfM3YzX25oSWdZREJxRkQtVkRhdDVMRHBGQXlwS3dNcTBIOWRQVFBna2J0dHZSNHFwUHdFbUVVVFFlT1dqUU9oa0ZZeE1OTUZaWjBaTUE?oc=5",
+      "originalTitle": "Orange Jordan Organizes Three Networking Meetups to Support Startups Across Kingdom - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-27",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVTc4NXdNZTllSGVDVjcyZzdmd3dVUHQyUTg3dXBDakIzdmhkUUJha2lLeE10RHZ2eFJ6cW53SEd1TW1VZW9QOURTV0dFbDlVRWdxRW1KOWtfdjlQOGZfN2pNQkFOZVJMaTllZjVVVTFyM1dJTVlyWHhzeVRWS0NMVDJPcmhRVjF0TTVvajV2ODdLX3RNZ1dpLTdpTDVOWUUzMEo5RTluekJXYThOdDN2ZkRzYmpoWkdEUUhaejFER2NGSXN0aXdjXzM3R2l2bGMzc2ppVGtNWlAxTjJXbVU0?oc=5",
+      "originalTitle": "Customs Department launches Unified Import and Export Control Center to streamline trade procedures - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-26",
+      "country": "IQ",
+      "source": "blue News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZWRLY25UU0FscFVxSE9tWHRGMFNxTHRqYkcyUGNaMUpwRktIWlByRE1ZSVpXNmp4UmtfM3ZyQWhsQmpiTHJOTEpLc0l0QzZCTm53QmdCTW5wc2tnZDNGOE80UmpFTVgwSll6LWpMODdhaHlsQzZUYWFLS2REaHhERDYzYkwxWU5LNHA5OFY5WVIyYmllM3FfSXhpX0s?oc=5",
+      "originalTitle": "Tensions in Iraq: Government Steps Up Security Measures - blue News",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-25",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU2JLQzNJOC1ETXlqWUNxd055TURJeWd5V1RuNTRzclQyVlZqdl9ZZVg4Wlk5ZkNJekVlYkptMFdweGkzdUs2TUFHWmpUZ0dIM3ZQWDMwTllIVEk3VGs0eVlIdHFVU1ljMld1U1BtalVPV04tczFjak15anVyVXlKRUp4YkRncVhQR1RYbkpyVURaYms3TnpQdFpQcElSUVEtY0xmVGhfZGtYTWFJNDVWUDYzNXpLZXB1d0NrRWx1eWY4NmJ6ZFYzTnNGYXBHWWVuNE5hTVBmc05jeHEwTTg1NWM2di1CdUcxWFhlaUl3?oc=5",
+      "originalTitle": "Jordan Climbs to 6th Arab Regional Ranking in Digital Economy Index, Driven by AI and Cybersecurity Advances - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-24",
+      "country": "IQ",
+      "source": "مركز الروابط للدراسات الاستراتيجية والسياسية",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WcEw0YU55X1dsUklzendNZnZXYW04N3RlX29JeHdJSG5Ram56Nm9BekYzbWtaWUFrWWdUWXdja2ZhX01vbFRuS0JfYmlIZw?oc=5",
+      "originalTitle": "A Message to the Iraqi Government: The Dinar and Budget Crisis Between Economic Realities and Global Experiences - مركز الروابط للدراسات الاستراتيجية والسياسية",
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     }
   ]
