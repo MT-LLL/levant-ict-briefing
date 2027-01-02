@@ -1,7 +1,158 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T16:35:52+03:00",
+  "updatedAt": "2027-01-02T15:05:33+03:00",
   "days": {
+    "2027-01-02": {
+      "items": [
+        {
+          "date": "2027-01-02",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1334637",
+          "originalTitle": "اسعار النفط تتجاوز الـ/90/ دولارا للبرميل الواحد",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2027-01-02",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1334759",
+          "originalTitle": "استهداف امريكي لمبنى لوزارة الاتصالات في ديالى",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        },
+        {
+          "date": "2027-01-02",
+          "country": "IQ",
+          "source": "伊拉克国家通讯社 NINA",
+          "url": "https://ninanews.com/website/News/Details?Key=1334791",
+          "originalTitle": "اسعار النفط تتخطى حاجز الـ 97 دولاراً للبرميل",
+          "title": "",
+          "kind": "官方披露",
+          "dateVerified": true
+        }
+      ],
+      "quarantinedCount": 3,
+      "checkedAt": "2027-01-02T12:03:16+00:00",
+      "metrics": [
+        {
+          "label": "布伦特",
+          "date": "2026-12-29",
+          "value": 88.09,
+          "unit": "美元/桶",
+          "url": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm",
+          "status": "verified"
+        },
+        {
+          "label": "亨利港天然气",
+          "date": "2026-12-29",
+          "value": 2.62,
+          "unit": "美元/MMBtu",
+          "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
+          "status": "verified"
+        },
+        {
+          "label": "LBP/USD",
+          "date": "2026-12-29",
+          "value": 89500.0,
+          "unit": "每1美元兑本币",
+          "url": "https://www.bdl.gov.lb/CB%20Com/Statistics%20And%20Research/Daily/BDL_DailyExchangeRates.xls",
+          "status": "verified"
+        },
+        {
+          "label": "JOD/USD",
+          "date": "2026-12-30",
+          "value": 0.709,
+          "unit": "每1美元兑本币",
+          "url": "https://www.cbj.gov.jo/EN/Pages/foreignexchangerates",
+          "status": "verified"
+        },
+        {
+          "label": "IQD/USD",
+          "date": "2026-12-30",
+          "value": 1520.0,
+          "unit": "每1美元兑本币",
+          "url": "https://cbi.iq/static/uploads/up/file-179870852911668.xlsx",
+          "status": "verified"
+        },
+        {
+          "label": "CNY/USD",
+          "date": "2026-12-31",
+          "value": 6.666509,
+          "unit": "每1美元兑本币",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "status": "verified"
+        }
+      ],
+      "checks": [
+        {
+          "label": "profile",
+          "status": "ok",
+          "note": "世界银行 16/16 项指标成功检查；每项保留观测年份，本土策略研判按原核验日期。"
+        },
+        {
+          "label": "macro-markets",
+          "status": "ok",
+          "note": "油气及汇率 6/6 个官方系列有效，未核实源使用保留值。"
+        },
+        {
+          "label": "ports",
+          "status": "ok",
+          "note": "港口 AIS 数据按官方最新日汇总；不以模型估计代替吞吐实绩。"
+        },
+        {
+          "label": "hormuz",
+          "status": "ok",
+          "note": "霍尔木兹船舶通行与航运公告独立采集；部分来源异常时保留原观测期。"
+        },
+        {
+          "label": "freight",
+          "status": "partial",
+          "note": "运价 1/2 个官方发布入口已检查，不复制授权点位。"
+        },
+        {
+          "label": "operator-financials",
+          "status": "partial",
+          "note": "运营商 1/5 个已接入披露目录正常，原财报期间不变。"
+        },
+        {
+          "label": "insights",
+          "status": "ok",
+          "note": "已完成本轮清单检查。"
+        },
+        {
+          "label": "people",
+          "status": "partial",
+          "note": "职务官方依据 11/17 可读；任免与在任日期仍以人工核验为准。"
+        },
+        {
+          "label": "sources",
+          "status": "partial",
+          "note": "账号归属本轮复证 31/47；Telegram 公开预览 7/7 可采集；其它平台仅列入口。"
+        },
+        {
+          "label": "customers",
+          "status": "partial",
+          "note": "官方信源 4/9 正常；67/70 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "competitors",
+          "status": "partial",
+          "note": "官方信源 1/6 正常；95/95 条已有中文，已归类内容同步到子模块。"
+        },
+        {
+          "label": "compliance",
+          "status": "partial",
+          "note": "官方信源 3/8 正常；35/36 条已有中文，已归类内容同步到子模块。"
+        }
+      ],
+      "newsCollectedAt": "2027-01-02T12:03:28.620322+00:00",
+      "newsSourcesOk": 25,
+      "newsSourcesTotal": 27
+    },
     "2027-01-01": {
       "items": [
         {
@@ -276,7 +427,7 @@
           "summaryZh": "伊拉克教育部长海德尔·哈萨尼向学生保证其权益：任何学生都不会被要求重修按博洛尼亚进程已通过的课程，自开课以来完成的所有要求和成绩均予认定，学分将按替代学制进行折算。"
         }
       ],
-      "quarantinedCount": 12,
+      "quarantinedCount": 16,
       "checkedAt": "2026-12-31T12:59:12+00:00",
       "metrics": [
         {
@@ -599,7 +750,8 @@
           "url": "https://pcm.gov.lb/news/45664/",
           "originalTitle": "الرئيس سلام يستقبل حاكم مصرف لبنان كريم سعيد",
           "title": "萨拉姆总理接见黎巴嫩中央银行行长卡里姆·赛义德",
-          "kind": "官方披露"
+          "kind": "官方披露",
+          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆会见黎巴嫩中央银行行长卡里姆·赛义德，双方结合当前事态发展，讨论了黎巴嫩的经济和金融形势。"
         },
         {
           "date": "2026-12-30",
@@ -609,7 +761,17 @@
           "originalTitle": "الرئيس سلام يستقبل وزير الدولة لشؤون تكنولوجيا المعلومات والذكاء الاصطناعي الدكتور كمال شحادة",
           "title": "萨拉姆总理接见信息技术与人工智能事务国务部长卡迈勒·谢哈德博士",
           "kind": "官方披露",
-          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆会见了信息技术与人工智能事务国务部长卡迈勒·谢哈德博士，双方就该部相关事务进行了讨论。"
+          "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆会见了信息技术与人工智能事务国务部长卡迈勒·谢哈德博士，双方就该部相关事务进行了讨论。",
+          "analysis": {
+            "sector": "政务与监管",
+            "facts": "萨拉姆总理接见信息技术与人工智能事务国务部长卡迈勒·谢哈德，双方讨论该部事务，官方通报未披露具体议题、决定或成果。",
+            "impact": "该会面显示黎巴嫩总理层面持续关注IT与AI事务，该部作为数字化政策对口窗口保持运作，是潜在政企沟通渠道；但因无实质内容披露，不能据此推断任何项目、预算或合作意向，仅作政策信号看待。",
+            "outlook": "若该部后续发布国家AI战略、数字化转型计划或相关内阁决议，黎巴嫩政务与公共部门数字化合作空间可能逐步明确；在安全与财政形势未改善前，预计进展缓慢，暂无确认事项。",
+            "watch": "跟踪该部正式文件与内阁涉ICT/AI决议、黎巴嫩国家预算中信息技术科目、国家AI战略或数字政府路线图草案的发布，以及该部后续公开活动与招标信息。",
+            "basis": "来源正文",
+            "origin": "AI研判",
+            "confidence": "待后续验证"
+          }
         },
         {
           "date": "2026-12-30",
@@ -622,7 +784,7 @@
           "summaryZh": "伊拉克内阁秘书处宣布，为纪念建军节，下周三暂停官方办公。"
         }
       ],
-      "quarantinedCount": 8,
+      "quarantinedCount": 11,
       "checkedAt": "2026-12-30T12:43:13+00:00",
       "metrics": [
         {
@@ -881,7 +1043,7 @@
           "summaryZh": "伊拉克内阁决定，为纪念伊玛目穆萨·本·贾法尔殉难日，2027年1月3日（周日）和4日（周一）暂停官方办公。"
         }
       ],
-      "quarantinedCount": 14,
+      "quarantinedCount": 17,
       "checkedAt": "2026-12-29T13:27:49+00:00",
       "metrics": [
         {
@@ -10452,63 +10614,13 @@
         }
       ],
       "quarantinedCount": 0
-    },
-    "2026-10-03": {
-      "items": [
-        {
-          "date": "2026-10-03",
-          "country": "IQ",
-          "source": "شفق نيوز",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVdnNWJaSG9tTjJrUElTUk9UNW1Sa3gxVlNucU51dDFPdGlCVFcwWXhFWWNEX05wZUhHdTRkQWN2a1FObWg5VE1GZjJQSmI5TkJXMlFZVl9wMjhmMklHVEJ5bUl0azFIclpFbFUtMUxOZmJFLW9mT2NlRDItaVI3RUhMWFRIMlZZRC1nbDA1VFlrdjFuZU11ZU1vNFQ2akU?oc=5",
-          "originalTitle": "Shafaq News..Cybersecurity programs surge across 120+ Iraqi university departments - شفق نيوز",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-03",
-          "country": "IQ",
-          "source": "@iraqcmc",
-          "url": "https://t.me/iraqcmc/11035",
-          "originalTitle": "تتقدم هيأة الإعلام والاتصالات بأصدق التهاني إلى أبناء شعبنا بمناسبة اليوم الوطني العراقي، مستذكرين استقلال العراق وانضما",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-10-03",
-          "country": "IQ",
-          "source": "@mociraq2023",
-          "url": "https://t.me/mociraq2023/1723",
-          "originalTitle": "شهدت فعاليات معرض ومؤتمر العراق الدولي ITEX5-2026 توقيع مذكرة تفاهم بين شركة السلام العامة وشركة ZTE الصينية برعاية وحضو",
-          "title": "",
-          "kind": "社媒"
-        },
-        {
-          "date": "2026-10-03",
-          "country": "JO",
-          "source": "jordannews.jo",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdFNlUElZZ19rNmJVbjNxX0ZfbU9mOFZidmZzQ1dZUjZyYjFFT1ViMTYwZ0gtdlpJOHRNUjdQU2t1cnJDdWVEaVBUdUdJTHdVMm05MzVrMGlyVkNGSmRJc3dMcml1X3BWZ1dXbTRiMEdfTDV2alpvekI2NDZKWkVWb0tuajg2bGlzQWtsbzdfZW1vWmFTTExsM3Q2emNETUk2OWVvcldn?oc=5",
-          "originalTitle": "Google Launches Gemini 4 Argon for Cybersecurity... - jordannews.jo",
-          "title": "",
-          "kind": "新闻"
-        },
-        {
-          "date": "2026-10-03",
-          "country": "LB",
-          "source": "وردنا",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUZ0SHAyX0RQMDk0aXpPM1NyVHZocE1SV3VHQXV0dnJIZWctY0hCd1dFREtTOFB5WjllaTdZUVVxX1Y3V1VDY3luX2J2SUFUU19JYjA3aFFBalgzdkdmSEp5bjdtQ1Z4M3RqNF9uTXV2X0ZGM3lVeVJpT1VYVGw1eU5yYjEyM1QwYVRIOW50NEk?oc=5",
-          "originalTitle": "How to Subscribe to Touch Internet Packages - وردنا",
-          "title": "",
-          "kind": "新闻"
-        }
-      ],
-      "quarantinedCount": 0
     }
   },
   "currentFocus": {
     "issue": "2026-W53",
     "start": "2026-12-28",
     "end": "2027-01-03",
-    "asOf": "2027-01-01",
+    "asOf": "2027-01-02",
     "highlights": [
       {
         "date": "2026-12-29",
@@ -10571,6 +10683,27 @@
           "confidence": "待后续验证"
         },
         "focusCategory": "运营商"
+      },
+      {
+        "date": "2026-12-30",
+        "country": "LB",
+        "source": "黎巴嫩部长会议官网",
+        "url": "https://pcm.gov.lb/news/45666/",
+        "originalTitle": "الرئيس سلام يستقبل وزير الدولة لشؤون تكنولوجيا المعلومات والذكاء الاصطناعي الدكتور كمال شحادة",
+        "title": "萨拉姆总理接见信息技术与人工智能事务国务部长卡迈勒·谢哈德博士",
+        "kind": "官方披露",
+        "summaryZh": "黎巴嫩总理纳瓦夫·萨拉姆会见了信息技术与人工智能事务国务部长卡迈勒·谢哈德博士，双方就该部相关事务进行了讨论。",
+        "analysis": {
+          "sector": "政务与监管",
+          "facts": "萨拉姆总理接见信息技术与人工智能事务国务部长卡迈勒·谢哈德，双方讨论该部事务，官方通报未披露具体议题、决定或成果。",
+          "impact": "该会面显示黎巴嫩总理层面持续关注IT与AI事务，该部作为数字化政策对口窗口保持运作，是潜在政企沟通渠道；但因无实质内容披露，不能据此推断任何项目、预算或合作意向，仅作政策信号看待。",
+          "outlook": "若该部后续发布国家AI战略、数字化转型计划或相关内阁决议，黎巴嫩政务与公共部门数字化合作空间可能逐步明确；在安全与财政形势未改善前，预计进展缓慢，暂无确认事项。",
+          "watch": "跟踪该部正式文件与内阁涉ICT/AI决议、黎巴嫩国家预算中信息技术科目、国家AI战略或数字政府路线图草案的发布，以及该部后续公开活动与招标信息。",
+          "basis": "来源正文",
+          "origin": "AI研判",
+          "confidence": "待后续验证"
+        },
+        "focusCategory": "政治"
       },
       {
         "date": "2026-12-30",
@@ -10665,17 +10798,6 @@
         "url": "https://ninanews.com/website/News/Details?Key=1333713",
         "originalTitle": "مختص اقتصادي لـ/نينا/ : ضرورة ايجاد حل جذري دائم لحصة الاقليم في الموازنة",
         "title": "经济专家对NINA表示：必须为地区在预算中的份额找到根本性永久解决方案",
-        "kind": "官方披露",
-        "dateVerified": true,
-        "focusCategory": "经济"
-      },
-      {
-        "date": "2026-12-28",
-        "country": "IQ",
-        "source": "伊拉克国家通讯社 NINA",
-        "url": "https://ninanews.com/website/News/Details?Key=1333680",
-        "originalTitle": "صحف الاثنين تهتم بالحوارات والتفاهمات بشأن الموازنة وتتحدث عن قرب اقرارها",
-        "title": "周一各报关注围绕预算的对话与共识，并称预算即将获批",
         "kind": "官方披露",
         "dateVerified": true,
         "focusCategory": "经济"
@@ -11843,6 +11965,110 @@
       "source": "مركز الروابط للدراسات الاستراتيجية والسياسية",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WcEw0YU55X1dsUklzendNZnZXYW04N3RlX29JeHdJSG5Ram56Nm9BekYzbWtaWUFrWWdUWXdja2ZhX01vbFRuS0JfYmlIZw?oc=5",
       "originalTitle": "A Message to the Iraqi Government: The Dinar and Budget Crisis Between Economic Realities and Global Experiences - مركز الروابط للدراسات الاستراتيجية والسياسية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2027-01-02",
+      "country": "IQ",
+      "source": "ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2VzV1ZxeHI3ek5Wd2hFN3VWSFdlRXRwOTE4UERzWUVyamdNTTNudGctQVpaeU5sTFdQWFYtbW1GWG1IOVlzanZ4c3hRRW5OOC04SU9kOHE0TS05bTJ5dUtGbmMxaWtCOFZhWnZ6SVdIY2lWVno2SENrQ2RLVFhpZkdYdVRCMDU2STVlU1VTb1dXMXB3ZmJYUVpoeXR1NVpDeWl3SDNWRXpwaGNvaFlxSE0tT0RfRDA?oc=5",
+      "originalTitle": "Iran Threatens Gulf Ports, Oil Terminals and Undersea Cables - ClashReport",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2027-01-02",
+      "country": "IQ",
+      "source": "شفق نيوز",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzhjRzM5R25KNnlRRXJLQlBvYmo4X3hRaHNfUXpMenZzU2V0QmxHM05uMVBLVjNSVmoxcFVPcjlzaHl5VnBZOFd1MmduYVR1RDRueThhTWlqRGs3YW1KUkdrblJuY29hN19hd003OVZpREpWRU1YVjYwRVBITzgwb2ZEYU1WaVhNVFNPek1n?oc=5",
+      "originalTitle": "Shafaq News..Strike on al-Rutba telecom tower kills civilian worker - شفق نيوز",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2027-01-02",
+      "country": "LB",
+      "source": "黎巴嫩部长会议官网",
+      "url": "https://pcm.gov.lb/news/45881/",
+      "originalTitle": "رئيس مجلس الوزراء الدكتور نواف سلام",
+      "reason": "标题缺少事件"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "LB",
+      "source": "المنصة | ما رواه الناس",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRZWhCUTZOZHRGUkRsYjFZcWRVdFlCZ0RzNWYzdkQ3ZExveGlydUhqUU5qSUV6ZDhLc1hZeVkwTEplaUJQYWRHQ1pwVQ?oc=5",
+      "originalTitle": "UNIFIL ends 48-year Lebanon mandate amid Beirut Central Bank protests - المنصة | ما رواه الناس",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "LB",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOHhDNHBfY1dSMjhyY1BNY2JwYll1ME1KXy1JYTBKSGFINTBUS3FqbVdXWDVwTWdEUmVobDdCZUxJQmJJckNjOG1DUHhwTjhLQnlPSXJGVWxlaTU0OTl2QUFzOXJfaEhUeXliRjVFamhSZVVEaDRrWHRuMlk2amRNelk2WUNLSDh3Rm5qUFNHQVB6eENFam0zX2M1ajlhSUdTbDc5SUhEQWJTOTU5dUHSAbMBQVVfeXFMUE9FZ0E3VThKbHhQbmRGWW9BeUYzX1U1VW80SU8zeDA1Y01hZHFzY3Q2VlNwYWxvVHpvM2huNW1uWkpoQjFPTjJ6M1I3TjhWWUhUS014aEh5cjN0VWVNSUx0NlREZXZpOHQ2NjBucE0zdjNvQWMxZDB0XzZHcDB0TjN2RXI3YWdyNC1OY2RQcFhNdzF6dmx2MzBPcWV6R09zdE5PNklHamhPR1YwZnMzZGNmUzQ?oc=5",
+      "originalTitle": "Hezbollah supporters again block Beirut roads, slam ‘Zionist’ Lebanese government - The Times of Israel",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "LB",
+      "source": "Naharnet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXFpMzM4X0twbkw1cGxrRnExcUNQOFlVeDhGamxfZldmVEFaY3hqM3Q2TUlNQXprdkdNeXFxN21ZS2M4eFVrME0wSXdlS2hUUVd6T2JTVFMzRksyY0w0LWYyQ3NuNGw4YkY0aGhVMlFtZkxuWkZYaGRwYzZsb0piQ3FCeU5Nc2pXZXEtUXRjYUstSTY3eWo5enJQcExyZFZaMU5aU2UzbGpyUklFekZSdlREX1o?oc=5",
+      "originalTitle": "Hezbollah supporters block roads around central bank and in other areas - Naharnet",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-31",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHk0VFNjSmFwQTdxYUItdl83SlpIZFVTSi1fZFZtWDFZbGEtcnZNZ3pUR1NteTFQR291aGJDTVUzd2poM1NzWUFxb3ltYUE4OS1ibW5kdnhYUTYtWDNhclo0QlVQaG5FRjZJa2Rud3o3eFhJaWVIRDdGZm80Y24ybEtwWGNteWVzQlRvUEhSXzRmejZkb29sS25tVzl0cXUtaGVDbUFhWVo3dlQt?oc=5",
+      "originalTitle": "Prime Ministry Holds Third AI for Government Leaders Workshop - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-30",
+      "country": "IQ",
+      "source": "وكالة فيديو الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMVJWSzc0WWMzYlF4ZHhBaHFYcjlkU3pobkQzLW5wdVBmRXM2eGxWODRTYmwyN0NsbXlVb0EzV3pUS2dZQVFBNmh5LXo1U2FhS1pFT2FITmROdlJhMU9ZdDVlN1JvRmtsMVZYbGc5QXpGSG9nWGswMXEzeDFERm44bktpWEZNZmJlTmpoNTVhTXhXRHNTYTRQNlpFY0gzYko1SUxN?oc=5",
+      "originalTitle": "Central Bank of Iraq puts 3 billion dinars in small banknotes into circulation - وكالة فيديو الإخبارية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-30",
+      "country": "IQ",
+      "source": "Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKWU1ZWkhtR1lYbzNFVkloTHJSeVhzM0hmcWZwaGQ4VllkNExfVFFIcHd5M2hpaURLWEhNS3BEUUJVSDYwcE1wTTZNMkM5RTdfT3c?oc=5",
+      "originalTitle": "Iran central bank gains exclusive oversight of cryptocurrency exchanges - Iran International",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-30",
+      "country": "IQ",
+      "source": "Middle East Online",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMk5FQk8yNEZBaXN5X0l1UW10VC1tbDB0bTFkZ2VQVEd0aWk2YmpzaVdwbm9OWlZrQllMdE50cGg4T0xPV2Y3ZWg3Tk5uS2t4SHc4Rk1rWThBTVE3MUJfeWNOT3QxNHBfQ2JDMVZQbUFQWEY2YnhpeWlPZDRiNlo4a0o2YmVjVzZsNHlpM2xQLWg?oc=5",
+      "originalTitle": "Wave of cyberattacks force US states to declare emergencies - Middle East Online",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-29",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclJENmlOVUZDbG9TYkZ1R05oLVlNRjBKNUx6TndMMHM5U1lNZWlRVzRHNTNGZmgzenlJUlIwTGxISHlDZC1wQW1WUnhfRGJYcFNibFRLZXNVbGJoSllhaFRjdkl3WjBkUUNkNUdqQzZyVUpRYzlMMmROWjBfdXh4aG54OEJtRVVDWEhycU5FSGVOSTJUVXVjYzI1U2hveUE2ZkI4ZFluVDVZTGpCXy1KRUNGWUFNUFRVUVE?oc=5",
+      "originalTitle": "Central Bank Launches WeChat Pay Across 114,000 Jordanian Points of Sale - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-29",
+      "country": "JO",
+      "source": "وكالة الانباء الاردنية",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOXFwM09nTlFRR1hDZHktNE0zOGNRV3Rpc1VkZmMwSjNIYnVScGZ4ZkNMVHFtZVFVU2ctMnFPWkk3TmdRUDRmeE5KODVUU0xZUkxzMmpBTmoySEZHVDR1a29lNDJEWU5Bb2std25zbVRFR0xmR0NQUGJZZnBlblRKR1FTVHlkWVFXdUQzZG5kRXZZQVpKWDI1TUlBdWtkVmQ0VlgtcXdvdVBsS2NiWlJkOURjMTl2OE1VdnYzdUJ0RWhOU090QmxwNENXSXM?oc=5",
+      "originalTitle": "15 Digital Economy, Cybersecurity and Communications Achievements Recorded in August - وكالة الانباء الاردنية",
+      "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
+    },
+    {
+      "date": "2026-12-29",
+      "country": "JO",
+      "source": "Developing Telecoms",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVBPTU5KOUJHcm1CZjV3TVo1Z3VENi0xWUZUQTRUSnpqc1NGUFk0S2NnZXRtbHpLV21PeUZuR3lQRWcwRjMtZXlrZElvdzF5UXp5OXpHZDh6NHVjYmVHY1JQbjdLWnFvZ2I2ZkRZaU11VGhKckhnOG9Xb1Z0TmU2VWEtRENJX0llWlp0RUhnZHV0VnRqbGUyakUtZHpiTUR0QzU5cEhzZ2Zlak82dmJxRHg0UVRNUmd6Y1RvekhLeDJZa0dSZGMtQg?oc=5",
+      "originalTitle": "Beyon and stc group agree Umniah stake sale - Developing Telecoms",
       "reason": "原始发布日期未核实（RSS发现日期不是新闻日期）"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "snapshotAt": "2027-01-01T13:30:56.068Z",
+    "snapshotAt": "2027-01-02T12:02:58.269Z",
     "portwatchAsOf": "2026-12-27",
     "publisher": "International Monetary Fund, PortWatch"
   },
@@ -3347,7 +3347,7 @@
     }
   ],
   "advisories": {
-    "checkedAt": "2027-01-01T13:30:56.032Z",
+    "checkedAt": "2027-01-02T12:02:58.072Z",
     "notices": [
       {
         "id": "2026-011",
